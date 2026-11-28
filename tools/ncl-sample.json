@@ -89,12 +89,10 @@
    },
    "stateroomTypesPricing": [
     {
-     "status": "AVAILABLE",
+     "status": "SOLD_OUT",
      "code": "HAVEN",
      "title": "The Haven",
-     "statusText": "Available",
-     "combinedPrice": 1475,
-     "basePrice": 2819
+     "statusText": "Sold Out"
     },
     {
      "status": "SOLD_OUT",
