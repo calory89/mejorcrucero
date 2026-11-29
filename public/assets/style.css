@@ -1362,3 +1362,10 @@ html body .hero .search-big button.btn.js-ab>span{color:#0b1f4b!important}
 /* ronda 6 */
 .itin li.sea{background:color-mix(in srgb,var(--sea) 7%,transparent);border-radius:10px;padding-top:6px;padding-bottom:6px}
 .itin .shore{white-space:nowrap}
+/* ronda 7 */
+.burger-nav a{display:flex!important;align-items:center;gap:12px}
+.bn-i{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--soft,#eef3f9);font-size:1rem;flex:none}
+.qk-ships .chip small{opacity:.65;font-weight:700;margin-left:3px}
+.qk-ships .chip.on{background:var(--navy,#0b2a5b);color:#fff;border-color:var(--navy,#0b2a5b)}
+@media (max-width:700px){.hub-h{padding-top:14px!important;padding-bottom:14px!important}.hub-h h1{font-size:1.75rem}.hub-h .lead-p{font-size:1rem;line-height:1.45}.hub-h figure,.hub-h .port-fig{max-height:120px;overflow:hidden}}
+@media (max-width:700px){html body section.port-h.hub-h{padding:136px 20px 22px!important}html body section.hub-h>div{padding:0!important}}

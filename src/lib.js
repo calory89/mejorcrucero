@@ -240,6 +240,7 @@ export function forumBlock(thread, title, opts = {}) {
 </section>`;
 }
 
+const BURGER_ICON = {'/': '🏠', '/ofertas/chollos/': '🔥', '/ofertas/': '🏷️', '/barcos/': '🚢', '/destinos/': '🌍', '/herramientas/': '🧮', '/blog/': '📰', '/comunidad/': '💬', '/navieras/': '⚓', '/rankings/': '🏆', '/videos/': '▶️', '/guias/': '📘', '/puertos/': '📍', '/metodologia/': '📐', '/comparativas/': '⚖️', '/meses/': '📅', '/excursiones/': '🎟️', '/mis-cruceros/': '❤️', '/herramientas/asistente/': '🤖'};
 const NAV = [['/ofertas/', 'Ofertas'], ['/barcos/', 'Barcos'], ['/destinos/', 'Destinos'], ['/herramientas/', 'Herramientas'], ['/blog/', 'Blog'], ['/comunidad/', 'Comunidad']];
 
 export function layout({ title, desc, url, body, schema = [], ogType = 'website', crumbs = null, noindex = false, og = '/og.png', image = null, preload = null, preloadMedia = null, analytics = true }) {
@@ -286,7 +287,7 @@ ${analytics ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){dat
 <details class="settings"><summary class="icon-btn set-aa" aria-label="Ajustes de lectura: modo oscuro, contraste y tamaño de letra" title="Ajustes de lectura"><span aria-hidden="true">Aa</span></summary><div class="settings-pop"><button class="set-btn js-theme" type="button">${ICON.moon}<span>Modo oscuro</span></button><button class="set-btn js-contrast" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><span>Alto contraste</span></button><button class="set-btn js-textsize" type="button"><span aria-hidden="true" class="set-i">A</span><span>Texto más grande</span></button></div></details>
 <a class="btn btn-sm nav-cta" href="/herramientas/alerta-precio/">Crear alerta</a>
 <details class="burger"><summary aria-label="Abrir menú">${ICON.menu}</summary><nav class="burger-nav" aria-label="Menú completo"><ul>
-${[['/', 'Inicio'], ['/ofertas/chollos/', 'Chollos de hoy'], ...NAV, ['/navieras/', 'Navieras'], ['/rankings/', 'Rankings'], ['/videos/', 'Vídeos de barcos'], ['/guias/', 'Guías'], ['/puertos/', 'Puertos'], ['/metodologia/', 'Cómo puntuamos'], ['/comparativas/', 'Comparativas de navieras'], ['/meses/', 'Cruceros por mes'], ['/excursiones/', 'Excursiones'], ['/mis-cruceros/', 'Mis cruceros y favoritos'], ['/herramientas/asistente/', 'Asistente IA']].map(([u, n]) => `<li><a href="${u}">${n}</a></li>`).join('')}
+${[['/', 'Inicio'], ['/ofertas/chollos/', 'Chollos de hoy'], ...NAV, ['/navieras/', 'Navieras'], ['/rankings/', 'Rankings'], ['/videos/', 'Vídeos de barcos'], ['/guias/', 'Guías'], ['/puertos/', 'Puertos'], ['/metodologia/', 'Cómo puntuamos'], ['/comparativas/', 'Comparativas de navieras'], ['/meses/', 'Cruceros por mes'], ['/excursiones/', 'Excursiones'], ['/mis-cruceros/', 'Mis cruceros y favoritos'], ['/herramientas/asistente/', 'Asistente IA']].map(([u, n]) => `<li><a href="${u}"><span class="bn-i" aria-hidden="true">${BURGER_ICON[u] || '•'}</span>${n}</a></li>`).join('')}
 </ul></nav></details>
 </div></header>
 ${crumbHtml}

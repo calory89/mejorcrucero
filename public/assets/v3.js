@@ -667,3 +667,6 @@ document.addEventListener('keydown', (e) => { if (e.key !== 'Escape') return; do
 
 // Botón "Copiar enlace" de los bloques de compartir
 document.addEventListener('click', async (e) => { const b = e.target.closest('.js-copylink'); if (!b) return; const sp = b.querySelector('span'); try { await navigator.clipboard.writeText(b.dataset.url); if (sp) { sp.textContent = '¡Copiado!'; setTimeout(() => { sp.textContent = 'Copiar enlace'; }, 2000); } } catch { prompt('Copia el enlace:', b.dataset.url); } });
+
+// Atajos de /barcos/: marca el que está activo
+(() => { const q = location.search; if (!q) return; document.querySelectorAll('.qk-ships a[href^="?"]').forEach((a) => { if (a.getAttribute('href') === q) { a.classList.add('on'); a.setAttribute('aria-current', 'true'); } }); })();

@@ -305,6 +305,7 @@ function shipsIndex() {
   const sorted = [...ships].sort((a, b) => (b.sc ?? -1) - (a.sc ?? -1) || b.gt - a.gt);
   const az = [...ships].sort((a, b) => a.name.localeCompare(b.name));
   const body = `<section class="wrap block page-h"><h1>Todos los barcos de crucero</h1><p class="lead-p">${ships.length} barcos de ${lineList.length} navieras${(() => { const n = new Set(sailings.map((x) => x.ship)).size; return n ? `, <a href="/ofertas/">${n} con ofertas a la venta hoy</a>` : ''; })()}. Filtra, guarda tus favoritos y añádelos al comparador.</p>
+  <div class="chips qk-ships" aria-label="Atajos"><a class="chip" href="?tag=video">▶ Con vídeo por dentro <small>${ships.filter((x) => x.videos.length).length}</small></a><a class="chip" href="?tag=familias">Para familias</a><a class="chip" href="?tag=adultos">Solo adultos</a><a class="chip" href="?tag=espanol">Español a bordo</a><a class="chip" href="?orden=year">Los más nuevos</a><a class="chip" href="?gama=lujo">Lujo</a><a class="chip" href="/videos/">Todos los vídeos</a></div>
   <form class="filters" id="filters" role="search">
     <label class="f-wide"><span>Buscar</span><input name="q" type="search" placeholder="Ej.: familia español nuevo · MSC · Icon" autocomplete="off"></label>
     <label><span>Naviera</span><select name="linea"><option value="">Todas</option>${[...lineList].sort((a, b) => a.short.localeCompare(b.short)).map((l) => `<option value="${l.slug}">${esc(l.short)} (${l.ships.length})</option>`).join('')}</select></label>
