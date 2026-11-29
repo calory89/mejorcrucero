@@ -394,7 +394,7 @@
         ['Arqueo (GT)', (s) => num(s.gt), (s) => s.gt],
         ['Pasajeros', (s) => num(s.pax)],
         ['Espacio por pasajero', (s) => dec(s.ratio), (s) => s.ratio || 0],
-        ['Vídeos', (s) => s.v || '–'],
+        ['Por dentro', (s) => (s.vid ? `<button class="yt yt-cmp" type="button" data-id="${esc(s.vid)}"><img src="https://i.ytimg.com/vi/${esc(s.vid)}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="yt-play" aria-hidden="true">▶</span><span class="sr">Reproducir vídeo del ${esc(s.name)}</span></button>${s.v > 1 ? `<a class="small" href="${BASE}barcos/${s.slug}/#videos">+${s.v - 1} más</a>` : ''}` : '–')],
         ['Cargo servicio/noche (ref.)', (s) => (s.tip ? String(s.tip).replace('.', ',') + ' $' : 'Consultar')],
         ['Español a bordo (Med.)', (s) => (s.es ? 'Sí' : 'Consultar')],
       ];

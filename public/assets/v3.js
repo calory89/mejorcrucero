@@ -654,3 +654,13 @@ document.addEventListener('keydown', (e) => { if (e.key !== 'Escape') return; do
 
 // /videos/: filtro "solo en español"
 (() => { const g = document.querySelector('.vh-filters'); if (!g) return; g.addEventListener('click', (e) => { const b = e.target.closest('[data-vf]'); if (!b) return; g.querySelectorAll('[data-vf]').forEach((x) => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); }); document.body.classList.toggle('vh-only-es', b.dataset.vf === 'es'); }); })();
+
+// Aviso breve al guardar o quitar un barco de favoritos
+(() => {
+  let t, box;
+  const show = (html) => { if (!box) { box = document.createElement('div'); box.className = 'mc-toast'; box.setAttribute('role', 'status'); box.setAttribute('aria-live', 'polite'); document.body.appendChild(box); } box.innerHTML = html; box.classList.add('on'); clearTimeout(t); t = setTimeout(() => box.classList.remove('on'), 2600); };
+  document.addEventListener('click', (e) => { const b = e.target.closest('[data-fav], .js-save-offer'); if (!b) return; setTimeout(() => { const on = b.getAttribute('aria-pressed') === 'true'; const base = document.body.dataset.base || '/'; show(on ? `<span aria-hidden="true">♥</span> Guardado en tus favoritos · <a href="${base}mis-cruceros/">Ver</a>` : 'Quitado de tus favoritos'); }, 0); });
+})();
+
+// Botón "Ver barcos por dentro" en la cabecera de navieras, destinos, puertos y meses que tienen franja de vídeos
+(() => { const sec = document.getElementById('por-dentro'); const act = document.querySelector('.page-h .actions'); if (!sec || !act || act.querySelector('.btn-video')) return; const a = document.createElement('a'); a.className = 'btn btn-ghost btn-video'; a.href = '#por-dentro'; a.innerHTML = '<span aria-hidden="true">▶</span> Ver los barcos por dentro'; act.appendChild(a); })();
