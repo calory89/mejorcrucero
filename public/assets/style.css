@@ -1359,3 +1359,6 @@ html body .hero .search-big button.btn.js-ab>span{color:#0b1f4b!important}
 .rank-t[data-podium] tbody tr:nth-child(1) td:first-child{color:#a16207}.rank-t[data-podium] tbody tr:nth-child(2) td:first-child{color:#57606a}.rank-t[data-podium] tbody tr:nth-child(3) td:first-child{color:#9a3412}
 .js-copylink svg{flex:none}
 @media print{.yt,.videos,.vh-grid,#por-dentro,.hero-vlink,.offer-v,.share,.mc-toast{display:none!important}}
+/* ronda 6 */
+.itin li.sea{background:color-mix(in srgb,var(--sea) 7%,transparent);border-radius:10px;padding-top:6px;padding-bottom:6px}
+.itin .shore{white-space:nowrap}
