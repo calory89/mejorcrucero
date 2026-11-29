@@ -217,10 +217,14 @@ export function makeOffers({ sailings, bySlug, LINES, DESTINATIONS, forWhom, all
   }
   function chart(hist) {
     if (hist.length < 2) return '';
-    const W = 600, H = 160, min = Math.min(...hist.map((h) => h.price)), max = Math.max(...hist.map((h) => h.price));
-    const pts = hist.map((h, i) => [20 + (i / (hist.length - 1)) * (W - 40), H - 20 - ((h.price - min) / (max - min || 1)) * (H - 40)]);
-    return `<svg viewBox="0 0 ${W} ${H}" class="chart" role="img" aria-label="Histórico de precio"><polyline fill="none" stroke="currentColor" stroke-width="3" points="${pts.map((p) => p.join(',')).join(' ')}"/>${pts.map((p, i) => `<circle cx="${p[0]}" cy="${p[1]}" r="4"><title>${hist[i].date}: ${eur(hist[i].price)}</title></circle>`).join('')}<text x="20" y="14" class="ct">${eur(max)}</text><text x="20" y="${H - 4}" class="ct">${eur(min)}</text></svg>`;
+    const W = 600, H = 190, T = 30, B = 34, L = 14, R = 14, min = Math.min(...hist.map((h) => h.price)), max = Math.max(...hist.map((h) => h.price));
+    const pts = hist.map((h, i) => [L + (i / (hist.length - 1)) * (W - L - R), T + (1 - (h.price - min) / (max - min || 1)) * (H - T - B)]);
+    const line = pts.map((p) => p.map((v) => Math.round(v)).join(',')).join(' ');
+    const last = pts[pts.length - 1], up = hist[hist.length - 1].price > hist[0].price;
+    const fd = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('es-ES', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+    return `<svg viewBox="0 0 ${W} ${H}" class="chart chart-v2" role="img" aria-label="Histórico de precio: de ${eur(hist[0].price)} el ${fd(hist[0].date)} a ${eur(hist[hist.length - 1].price)} el ${fd(hist[hist.length - 1].date)}"><defs><linearGradient id="chg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="currentColor" stop-opacity=".22"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs><line x1="${L}" x2="${W - R}" y1="${T}" y2="${T}" class="cg"/><line x1="${L}" x2="${W - R}" y1="${H - B}" y2="${H - B}" class="cg"/><polygon fill="url(#chg)" points="${Math.round(pts[0][0])},${H - B} ${line} ${Math.round(last[0])},${H - B}"/><polyline fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="${line}"/>${pts.map((p, i) => `<circle cx="${Math.round(p[0])}" cy="${Math.round(p[1])}" r="${i === pts.length - 1 ? 6 : 3.5}"${i === pts.length - 1 ? ` class="${up ? 'c-up' : 'c-dn'}"` : ''}><title>${hist[i].date}: ${eur(hist[i].price)}</title></circle>`).join('')}<text x="${L}" y="${T - 10}" class="ct">máx. ${eur(max)}</text><text x="${W - R}" y="${T - 10}" class="ct ct-r">mín. ${eur(min)}</text><text x="${L}" y="${H - 10}" class="ct">${fd(hist[0].date)}</text><text x="${W - R}" y="${H - 10}" class="ct ct-r">hoy ${eur(hist[hist.length - 1].price)}</text></svg>`;
   }
+
 
   function page(x) {
     const s = bySlug[x.ship], L = s ? LINES[s.line] : null, d = deal(x), r = real(x), ph = photoOf(x);

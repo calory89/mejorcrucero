@@ -1351,3 +1351,11 @@ html body .hero .search-big button.btn.js-ab>span{color:#0b1f4b!important}
 .mc-toast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}.mc-toast a{color:#ffd23f}.mc-toast span{color:#ff6b81}
 @media (min-width:761px){.mc-toast{bottom:28px}}
 @media (prefers-reduced-motion:reduce){.mc-toast{transition:none}}
+/* ronda 5 */
+.chart-v2{color:var(--sea)}.chart-v2 .cg{stroke:var(--line);stroke-dasharray:4 4}.chart-v2 .ct{font:600 13px var(--sans);fill:var(--muted)}.chart-v2 .ct-r{text-anchor:end}
+.chart-v2 circle{fill:var(--card);stroke:currentColor;stroke-width:2.5}.chart-v2 circle.c-dn{fill:#15803d;stroke:#fff}.chart-v2 circle.c-up{fill:#c2410c;stroke:#fff}
+@media (max-width:600px){.chart-v2 .ct{font-size:21px}}
+.rank-t[data-podium] tbody tr:nth-child(-n+3) td:first-child{font-weight:900;font-size:1.15em}
+.rank-t[data-podium] tbody tr:nth-child(1) td:first-child{color:#a16207}.rank-t[data-podium] tbody tr:nth-child(2) td:first-child{color:#57606a}.rank-t[data-podium] tbody tr:nth-child(3) td:first-child{color:#9a3412}
+.js-copylink svg{flex:none}
+@media print{.yt,.videos,.vh-grid,#por-dentro,.hero-vlink,.offer-v,.share,.mc-toast{display:none!important}}

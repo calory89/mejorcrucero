@@ -664,3 +664,6 @@ document.addEventListener('keydown', (e) => { if (e.key !== 'Escape') return; do
 
 // Botón "Ver barcos por dentro" en la cabecera de navieras, destinos, puertos y meses que tienen franja de vídeos
 (() => { const sec = document.getElementById('por-dentro'); const act = document.querySelector('.page-h .actions'); if (!sec || !act || act.querySelector('.btn-video')) return; const a = document.createElement('a'); a.className = 'btn btn-ghost btn-video'; a.href = '#por-dentro'; a.innerHTML = '<span aria-hidden="true">▶</span> Ver los barcos por dentro'; act.appendChild(a); })();
+
+// Botón "Copiar enlace" de los bloques de compartir
+document.addEventListener('click', async (e) => { const b = e.target.closest('.js-copylink'); if (!b) return; const sp = b.querySelector('span'); try { await navigator.clipboard.writeText(b.dataset.url); if (sp) { sp.textContent = '¡Copiado!'; setTimeout(() => { sp.textContent = 'Copiar enlace'; }, 2000); } } catch { prompt('Copia el enlace:', b.dataset.url); } });
