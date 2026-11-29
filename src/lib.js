@@ -120,7 +120,8 @@ export const vDur = (sec) => sec ? (sec >= 3600 ? `${Math.floor(sec / 3600)}:${S
 export const vViews = (n) => !n ? '' : n >= 1e6 ? (n / 1e6).toFixed(1).replace('.', ',') + ' M' : n >= 1e3 ? Math.round(n / 1e3) + ' mil' : String(n);
 export function videoFacade(id, title, es) {
   const m = VMETA[id] || [];
-  return `<button class="yt" type="button" data-id="${id}"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="yt-play">${ICON.play}</span>${es ? '<span class="yt-es" aria-hidden="true">ES</span>' : ''}${m[1] ? `<span class="yt-dur" aria-hidden="true">${vDur(m[1])}</span>` : ''}<span class="yt-title"><span class="sr">Reproducir vídeo: </span>${esc(title)}${m[3] ? `<small class="yt-ch">${esc(m[3].trim())}${m[2] ? ' · ' + vViews(m[2]) + ' visualizaciones' : ''}</small>` : ''}</span></button>`;
+  const fresh = m[0] && (Date.parse(BUILD_DATE) - Date.parse(m[0])) / 864e5 < 120;
+  return `<button class="yt" type="button" data-id="${id}" title="${esc(title)}"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="yt-play">${ICON.play}</span>${es ? '<span class="yt-es" aria-hidden="true">ES</span>' : ''}${m[1] ? `<span class="yt-dur" aria-hidden="true">${vDur(m[1])}</span>` : ''}${fresh ? '<span class="yt-new">Nuevo</span>' : ''}<span class="yt-title"><span class="sr">Reproducir vídeo: </span>${esc(title)}${m[3] ? `<small class="yt-ch">${esc(m[3].trim())}${m[2] ? ' · ' + vViews(m[2]) + ' visualizaciones' : ''}</small>` : ''}</span></button>`;
 }
 // Datos estructurados VideoObject (resultados de vídeo en Google)
 export function videoLd(id, title, desc) {

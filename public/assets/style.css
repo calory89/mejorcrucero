@@ -1311,3 +1311,15 @@ body:has(.m-cta) .locale-bar{bottom:calc(90px + env(safe-area-inset-bottom))!imp
 @media (prefers-reduced-motion:reduce){.yt,.yt-play svg{transition:none}.yt:hover{transform:none}}
 .btn-video span{color:#e11d48;font-size:.9em}.btn-video small{font-weight:500;opacity:.75}
 .actions .btn-video{order:2}
+.pill.pv-card{top:auto;left:auto;right:10px;bottom:10px;z-index:2;background:rgba(10,22,40,.82);backdrop-filter:blur(4px);font-weight:700;letter-spacing:.02em}
+.pill.pv-card span{color:#ff4d6d;margin-right:2px}
+.offer-v{margin:14px 0 4px;max-width:560px}.offer-v-h{font-weight:700;margin:0 0 8px;font-size:.95rem}.offer-v-h>span{color:#e11d48}
+.btn[target=_blank]::after{content:"↗"/"";font-weight:800;margin-left:2px;font-size:.95em;line-height:1}
+.btn{-webkit-tap-highlight-color:transparent}
+.yt .yt-new{position:absolute;top:8px;left:8px;z-index:2;background:#0d6b33;color:#fff;font:800 .68rem/1 var(--sans);padding:4px 7px;border-radius:5px;text-transform:uppercase;letter-spacing:.04em}
+.yt .yt-es~.yt-new{left:44px}
+.vh-line,[id^="vl-"],#videos,#salidas{scroll-margin-top:84px}
+.btn:focus-visible,.chip:focus-visible{outline:3px solid var(--sun,#ffc400);outline-offset:3px}
+@media (pointer:coarse){.btn-sm{min-height:44px}.chip{min-height:44px}}
+.chip{transition:transform .12s,border-color .12s,color .12s}.chip:hover{transform:translateY(-1px)}
+@media (prefers-reduced-motion:reduce){.chip{transition:none}.chip:hover{transform:none}}
