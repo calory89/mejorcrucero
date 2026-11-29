@@ -164,7 +164,7 @@
       if (!vars) return;
       const ab = store.get('mc_ab', {});
       if (ab[key] == null) { ab[key] = Math.floor(Math.random() * vars.length); store.set('mc_ab', ab); }
-      el.textContent = String(vars[ab[key]]).replace('{n}', el.dataset.n || '');
+      const txt = String(vars[ab[key]]).replace('{n}', el.dataset.n || ''); const sp = el.querySelector('span'); if (sp && el.querySelector('svg')) sp.textContent = txt; else el.textContent = txt;
       track('ab_view', key, String(ab[key]));
       el.addEventListener('click', () => track('ab_click', key, String(ab[key])));
     });

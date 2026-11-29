@@ -1323,3 +1323,18 @@ body:has(.m-cta) .locale-bar{bottom:calc(90px + env(safe-area-inset-bottom))!imp
 @media (pointer:coarse){.btn-sm{min-height:44px}.chip{min-height:44px}}
 .chip{transition:transform .12s,border-color .12s,color .12s}.chip:hover{transform:translateY(-1px)}
 @media (prefers-reduced-motion:reduce){.chip{transition:none}.chip:hover{transform:none}}
+/* ronda 3 */
+.yt.playing{background:#000 radial-gradient(circle at center,transparent 18px,transparent 19px)}
+.yt.playing::before{content:"";position:absolute;top:50%;left:50%;width:36px;height:36px;margin:-18px 0 0 -18px;border:3px solid rgba(255,255,255,.25);border-top-color:#fff;border-radius:50%;animation:ytspin .8s linear infinite}
+.yt.playing iframe{position:absolute;inset:0;z-index:1}
+@keyframes ytspin{to{transform:rotate(360deg)}}
+.hero-trust a{color:inherit;text-decoration:none;border-bottom:1px dashed currentColor}
+.search-big .btn svg{flex:none}
+.tkt .tkt-n{display:block;font-weight:700;opacity:.8;margin-top:2px}
+.vh-sum{margin:-8px 0 12px;color:var(--muted);font-size:.9rem;flex-basis:100%}
+.vh-filters .chip small{opacity:.65;font-weight:700;margin-left:2px}
+.block-h .vh-sum{order:3;margin:-10px 0 0}
+.search-big .btn span,.search-big .btn svg{color:inherit!important;stroke:currentColor}
+html body .hero .search-big button.btn.js-ab>span{color:#0b1f4b!important}
+.rk-v{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#e11d48;color:#fff!important;font-size:.6rem;text-decoration:none;margin-left:4px;vertical-align:1px}
+.rk-v:hover{background:#be123c}

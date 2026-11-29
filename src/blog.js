@@ -1,6 +1,6 @@
 // Blog de MejorCrucero: artículos que se reescriben en cada build SOLO con datos reales de las salidas
 // (precio de la web oficial de cada naviera). Nada inventado: si no hay datos suficientes, el artículo no se publica.
-import { esc, eur, fmt, cap, layout, write, SITE, BUILD_DATE, shareBar, leadForm } from './lib.js';
+import { esc, eur, fmt, cap, layout, write, SITE, BUILD_DATE, shareBar, leadForm, videoFacade } from './lib.js';
 import { CONFIG } from './data/content.js';
 
 const MES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
@@ -42,6 +42,7 @@ ${table(T)}
 <h2>Las mejores ofertas, en detalle</h2>
 <div class="grid">${T.slice(0, 6).map((x) => OFF.card(x)).join('')}</div>
 ${extra ? extra(L, stats) : ''}
+${(() => { const seen = new Set(); const vs = T.map((x) => bySlug[x.ship]).filter((sh) => sh && sh.videos?.length && !seen.has(sh.slug) && seen.add(sh.slug)).slice(0, 3); return vs.length ? `<h2>Mira los barcos por dentro</h2><div class="vh-grid">${vs.map((sh) => { const v = sh.videos.find((z) => z[2]) || sh.videos[0]; return `<article class="vh-ship">${videoFacade(v[0], v[1], v[2])}<h3><a href="/barcos/${sh.slug}/#videos">${esc(sh.name)}</a></h3></article>`; }).join('')}</div>` : ''; })()}
 <section class="faq"><h2>Preguntas frecuentes</h2>${faqs.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>
 ${related.length ? `<h2>Sigue buscando</h2><div class="chips">${related.map(([u, t]) => `<a class="chip" href="${u}">${esc(t)}</a>`).join('')}</div>` : ''}
 <p class="tip"><b>Consejo:</b> crea una <a href="/herramientas/alerta-precio/">alerta de precio</a> y te avisamos si alguna de estas salidas baja.</p>
