@@ -125,6 +125,9 @@
   document.addEventListener('click', (e) => {
     const b = e.target.closest('.yt');
     if (!b || b.querySelector('iframe')) return;
+    // Un solo vídeo a la vez: el que estaba sonando vuelve a su miniatura
+    document.querySelectorAll('.yt.playing').forEach((o) => { if (o !== b && o.dataset.orig) { o.innerHTML = o.dataset.orig; o.classList.remove('playing'); } });
+    b.dataset.orig = b.innerHTML; b.classList.add('playing');
     const f = document.createElement('iframe');
     f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.id}?autoplay=1&rel=0`;
     f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';

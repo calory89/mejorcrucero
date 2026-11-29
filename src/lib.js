@@ -106,7 +106,7 @@ export const scoreBadge = (n, big = false) => (n == null ? '' : `<span class="sc
 
 export function shipCard(s, opts = {}) {
   return `<article class="card ship-card" data-name="${esc(s.name.toLowerCase())}" data-line="${s.lineSlug}" data-size="${s.size}" data-gt="${s.gt}" data-year="${s.year}" data-ratio="${s.ratio ?? 0}" data-pax="${s.pax ?? 0}" data-tier="${s.tier}" data-sc="${s.sc ?? -1}" data-slug="${s.slug}">
-  <a class="card-link" href="/barcos/${s.slug}/"><div class="ship-art${s.photo ? ' has-photo' : ''}" style="--c:${s.color}">${shipVisual(s, 300)}${s.videos.length ? '<span class="pill pill-video">Vídeos</span>' : ''}${scoreBadge(s.sc)}${s.awards?.length ? `<span class="pill pill-award" title="${esc(s.awards.join(' · '))}">🏆 Premio ${new Date().getFullYear()}</span>` : ''}</div>
+  <a class="card-link" href="/barcos/${s.slug}/"><div class="ship-art${s.photo ? ' has-photo' : ''}" style="--c:${s.color}">${shipVisual(s, 300)}${s.videos.length ? `<span class="pill pill-video"><span aria-hidden="true">▶</span> ${s.videos.length} vídeo${s.videos.length > 1 ? 's' : ''}</span>` : ''}${scoreBadge(s.sc)}${s.awards?.length ? `<span class="pill pill-award" title="${esc(s.awards.join(' · '))}">🏆 Premio ${new Date().getFullYear()}</span>` : ''}</div>
   <div class="card-body"><h3>${esc(s.name)}</h3><p class="card-sub"><span>${esc(s.lineShort)}</span></p>
   <dl class="facts-dl"><div><dt>Año</dt><dd>${s.year}</dd></div><div><dt>Pasajeros</dt><dd>${fmt(s.pax)}</dd></div><div><dt title="Arqueo bruto por pasajero (GT/pasajero)">Espacio <small>GT/pax</small></dt><dd>${dec(s.ratio)}</dd></div></dl>${s.sailings?.length ? `<p class="has-offers">${s.sailings.length} salida${s.sailings.length > 1 ? 's' : ''} a la venta</p>` : ''}</div></a>
   <button class="fav" type="button" data-fav="${s.slug}" aria-label="Guardar ${esc(s.name)} en favoritos" aria-pressed="false">${ICON.heart}</button>
@@ -114,8 +114,18 @@ export function shipCard(s, opts = {}) {
 </article>`;
 }
 
+// Datos de cada vídeo (fecha, duración en s, visualizaciones, canal, insertable) sacados de la API de YouTube: src/data/vmeta.json
+export const VMETA = (() => { try { return JSON.parse(fs.readFileSync(path.resolve(path.dirname(new URL(import.meta.url).pathname), 'data', 'vmeta.json'), 'utf8')); } catch { return {}; } })();
+export const vDur = (sec) => sec ? (sec >= 3600 ? `${Math.floor(sec / 3600)}:${String(Math.floor(sec % 3600 / 60)).padStart(2, '0')}` : Math.floor(sec / 60)) + ':' + String(sec % 60).padStart(2, '0') : '';
+export const vViews = (n) => !n ? '' : n >= 1e6 ? (n / 1e6).toFixed(1).replace('.', ',') + ' M' : n >= 1e3 ? Math.round(n / 1e3) + ' mil' : String(n);
 export function videoFacade(id, title, es) {
-  return `<button class="yt" type="button" data-id="${id}"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="yt-play">${ICON.play}</span>${es ? '<span class="yt-es" aria-hidden="true">ES</span>' : ''}<span class="yt-title"><span class="sr">Reproducir vídeo: </span>${esc(title)}</span></button>`;
+  const m = VMETA[id] || [];
+  return `<button class="yt" type="button" data-id="${id}"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="yt-play">${ICON.play}</span>${es ? '<span class="yt-es" aria-hidden="true">ES</span>' : ''}${m[1] ? `<span class="yt-dur" aria-hidden="true">${vDur(m[1])}</span>` : ''}<span class="yt-title"><span class="sr">Reproducir vídeo: </span>${esc(title)}${m[3] ? `<small class="yt-ch">${esc(m[3].trim())}${m[2] ? ' · ' + vViews(m[2]) + ' visualizaciones' : ''}</small>` : ''}</span></button>`;
+}
+// Datos estructurados VideoObject (resultados de vídeo en Google)
+export function videoLd(id, title, desc) {
+  const m = VMETA[id]; if (!m || !m[0]) return null;
+  return { '@context': 'https://schema.org', '@type': 'VideoObject', name: title, description: desc || title, thumbnailUrl: [`https://i.ytimg.com/vi/${id}/hqdefault.jpg`], uploadDate: m[0], ...(m[1] ? { duration: `PT${Math.floor(m[1] / 60)}M${m[1] % 60}S` } : {}), embedUrl: `https://www.youtube-nocookie.com/embed/${id}`, contentUrl: `https://www.youtube.com/watch?v=${id}`, ...(m[2] ? { interactionStatistic: { '@type': 'InteractionCounter', interactionType: { '@type': 'WatchAction' }, userInteractionCount: m[2] } } : {}), ...(m[3] ? { author: { '@type': 'Person', name: m[3].trim() } } : {}) };
 }
 
 // Enlace por Awin: la tienda recibe al visitante en la página exacta (ued) y clickref dice qué página de MejorCrucero lo mandó
@@ -275,7 +285,7 @@ ${analytics ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){dat
 <details class="settings"><summary class="icon-btn set-aa" aria-label="Ajustes de lectura: modo oscuro, contraste y tamaño de letra" title="Ajustes de lectura"><span aria-hidden="true">Aa</span></summary><div class="settings-pop"><button class="set-btn js-theme" type="button">${ICON.moon}<span>Modo oscuro</span></button><button class="set-btn js-contrast" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><span>Alto contraste</span></button><button class="set-btn js-textsize" type="button"><span aria-hidden="true" class="set-i">A</span><span>Texto más grande</span></button></div></details>
 <a class="btn btn-sm nav-cta" href="/herramientas/alerta-precio/">Crear alerta</a>
 <details class="burger"><summary aria-label="Abrir menú">${ICON.menu}</summary><nav class="burger-nav" aria-label="Menú completo"><ul>
-${[['/', 'Inicio'], ['/ofertas/chollos/', 'Chollos de hoy'], ...NAV, ['/navieras/', 'Navieras'], ['/rankings/', 'Rankings'], ['/guias/', 'Guías'], ['/puertos/', 'Puertos'], ['/metodologia/', 'Cómo puntuamos'], ['/comparativas/', 'Comparativas de navieras'], ['/meses/', 'Cruceros por mes'], ['/excursiones/', 'Excursiones'], ['/mis-cruceros/', 'Mis cruceros y favoritos'], ['/herramientas/asistente/', 'Asistente IA']].map(([u, n]) => `<li><a href="${u}">${n}</a></li>`).join('')}
+${[['/', 'Inicio'], ['/ofertas/chollos/', 'Chollos de hoy'], ...NAV, ['/navieras/', 'Navieras'], ['/rankings/', 'Rankings'], ['/videos/', 'Vídeos de barcos'], ['/guias/', 'Guías'], ['/puertos/', 'Puertos'], ['/metodologia/', 'Cómo puntuamos'], ['/comparativas/', 'Comparativas de navieras'], ['/meses/', 'Cruceros por mes'], ['/excursiones/', 'Excursiones'], ['/mis-cruceros/', 'Mis cruceros y favoritos'], ['/herramientas/asistente/', 'Asistente IA']].map(([u, n]) => `<li><a href="${u}">${n}</a></li>`).join('')}
 </ul></nav></details>
 </div></header>
 ${crumbHtml}

@@ -1290,3 +1290,24 @@ body:has(.m-cta) .locale-bar{bottom:calc(90px + env(safe-area-inset-bottom))!imp
 
 [data-theme=dark] .cmp-t td.best,[data-theme=dark] .cmp-t .best{background:#103626;color:#b9f3d4}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .cmp-t td.best,:root:not([data-theme=light]) .cmp-t .best{background:#103626;color:#b9f3d4}}
+
+/* ---- Vídeos v2 (ronda 1, 29-nov) ---- */
+.yt{box-shadow:0 1px 0 rgba(0,0,0,.04),0 8px 24px -12px rgba(2,32,71,.45);transition:transform .18s,box-shadow .18s}
+.yt:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(2,32,71,.55)}
+.yt:focus-visible{outline:3px solid var(--flag-y,#ffd23f);outline-offset:3px}
+.yt-play svg{width:62px;height:auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45));transition:transform .18s}
+.yt:hover .yt-play svg{transform:scale(1.12)}
+.yt .yt-dur{position:absolute;top:8px;right:8px;z-index:2;background:rgba(0,0,0,.78);color:#fff;font:700 .72rem/1 var(--sans);padding:4px 6px;border-radius:5px;letter-spacing:.02em}
+.yt .yt-title .yt-ch{display:block!important;margin-top:3px;font:500 .72rem/1.2 var(--sans);opacity:.85}
+.yt-es{box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.yt.playing{box-shadow:0 0 0 3px var(--flag-y,#ffd23f),0 14px 30px -12px rgba(2,32,71,.55)}
+.one-v{grid-template-columns:minmax(0,640px)!important;display:grid!important}.one-v>*{flex:none!important}
+.vh-filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.vh-filters .chip.on{background:var(--navy,#0b2a5b);color:#fff}
+.vh-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.vh-grid .vh-ship{margin:0}.vh-grid h3{margin:10px 0 2px;font-size:1.05rem}.vh-meta{margin:0;font-size:.88rem;color:var(--muted)}
+.vh-only-es .vh-ship[data-es="0"]{display:none}
+.vh-cap{margin:0 0 6px;font-weight:700;font-size:.92rem}
+@media (prefers-reduced-motion:reduce){.yt,.yt-play svg{transition:none}.yt:hover{transform:none}}
+.btn-video span{color:#e11d48;font-size:.9em}.btn-video small{font-weight:500;opacity:.75}
+.actions .btn-video{order:2}

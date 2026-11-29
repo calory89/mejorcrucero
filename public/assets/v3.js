@@ -651,3 +651,6 @@
 
 // Teclado: Escape cierra los paneles de filtros abiertos y devuelve el foco a su botón
 document.addEventListener('keydown', (e) => { if (e.key !== 'Escape') return; document.querySelectorAll('.offer-filter details[open], .more-acts[open]').forEach((d) => { d.open = false; d.querySelector('summary')?.focus(); }); });
+
+// /videos/: filtro "solo en español"
+(() => { const g = document.querySelector('.vh-filters'); if (!g) return; g.addEventListener('click', (e) => { const b = e.target.closest('[data-vf]'); if (!b) return; g.querySelectorAll('[data-vf]').forEach((x) => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); }); document.body.classList.toggle('vh-only-es', b.dataset.vf === 'es'); }); })();
