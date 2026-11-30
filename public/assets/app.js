@@ -274,6 +274,7 @@
     const grid = $('#ship-grid'), more = $('#more');
     const PER = 24; let shown = PER, touched = false;
     for (const [k, v] of qs) if (filters[k]) { filters[k].value = v; touched = true; }
+    document.addEventListener('click', (e) => { if (!e.target.closest('.js-ship-reset')) return; for (const el of filters.elements) { if (!el.name || el.name === 'orden') continue; if (el.type === 'checkbox') el.checked = false; else el.value = ''; } apply(); });
     const apply = async (resetPage = true) => {
       if (resetPage) shown = PER;
       const ships = await getShips();

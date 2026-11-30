@@ -1401,3 +1401,8 @@ html body .hero .search-big button.btn.js-ab>span{color:#0b1f4b!important}
 .side-card .share .btn{width:100%;justify-content:center;white-space:nowrap;min-width:0}
 .side-card .share .btn-wa{grid-column:1/-1}
 @media (max-width:700px){.hub-tools{padding-bottom:6px!important;margin-bottom:0!important}.hub-tools+.block{padding-top:10px!important}}
+
+/* Ronda 13: estado vacío de filtros */
+.mc-empty{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:16px 18px;border:2px dashed var(--line,#cfd6e4);border-radius:14px;background:var(--sea-2,#f2f6fc);margin:12px 0}
+.mc-empty[hidden]{display:none}
+.mc-empty b{flex-basis:100%;font-size:1.02rem}

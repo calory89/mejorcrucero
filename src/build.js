@@ -318,7 +318,7 @@ function shipsIndex() {
   </form><h2 class="sr">Resultados</h2><p class="muted small" id="count" aria-live="polite">${ships.length} barcos</p><p class="small"><button class="btn btn-ghost btn-sm js-surprise" type="button">Sorpréndeme</button> <a class="small" href="/metodologia/">Cómo calculamos la nota</a></p>
   <div class="grid" id="ship-grid">${sorted.slice(0, 24).map((s) => shipCard(s)).join('')}</div>
   <p class="center"><button class="btn btn-ghost" id="more" type="button">Ver más barcos</button></p>
-  <p class="empty" id="empty" hidden>No hay barcos con esos filtros. <a href="/barcos/">Ver todos</a>.</p>
+  <div class="empty mc-empty" id="empty" hidden><b>Ningún barco cumple todos los filtros.</b> <button type="button" class="btn btn-sm js-ship-reset">Quitar todos los filtros</button> <a class="btn btn-sm btn-ghost" href="/barcos/?tag=video">Ver los barcos con vídeo</a></div>
   <details class="az"><summary>Lista completa de barcos de la A a la Z</summary><ul class="az-list">${az.map((s) => `<li><a href="/barcos/${s.slug}/">${esc(s.name)}</a></li>`).join('')}</ul></details></section>`;
   return layout({ title: 'Todos los barcos de crucero: fichas, vídeos y comparador', desc: `Fichas de ${ships.length} barcos de crucero de MSC, Costa, Royal Caribbean, Norwegian y más: tamaño, año, pasajeros, espacio, vídeos y foro.`, url: '/barcos/', body, crumbs: [['Inicio', '/'], ['Barcos', '/barcos/']] });
 }
