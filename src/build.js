@@ -33,6 +33,7 @@ const VMETA = readJson('vmeta.json', {});
 const VIDEO_ALIAS = { 'scarlet-lady': 'virgin-voyages-scarlet-lady' };
 const photos = readJson('photos.json', {});
 const portPhotos = readJson('port_photos.json', {});
+const GALLERY = readJson('gallery.json', {}); // fotos con licencia libre por barco (tools/gallery_build.py): [thumb, grande, w, h, zona, título, autor, licencia, página de origen, url de la licencia]
 // SAILINGS=ruta permite probar el motor con un fichero de prueba local (nunca se publica)
 const rawSailings = process.env.SAILINGS ? JSON.parse(fs.readFileSync(process.env.SAILINGS, 'utf8')) : readJson('sailings.json', []);
 // Control de calidad de las salidas antes de publicar: lo que no pasa se aparta y se cuenta en /estado/
@@ -134,6 +135,9 @@ const ships = [...readCsv('ships.csv').map((r) => ({ ...r, source: SOURCES[0][1]
   // Solo vídeos públicos e insertables (vmeta.json, API de YouTube); primero los que están en español y luego los más vistos
   const ids = new Set(); s.videos = vids.filter(([id]) => !ids.has(id) && ids.add(id) && (VMETA[id] ? VMETA[id][4] : true)).sort((a, b) => (+!!b[2] - +!!a[2]) || ((VMETA[b[0]]?.[2] || 0) - (VMETA[a[0]]?.[2] || 0)));
   s.photo = photos[s.slug] ? { ...photos[s.slug] } : null;
+  s.gallery = GALLERY[s.slug] || [];
+  // Sin foto principal propia: usamos la primera foto exterior libre de la galería (enlazada a su origen, con autor y licencia)
+  if (!s.photo) { const g = s.gallery.find((x) => x[4] === 'exterior'); if (g) s.photo = { thumb: g[0], large: g[1], hi: g[1] !== g[0], ratio: Math.round((g[2] / g[3]) * 100) / 100, author: g[6], license: g[7], page: g[8], remote: true }; }
   // Fotos servidas desde nuestro dominio (más rápido y sin cookies de terceros); el crédito enlaza a Commons.
   // Fotos servidas desde nuestro dominio (640 y 1280 px, sin cookies de terceros); el crédito enlaza a Commons.
   s.sailings = sailings.filter((x) => x.ship === s.slug);
@@ -199,7 +203,7 @@ const destCard = (d, extra = '') => { const ph = portPhotos[DEST_PHOTO[d.slug]] 
 
 // ---------- páginas ----------
 const featured = ['norwegian-prima', 'costa-smeralda', 'carnival-celebration', 'msc-world-europa', 'icon-of-the-seas', 'costa-toscana', 'msc-grandiosa', 'wonder-of-the-seas', 'msc-euribia', 'msc-seashore'].map((k) => bySlug[k]).filter(Boolean);
-const heroShip = featured.find((s) => s.photo) || featured[0];
+const heroShip = featured.find((s) => s.photo && !s.photo.remote) || featured[0];
 const totalVideos = ships.reduce((a, s) => a + s.videos.length, 0);
 
 function home() {
@@ -351,6 +355,28 @@ function scoreSection(s) {
   <p class="small"><a href="/metodologia/">Cómo calculamos la nota</a> · <a href="/rankings/">Ver el ranking completo</a></p>${shareBar(`El ${s.name} tiene un ${s.sc}/100 en MejorCrucero:`, '/barcos/' + s.slug + '/')}</section>`;
 }
 
+const GZ = [['exterior', 'Exterior'], ['cubierta', 'Cubiertas'], ['piscina', 'Piscinas'], ['restaurante', 'Restaurantes'], ['bar', 'Bares'], ['camarote', 'Camarotes'], ['teatro', 'Teatro y shows'], ['zonas comunes', 'Zonas comunes'], ['ocio', 'Ocio y casino'], ['deporte', 'Deporte'], ['gimnasio', 'Gimnasio'], ['spa', 'Spa'], ['puente', 'Puente de mando']];
+const GZL = Object.fromEntries(GZ);
+const galSrc = (u) => (/flickr/.test(u) ? 'Flickr' : 'Wikimedia Commons');
+function gallerySection(s) {
+  const g = s.gallery;
+  if (!g.length) return '';
+  const cnt = {}; g.forEach((x) => { cnt[x[4]] = (cnt[x[4]] || 0) + 1; });
+  const zs = GZ.filter(([k]) => cnt[k]);
+  const inside = g.filter((x) => !['exterior', 'cubierta', 'puente'].includes(x[4])).length;
+  const miss = ['restaurante', 'camarote', 'piscina', 'gimnasio', 'spa'].filter((k) => !cnt[k]).map((k) => GZL[k].toLowerCase());
+  const alt = (x) => `${GZL[x[4]] || 'Foto'} del ${s.name}${x[5] ? `: ${x[5]}` : ''}`.slice(0, 140);
+  return `<section id="fotos" class="block gal"><div class="block-h"><h2>${g.length} foto${g.length > 1 ? 's' : ''} del ${esc(s.name)}${inside ? ' por dentro y por fuera' : ''}</h2><p class="vh-sum">${zs.map(([k, l]) => `${cnt[k]} ${l.toLowerCase()}`).join(' · ')}</p></div>
+  ${zs.length > 1 ? `<div class="gal-f chips" role="group" aria-label="Filtrar fotos por zona"><button type="button" class="chip on" data-z="" aria-pressed="true">Todas (${g.length})</button>${zs.map(([k, l]) => `<button type="button" class="chip" data-z="${k}" aria-pressed="false">${l} (${cnt[k]})</button>`).join('')}</div>` : ''}
+  <ul class="gal-g">${g.map((x, i) => `<li data-z="${esc(x[4])}"><button type="button" class="gal-i" data-i="${i}" data-full="${esc(x[1])}" data-cap="${esc(alt(x))}" data-cr="${esc(`${x[6] || 'Autor desconocido'} · ${x[7]} · ${galSrc(x[8])}`)}" data-src="${esc(x[8])}" aria-label="Ampliar: ${esc(alt(x))}"><img src="${esc(x[0])}" alt="${esc(alt(x))}" width="${x[2] || 640}" height="${x[3] || 427}" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="gal-z">${esc(GZL[x[4]] || '')}</span></button><small class="gal-c"><a href="${esc(x[8])}" target="_blank" rel="noopener nofollow">${esc((x[6] || 'Autor desconocido').slice(0, 40))}</a> · ${esc(x[7])}</small></li>`).join('')}</ul>
+  <p class="muted small">Fotos reales con licencia libre (Creative Commons o dominio público) publicadas en ${[...new Set(g.map((x) => galSrc(x[8])))].join(' y ')} por sus autores; pulsa el nombre para ver la original y su licencia. Pueden ser de antes de alguna reforma.${miss.length ? ` Aún no tenemos fotos libres de: ${esc(miss.join(', '))}.${s.videos.length ? ' Los <a href="#videos">vídeos</a> sí los enseñan.' : ''}` : ''}</p>
+  <dialog class="gal-dlg" aria-label="Foto ampliada"><form method="dialog" class="modal-x"><button aria-label="Cerrar">×</button></form><button type="button" class="gal-nav gal-prev" aria-label="Foto anterior">‹</button><figure><img alt="" referrerpolicy="no-referrer"><figcaption><b class="gal-dc"></b><small><a class="gal-ds" target="_blank" rel="noopener nofollow"></a></small></figcaption></figure><button type="button" class="gal-nav gal-next" aria-label="Foto siguiente">›</button></dialog>
+  </section>`;
+}
+function galleryLd(s) {
+  return { '@context': 'https://schema.org', '@type': 'ImageGallery', name: `Fotos del ${s.name}`, about: s.name, image: s.gallery.slice(0, 12).map((x) => ({ '@type': 'ImageObject', contentUrl: x[1], thumbnailUrl: x[0], name: `${GZL[x[4]] || 'Foto'} del ${s.name}`, creator: { '@type': 'Person', name: x[6] || 'Desconocido' }, license: x[9] || x[8], acquireLicensePage: x[8], creditText: `${x[6] || 'Desconocido'} / ${x[7]}`, copyrightNotice: x[6] || undefined })) };
+}
+
 function shipPage(s) {
   const L = LINES[s.line];
   const simD = (o) => Math.abs(o.gt - s.gt) / 20000 + (o.tier === s.tier ? 0 : 1.5) + Math.abs((o.sc ?? 60) - (s.sc ?? 60)) / 10 + Math.abs(o.year - s.year) / 8 + (o.line === s.line ? -0.5 : 0);
@@ -407,11 +433,12 @@ function shipPage(s) {
   <div class="ship-hero-art">${s.photo ? `<img src="${esc(s.photo.thumb)}"${s.photo.hi ? ` srcset="${esc(s.photo.thumb)} 640w, ${esc(s.photo.large)} 1280w${/\/img\/barcos\/.+-1280\.webp$/.test(String((s.photo.large))) ? `, ${String((s.photo.large)).replace('-1280.webp', '-960.webp')} 960w` : ''}" sizes="(max-width: 900px) 100vw, 560px"` : ''} alt="${esc(s.name)}" width="640" height="${Math.round(640 / (s.photo.ratio || 1.6))}" fetchpriority="high" decoding="async" class="ship-photo">${s.videos.length ? `<a class="hero-vlink" href="#videos"><span aria-hidden="true">▶</span> Ver ${s.videos.length > 1 ? `sus ${s.videos.length} vídeos` : 'el vídeo'}</a>` : ''}${photoCredit(s)}` : s.videos.length ? `<div class="hero-video">${videoFacade(s.videos[0][0], s.videos[0][1], s.videos[0][2]).replace('loading="lazy"', 'fetchpriority="high"')}<p class="credit">Aún no tenemos foto libre del ${esc(s.name)}: mira cómo es en vídeo.</p></div>` : `<div aria-hidden="true">${shipSvg(s, 460)}</div>`}</div>
 </div></section>
 
-<nav class="tabs-nav wrap" aria-label="Secciones de la ficha"><a href="#nota">Nota</a>${s.sailings.length ? '<a href="#salidas">Ofertas</a>' : ''}<a href="#reservar">Dónde reservar</a>${s.videos.length ? `<a href="#videos">Vídeos (${s.videos.length})</a>` : '<a href="#videos">Vídeos</a>'}<a href="#foro">Opiniones</a><a href="#camarotes">Camarotes</a><a href="#ficha">Ficha técnica</a></nav>
+<nav class="tabs-nav wrap" aria-label="Secciones de la ficha">${s.gallery.length ? `<a href="#fotos">Fotos (${s.gallery.length})</a>` : ''}<a href="#nota">Nota</a>${s.sailings.length ? '<a href="#salidas">Ofertas</a>' : ''}<a href="#reservar">Dónde reservar</a>${s.videos.length ? `<a href="#videos">Vídeos (${s.videos.length})</a>` : '<a href="#videos">Vídeos</a>'}<a href="#foro">Opiniones</a><a href="#camarotes">Camarotes</a><a href="#ficha">Ficha técnica</a></nav>
 <div class="wrap ship-grid">
 <div class="ship-main">
   <section class="block forwhom"><h2>¿Es para ti?</h2><div class="fw"><div><h3 class="h-sm">Ideal para</h3><ul>${fw.yes.map((x) => `<li>${esc(cap(x))}</li>`).join('')}</ul></div>${fw.no.length ? `<div><h3 class="h-sm">Mejor no si…</h3><ul>${fw.no.map((x) => `<li>${esc(cap(x))}</li>`).join('')}</ul></div>` : ''}</div><p class="muted small">Orientación basada en el tamaño, la gama, la edad y el espacio del barco. Las opiniones de la comunidad, más abajo.</p></section>
 
+  ${gallerySection(s)}
   ${scoreSection(s)}
 
   ${s.sailings.length ? `<section class="block" id="salidas"><h2>Ofertas del ${esc(s.name)} (${s.sailings.length} salidas)</h2><div class="grid rail-m">${[...s.sailings].filter((x) => new Date(x.date) > new Date()).sort((a, b) => OFF.deal(b).score - OFF.deal(a).score).slice(0, 6).map(sailingCard).join('')}</div>${s.sailings.length >= 6 ? `<p><a class="btn btn-ghost btn-sm" href="/ofertas/barco-${s.slug}/">Ver las ${s.sailings.length} salidas con filtros y calendario de precios</a></p><p class="small muted"><a href="/data/historial/${s.slug}.csv" download>Descargar el historial de precios (CSV)</a></p>` : ''}${s.sailings.length > 6 ? `<details class="az"><summary>Ver todas las fechas</summary><ul class="az-list">${s.sailings.map((x) => `<li><a href="/salidas/${x.id}/">${x.date} · ${x.nights} noches · ${esc(x.depart_port)} · ${eur(RP(x))}</a></li>`).join('')}</ul></details>` : ''}${shipCalendar(s)}</section>${tripBox(s.sailings[0].depart_port.split(' (')[0], { sid: 'barco-' + s.slug, title: `¿Embarcas en ${s.sailings[0].depart_port}? Hotel, traslado y vuelo` })}` : ''}
@@ -491,8 +518,9 @@ ${s.sailings.length ? `<div class="m-cta"><div><small>desde</small><b>${eur(Math
     crumbs: [['Inicio', '/'], ['Barcos', '/barcos/'], [L.short, `/navieras/${s.lineSlug}/`], [s.name, page]],
     schema: [
       { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+      ...(s.gallery.length ? [galleryLd(s)] : []),
       ...s.videos.slice(0, 3).map(([id, t]) => videoLd(id, t, `Vídeo del barco de crucero ${s.name} (${L.short}) en YouTube: ${t}`)).filter(Boolean),
-      ...(s.sailings.length || s.sc != null ? [{ '@context': 'https://schema.org', '@type': 'Product', name: `Crucero en el ${s.name}`, brand: { '@type': 'Brand', name: L.short }, ...(s.photo ? { image: SITE + s.photo.thumb } : {}), ...(AWARDS[s.slug] ? { award: AWARDS[s.slug].map((t) => `Premios MejorCrucero ${new Date().getFullYear()}: ${t}`) } : {}), ...(s.sc != null ? { review: { '@type': 'Review', author: { '@type': 'Organization', name: 'MejorCrucero' }, name: `MejorCrucero Score del ${s.name}`, reviewRating: { '@type': 'Rating', ratingValue: s.sc, bestRating: 100, worstRating: 0 } } } : {}), ...(s.sailings.length ? { offers: { '@type': 'AggregateOffer', priceCurrency: 'EUR', lowPrice: Math.min(...s.sailings.map(RP)), offerCount: s.sailings.length } } : {}), ...(ratings['barco:' + s.slug]?.n >= 1 ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: ratings['barco:' + s.slug].avg, bestRating: 5, worstRating: 1, ratingCount: ratings['barco:' + s.slug].n } } : {}) }] : []),
+      ...(s.sailings.length || s.sc != null ? [{ '@context': 'https://schema.org', '@type': 'Product', name: `Crucero en el ${s.name}`, brand: { '@type': 'Brand', name: L.short }, ...(s.photo ? { image: /^https?:/.test(s.photo.thumb) ? s.photo.thumb : SITE + s.photo.thumb } : {}), ...(AWARDS[s.slug] ? { award: AWARDS[s.slug].map((t) => `Premios MejorCrucero ${new Date().getFullYear()}: ${t}`) } : {}), ...(s.sc != null ? { review: { '@type': 'Review', author: { '@type': 'Organization', name: 'MejorCrucero' }, name: `MejorCrucero Score del ${s.name}`, reviewRating: { '@type': 'Rating', ratingValue: s.sc, bestRating: 100, worstRating: 0 } } } : {}), ...(s.sailings.length ? { offers: { '@type': 'AggregateOffer', priceCurrency: 'EUR', lowPrice: Math.min(...s.sailings.map(RP)), offerCount: s.sailings.length } } : {}), ...(ratings['barco:' + s.slug]?.n >= 1 ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: ratings['barco:' + s.slug].avg, bestRating: 5, worstRating: 1, ratingCount: ratings['barco:' + s.slug].n } } : {}) }] : []),
     ],
   });
 }
@@ -1549,7 +1577,7 @@ write('data/config.json', JSON.stringify({ api: CONFIG.api, ab: CONFIG.ab, fx })
   const sailById = Object.fromEntries(sailings.map((x) => [x.id, x]));
   const shipBySlug = Object.fromEntries(ships.map((x) => [x.slug, x]));
   const lastmod = (u) => { const m = /^\/salidas\/([^/]+)\/$/.exec(u); const x = m && sailById[m[1]]; return (x?.updated || BUILD_DATE).slice(0, 10); };
-  const img = (u) => { const m = /^\/barcos\/([^/]+)\/$/.exec(u); const s = m && shipBySlug[m[1]]; return s?.photo?.thumb ? `<image:image><image:loc>${SITE}${s.photo.large || s.photo.thumb}</image:loc></image:image>` : ''; };
+  const img = (u) => { const m = /^\/barcos\/([^/]+)\/$/.exec(u); const s = m && shipBySlug[m[1]]; return s?.photo?.thumb ? `<image:image><image:loc>${/^https?:/.test(s.photo.large || s.photo.thumb) ? '' : SITE}${esc(s.photo.large || s.photo.thumb)}</image:loc></image:image>` : ''; };
   const groups = { salidas: [], barcos: [], ofertas: [], paginas: [] };
   for (const p of pages) { if (p.noindex) continue; const g = p.url.startsWith('/salidas/') ? 'salidas' : p.url.startsWith('/barcos/') ? 'barcos' : p.url.startsWith('/ofertas/') || p.url.startsWith('/ultima-hora/') ? 'ofertas' : 'paginas'; groups[g].push(p.url); }
   const files = [];

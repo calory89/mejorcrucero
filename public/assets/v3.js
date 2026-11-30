@@ -671,3 +671,30 @@ document.addEventListener('click', async (e) => { const b = e.target.closest('.j
 // Atajos de /barcos/: marca el que está activo
 (() => { const q = location.search; if (!q) return; document.querySelectorAll('.qk-ships a[href^="?"]').forEach((a) => { if (a.getAttribute('href') === q) { a.classList.add('on'); a.setAttribute('aria-current', 'true'); } }); })();
 
+
+// Galería de fotos del barco: filtro por zona y visor a pantalla completa
+(() => {
+  const sec = document.getElementById('fotos'); if (!sec) return;
+  const items = [...sec.querySelectorAll('.gal-g li')], dlg = sec.querySelector('.gal-dlg');
+  sec.querySelector('.gal-f')?.addEventListener('click', (e) => {
+    const b = e.target.closest('.chip'); if (!b) return;
+    sec.querySelectorAll('.gal-f .chip').forEach((c) => { const on = c === b; c.classList.toggle('on', on); c.setAttribute('aria-pressed', on); });
+    items.forEach((li) => { li.hidden = !!b.dataset.z && li.dataset.z !== b.dataset.z; });
+  });
+  if (!dlg || !dlg.showModal) return;
+  const im = dlg.querySelector('img'), cap = dlg.querySelector('.gal-dc'), src = dlg.querySelector('.gal-ds');
+  let cur = 0;
+  const vis = () => items.filter((li) => !li.hidden).map((li) => li.querySelector('.gal-i'));
+  const show = (b) => { cur = +b.dataset.i; im.src = b.dataset.full; im.alt = b.dataset.cap; cap.textContent = b.dataset.cap; src.textContent = b.dataset.cr + ' ↗'; src.href = b.dataset.src; };
+  const step = (d) => { const v = vis(); const k = v.findIndex((b) => +b.dataset.i === cur); if (v.length) show(v[(k + d + v.length) % v.length]); };
+  sec.addEventListener('click', (e) => { const b = e.target.closest('.gal-i'); if (!b) return; show(b); dlg.showModal(); });
+  im.addEventListener('error', () => { const b = items[cur]?.querySelector('.gal-i img'); if (b && im.src !== b.src) im.src = b.src; });
+  dlg.querySelector('.gal-prev').addEventListener('click', () => step(-1));
+  dlg.querySelector('.gal-next').addEventListener('click', () => step(1));
+  dlg.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+  let x0 = null; dlg.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  dlg.addEventListener('touchend', (e) => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) step(dx < 0 ? 1 : -1); x0 = null; });
+  // Foto que ya no existe en el origen: se quita en vez de dejar un hueco roto
+  items.forEach((li) => li.querySelector('img')?.addEventListener('error', () => { li.remove(); }));
+})();
