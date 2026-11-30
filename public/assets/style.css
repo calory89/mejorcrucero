@@ -1395,3 +1395,9 @@ html body .hero .search-big button.btn.js-ab>span{color:#0b1f4b!important}
 .m-cta .m-cta-n{font-size:.68rem;font-weight:600;opacity:.8}
 .m-cta .btn-sm[target=_blank]::after{content:none}
 .m-cta .btn-sm>span::after{content:" ↗"/"";font-weight:800}
+
+/* Ronda 12: botones de compartir en la columna lateral, apilados y del mismo ancho */
+.side-card .share{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.side-card .share .btn{width:100%;justify-content:center;white-space:nowrap;min-width:0}
+.side-card .share .btn-wa{grid-column:1/-1}
+@media (max-width:700px){.hub-tools{padding-bottom:6px!important;margin-bottom:0!important}.hub-tools+.block{padding-top:10px!important}}
