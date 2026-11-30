@@ -1404,3 +1404,9 @@ html body .hero .search-big button.btn.js-ab>span{color:#0b1f4b!important}
 /* Ronda 14: desplegable del buscador de la cabecera más ancho en ordenador */
 @media (min-width:901px){.gsearch #gq-list{min-width:440px;right:auto}}
 #gq-list a{gap:10px}#gq-list a>small,#gq-list a>span:last-child{white-space:nowrap}
+
+/* Ronda 17: menos hueco bajo la cabecera de página en el móvil (mis cruceros, herramientas, calculadora, alertas…) */
+@media (max-width:700px){.page-h{padding-bottom:6px!important}.page-h .lead-p:last-child{margin-bottom:0}.page-h+.block{padding-top:14px!important}}
+/* /videos/ en el móvil: los atajos de naviera en una fila deslizable, para que se vea un vídeo en la primera pantalla */
+@media (max-width:700px){.vh-filters{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;padding-bottom:6px;margin-right:-16px;padding-right:16px;scrollbar-width:thin}.vh-filters .chip{flex:none}}
+@media (max-width:700px){.mine-start{padding-bottom:4px!important}.mine-start+.block,.mine-start~.mine-grid{margin-top:0}}
