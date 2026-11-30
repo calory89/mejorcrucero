@@ -17,19 +17,19 @@ export function makeBlog({ sailings, OFF, bySlug, LINES }) {
   const today = BUILD_DATE;
   const fromSpain = (x) => !!ES_PORTS[x.depart_port_slug];
   const uniq = (list, key = (x) => x.ship + '|' + x.date) => list.filter((x, i, a) => a.findIndex((y) => key(y) === key(x)) === i);
-  const byPpn = (a, b) => OFF.ppn(a) - OFF.ppn(b) || OFF.minPrice(a) - OFF.minPrice(b);
+  const byPpn = (a, b) => OFF.ppn(a) - OFF.ppn(b) || OFF.real(a).total - OFF.real(b).total;
   const posts = [];
 
-  const table = (list) => `<div class="table-wrap"><table class="rank-t keep-t"><thead><tr><th>Crucero</th><th>Salida</th><th>Noches</th><th>Desde</th><th>Por noche</th></tr></thead><tbody>${list.map((x) => `<tr><td><a href="${OFF.url(x)}">${esc(shipName(x))}</a><br><small>${esc(OFF.destName(x.destination, x))} · ${esc(lineName(x))}</small></td><td>${fshort(x.date)}<br><small>${esc(x.depart_port || '')}</small></td><td>${x.nights}</td><td><b>${eur(OFF.minPrice(x))}</b></td><td>${eur(OFF.ppn(x))}</td></tr>`).join('')}</tbody></table></div>`;
+  const table = (list) => `<div class="table-wrap"><table class="rank-t keep-t"><thead><tr><th>Crucero</th><th>Salida</th><th>Noches</th><th>Desde</th><th>Por noche</th></tr></thead><tbody>${list.map((x) => `<tr><td><a href="${OFF.url(x)}">${esc(shipName(x))}</a><br><small>${esc(OFF.destName(x.destination, x))} · ${esc(lineName(x))}</small></td><td>${fshort(x.date)}<br><small>${esc(x.depart_port || '')}</small></td><td>${x.nights}</td><td><b>${eur(OFF.real(x).total)}</b></td><td>${eur(OFF.ppn(x))}</td></tr>`).join('')}</tbody></table></div>`;
 
   function add({ slug, title, h1, desc, kicker, intro, list, sort = byPpn, min = 5, top = 10, faq = [], extra = '', related = [] }) {
     const L = uniq([...list].sort(sort));
     if (L.length < min) return;
     const T = L.slice(0, top);
-    const prices = L.map(OFF.minPrice), ppns = L.map(OFF.ppn);
+    const prices = L.map((x) => OFF.real(x).total), ppns = L.map(OFF.ppn);
     const stats = { n: L.length, min: Math.min(...prices), medPpn: median(ppns), lines: new Set(L.map((x) => x.line)).size, ports: [...new Set(L.map((x) => x.depart_port).filter(Boolean))] };
     const url = `/blog/${slug}/`;
-    const faqs = [[`¿Cuál es el crucero más barato?`, `El más barato ahora mismo es el ${shipName(T[0])} (${lineName(T[0])}) del ${fdate(T[0].date)}, ${T[0].nights} noches desde ${T[0].depart_port}, por ${eur(OFF.minPrice(T[0]))} por persona con tasas incluidas.`], [`¿Cuánto cuesta de media por noche?`, `La mediana es de ${eur(stats.medPpn)} por persona y noche entre las ${fmt(stats.n)} salidas que comparamos.`], ...faq.map((f) => (typeof f === 'function' ? f(L, stats) : f)).filter(Boolean)];
+    const faqs = [[`¿Cuál es el crucero más barato?`, `El más barato ahora mismo es el ${shipName(T[0])} (${lineName(T[0])}) del ${fdate(T[0].date)}, ${T[0].nights} noches desde ${T[0].depart_port}, por ${eur(OFF.real(T[0]).total)} por persona con tasas incluidas.`], [`¿Cuánto cuesta de media por noche?`, `La mediana es de ${eur(stats.medPpn)} por persona y noche entre las ${fmt(stats.n)} salidas que comparamos.`], ...faq.map((f) => (typeof f === 'function' ? f(L, stats) : f)).filter(Boolean)];
     const body = `<article class="wrap block guide blog-post">
 <p class="eyebrow">${esc(kicker)}</p>
 <h1>${esc(h1 || title)}</h1>
@@ -83,7 +83,7 @@ ${shareBar(`${h1 || title}:`, url)}
   // 12. Minicruceros de 2-4 noches desde España
   add({ slug: 'minicruceros-desde-espana', kicker: 'Escapadas', title: 'Minicruceros de 2 a 4 noches desde España: los más baratos', desc: (s) => `${fmt(s.n)} minicruceros de 2 a 4 noches con salida de España, desde ${eur(s.min)} por persona. Ideales para probar un crucero o para un puente.`,
     intro: (L, s) => `Un minicrucero es la forma más barata de probar un barco. Hay ${fmt(s.n)} salidas de 2 a 4 noches desde puertos españoles (${s.ports.slice(0, 5).join(', ')}) con precio publicado; la más barata cuesta ${eur(s.min)} por persona con tasas.`,
-    list: sailings.filter((x) => fromSpain(x) && x.nights >= 2 && x.nights <= 4 && x.date >= today), sort: (a, b) => OFF.minPrice(a) - OFF.minPrice(b), related: [['/ofertas/minicruceros/', 'Todos los minicruceros'], ['/ofertas/fin-de-semana/', 'Cruceros de fin de semana'], ['/guias/primer-crucero/', 'Guía: tu primer crucero']] });
+    list: sailings.filter((x) => fromSpain(x) && x.nights >= 2 && x.nights <= 4 && x.date >= today), sort: (a, b) => OFF.real(a).total - OFF.real(b).total, related: [['/ofertas/minicruceros/', 'Todos los minicruceros'], ['/ofertas/fin-de-semana/', 'Cruceros de fin de semana'], ['/guias/primer-crucero/', 'Guía: tu primer crucero']] });
   // 13. Chollos de la semana (nota de la oferta)
   add({ slug: 'chollos-de-cruceros-de-la-semana', kicker: 'Chollos', title: `Chollos de cruceros de la semana`, desc: (s) => `Las ${Math.min(10, s.n)} ofertas de crucero con mejor nota de precio esta semana (precio frente a cruceros parecidos e histórico), desde ${eur(s.min)}.`,
     intro: (L, s) => `Cada oferta lleva una nota de 0 a 100 que compara su precio real por noche con cruceros parecidos y con su propio histórico. Estas son las ${Math.min(10, s.n)} mejores de la semana del ${fdate(today)}, todas con nota de 85 o más.`,
@@ -95,7 +95,7 @@ ${shareBar(`${h1 || title}:`, url)}
   // 15. Por menos de 500 € desde España
   add({ slug: 'cruceros-baratos-menos-500-euros-desde-espana', kicker: 'Presupuesto', title: 'Cruceros por menos de 500 € saliendo de España', desc: (s) => `${fmt(s.n)} cruceros desde puertos españoles por menos de 500 € por persona con tasas, desde ${eur(s.min)}. Ordenados por precio por noche.`,
     intro: (L, s) => `Sí, se puede hacer un crucero desde España por menos de 500 € por persona con tasas incluidas: hay ${fmt(s.n)} salidas así ahora mismo, de ${s.lines} naviera${s.lines > 1 ? 's' : ''}. La de más noches dura ${Math.max(...L.map((x) => x.nights))}.`,
-    list: sailings.filter((x) => fromSpain(x) && x.date >= today && OFF.minPrice(x) < 500), related: [['/ofertas/menos-de-500-euros/', 'Todas por menos de 500 €'], ['/herramientas/precio-real/', 'Calcula el precio real con extras']] });
+    list: sailings.filter((x) => fromSpain(x) && x.date >= today && OFF.real(x).total < 500), related: [['/ofertas/menos-de-500-euros/', 'Todas por menos de 500 €'], ['/herramientas/precio-real/', 'Calcula el precio real con extras']] });
   // 16. Semana Santa 2027 (Domingo de Ramos 21-mar, Pascua 28-mar-2027)
   add({ slug: 'cruceros-semana-santa-2027', kicker: 'Fiestas', title: 'Cruceros de Semana Santa 2027: los más baratos', desc: (s) => `${fmt(s.n)} cruceros que salen en Semana Santa 2027 (del 18 al 28 de marzo), desde ${eur(s.min)} por persona con tasas.`,
     intro: (L, s) => `La Semana Santa de 2027 va del Domingo de Ramos, 21 de marzo, al Domingo de Resurrección, 28 de marzo. Hay ${fmt(s.n)} cruceros que salen entre el 18 y el 28 de marzo, ${fmt(L.filter(fromSpain).length)} de ellos desde España.`,
