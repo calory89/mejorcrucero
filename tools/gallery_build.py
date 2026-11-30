@@ -21,8 +21,8 @@ ZONES = [
     ('gimnasio', r'\b(gym|gymnasium|fitness|gimnasio|fitnessstudio|fitness ?center|fitness ?centre|workout|treadmill)'),
     ('spa', r'\b(spa|sauna|thermal suite|thalasso|massage|wellness|hammam|relaxation room)\b'),
     ('restaurante', r'(restaurant|ristorante|dining|dinning|dinner|buffet|windjammer caf|steakhouse|steak house|sushi|pizzeria|galley|speisesaal|trattoria|bistro|brasserie|\bgrill\b|marktrestaurant|food hall|eatery|teppanyaki|comedor|\bmdr\b)'),
-    ('bar', r'(\bbar\b|\bbars\b|lounge|\bpub\b|\bcafe\b|cafe\b|coffee|starbucks|cocktail|brewery|tavern|central perk)'),
-    ('piscina', r'(\bpool|piscina|jacuzzi|whirlpool|hot ?tub|aqua ?park|water ?park|waterslide|water ?slide|splash|\blido\b|solarium|beach club|swimming|infinity)'),
+    ('bar', r'(\bbar\b(?! harbou?r)|\bbars\b|lounge|\bpub\b|\bcafe\b|cafe\b|coffee|starbucks|cocktail|brewery|tavern|central perk)'),
+    ('piscina', r'(\bpool|piscina|jacuzzi|whirlpool|hot ?tub|aqua ?park|water ?park|waterslide|water ?slide|splash|\blido\b|solarium|beach club|swimming|infinity pool)'),
     ('camarote', r'(cabin|stateroom|\bsuite|kabine|camarote|cabina|balcony room|inside room|bedroom|bathroom|veranda)'),
     ('teatro', r'(theat|teatro|showroom|show lounge|auditorium|\bstage\b|aqua ?show|cinema|movie)'),
     ('ocio', r'(casino|nightclub|night club|\bdisco\b|arcade|kids ?club|kids\' club|youth club|bowling|laser tag|escape room|karaoke|bumper car|go.?kart)'),
@@ -39,7 +39,10 @@ MAXN = 24
 GENERIC_EXTRA = {'star-princess', 'sun-princess', 'legend-of-the-seas', 'rotterdam', 'queen-elizabeth', 'royal-princess', 'island-princess', 'coral-princess', 'sky-princess', 'regal-princess', 'crown-princess', 'grand-princess', 'queen-anne', 'queen-victoria', 'star-pride', 'norwegian-star', 'norwegian-sun', 'norwegian-spirit', 'viking-star', 'viking-sky', 'wind-star', 'silver-cloud', 'star-flyer', 'sea-cloud-ii', 'paul-gauguin', 'richard-with', 'kong-harald', 'pride-of-america', 'disney-magic', 'spirit-of-discovery', 'spirit-of-adventure', 'crystal-symphony', 'world-navigator', 'explorer-of-the-seas', 'star-legend', 'star-breeze', 'wind-spirit', 'silver-wind', 'europa-2', 'sky'}
 
 def generic(s): return ' ' not in s['name'].strip() or s['slug'] in GENERIC_EXTRA
+OTHERS_ALL = sorted({norm(x['name']) for x in ships}, key=len, reverse=True)
+PLACEY = re.compile(r'\b(opposite|harbou?r|port of|anchored|moored|departing|arriving|leaving|gondol|tramway|cable car|aerial|panoramio|chantiers|shipyard|werft|construction)\b', re.I)
 def zone_of(text):
+    if PLACEY.search(text): return 'exterior'
     for z, r in ZR:
         if r.search(text): return z
     return 'exterior'
@@ -82,11 +85,18 @@ def commons(s):
         other_ship = any(re.match(r'Category:.+\(ship, \d{4}\)', c) and norm(re.sub(r' \(ship.*', '', c[9:])) == nn and not (catname and catname in c) for c in cats)
         if incat: ok = True
         elif gen: ok = False
-        else: ok = name_in(nn, title) and not other_ship and bool(SHIPW.search(fold(title + ' ' + ' '.join(cats) + ' ' + (v.get('desc') or ''))))
+        else: ok = name_in(nn, title) and not other_ship and bool(SHIPW.search(fold(title + ' ' + ' '.join(c for c in cats if nn in norm(c)))))
         if not ok: continue
-        ccat = ' '.join(re.sub(r'(?i)exterior and interior views of|views of', ' ', c[9:]) for c in cats if '(ship,' not in c and not re.search(r'(?i)windjammer|parade|sail ?\d|regatta', c))
-        txt = fold(' '.join([title, ccat, (v.get('desc') or '')[:200]]))
+        dy = re.search(r'(1[89]\d\d|20\d\d)', v.get('date') or '')
+        if dy and s.get('year') and int(dy.group(1)) < s['year'] - 3 and not incat: continue  # foto anterior al barco: es otro con el mismo nombre
+        # zona: el título manda; de las categorías solo valen las de barcos/cruceros (p. ej. "Swimming pools on cruise ships"), nunca las de lugares
+        ccat = ' '.join(re.sub(r'(?i)exterior and interior views of|views of', ' ', c[9:]) for c in cats if '(ship,' not in c and re.search(r'(?i)\b(ships?|cruise|aboard|on board)\b', c) and not re.search(r'(?i)windjammer|parade|sail ?\d|regatta|\bin\b [A-Z]', c))
+        txt = norm(title)
+        if zone_of(txt) == 'exterior': txt = norm(title + ' ' + ccat)
+        for o in OTHERS_ALL:
+            if o in txt: txt = txt.replace(o, ' ')
         z = zone_of(txt)
+        if z in ('cubierta', 'puente') and not name_in(nn, title): continue  # popa o chimenea de otro barco del mismo puerto
         if v.get('page') == (photos.get(s['slug']) or {}).get('page'): continue
         out.append(dict(th=re.sub(r'/960px-', '/500px-', v['th']), lg=big(v['th'], v.get('w')), w=v.get('tw') or 640, h=v.get('thh') or 427, z=z, t=clean_title(title, s['name']), a=re.sub(r'\s*[\u2014\u2013]\s*', ' - ', (v.get('art') or '').strip())[:80], lic=v.get('lic'), page=v.get('page'), licu=v.get('licu') or '', q=(v.get('w') or 0) * (v.get('h') or 0), src='c'))
     return out
