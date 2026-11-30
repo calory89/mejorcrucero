@@ -1371,3 +1371,15 @@ html body .hero .search-big button.btn.js-ab>span{color:#0b1f4b!important}
 @media (max-width:700px){html body section.port-h.hub-h{padding:136px 20px 22px!important}html body section.hub-h>div{padding:0!important}}
 /* ronda 8 */
 @media (max-width:700px){.port-h .actions{display:grid;grid-template-columns:1fr;gap:10px}.port-h .actions .btn{width:100%;justify-content:center}}
+
+/* Ronda 10: volver arriba y saltos por barco */
+.mc-top{position:fixed;right:16px;bottom:88px;z-index:60;width:44px;height:44px;border-radius:50%;border:0;background:#0b1f4b;color:#fff;font-size:20px;font-weight:700;box-shadow:0 6px 18px rgba(11,31,75,.3);cursor:pointer;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .2s,transform .2s}
+.mc-top.on{opacity:1;transform:none;pointer-events:auto}
+.mc-top:hover{background:#163a8a}.mc-top:focus-visible{outline:3px solid #ffb703;outline-offset:2px}
+@media (min-width:900px){.mc-top{bottom:24px}}
+@media (prefers-color-scheme:dark){.mc-top{background:#ffb703;color:#0b1f4b}}
+@media print{.mc-top{display:none}}
+.vh-jump{margin-top:14px;flex-wrap:wrap}
+.vh-jump .chip small,.chips .chip small{opacity:.75;margin-left:4px}
+.vh-line{scroll-margin-top:90px}
+.vh-line .block-h h2::before{content:"▶";display:inline-block;margin-right:8px;font-size:.7em;color:#e85d04;vertical-align:middle}

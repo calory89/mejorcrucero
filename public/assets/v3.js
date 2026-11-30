@@ -670,3 +670,14 @@ document.addEventListener('click', async (e) => { const b = e.target.closest('.j
 
 // Atajos de /barcos/: marca el que está activo
 (() => { const q = location.search; if (!q) return; document.querySelectorAll('.qk-ships a[href^="?"]').forEach((a) => { if (a.getAttribute('href') === q) { a.classList.add('on'); a.setAttribute('aria-current', 'true'); } }); })();
+
+// Volver arriba: solo en páginas largas, aparece tras bajar 2 pantallas
+(() => {
+  if (document.documentElement.scrollHeight < innerHeight * 4) return;
+  const b = document.createElement('button');
+  b.className = 'mc-top'; b.type = 'button'; b.setAttribute('aria-label', 'Volver arriba'); b.textContent = '↑';
+  b.addEventListener('click', () => { scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); document.querySelector('h1')?.focus?.(); });
+  document.body.appendChild(b);
+  let on = false;
+  addEventListener('scroll', () => { const v = scrollY > innerHeight * 2; if (v !== on) { on = v; b.classList.toggle('on', v); } }, { passive: true });
+})();
