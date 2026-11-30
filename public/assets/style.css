@@ -1383,3 +1383,15 @@ html body .hero .search-big button.btn.js-ab>span{color:#0b1f4b!important}
 .vh-jump .chip small,.chips .chip small{opacity:.75;margin-left:4px}
 .vh-line{scroll-margin-top:90px}
 .vh-line .block-h h2::before{content:"▶";display:inline-block;margin-right:8px;font-size:.7em;color:#e85d04;vertical-align:middle}
+
+/* Ronda 11: precio de tarjeta legible en tarjetas estrechas */
+.offer-card{container-type:inline-size}
+@container (max-width:330px){
+ .offer-card .price{grid-template-columns:1fr!important}
+ .offer-card .price-real{justify-self:start!important;text-align:left!important;font-size:.8rem}
+ .offer-card .price-real .badge-drop{display:inline;margin-left:4px}
+}
+.m-cta .btn-sm{display:inline-flex;flex-direction:column;align-items:center;line-height:1.1;padding-top:6px;padding-bottom:6px}
+.m-cta .m-cta-n{font-size:.68rem;font-weight:600;opacity:.8}
+.m-cta .btn-sm[target=_blank]::after{content:none}
+.m-cta .btn-sm>span::after{content:" ↗"/"";font-weight:800}
