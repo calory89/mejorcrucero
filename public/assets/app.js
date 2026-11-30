@@ -99,7 +99,7 @@
       let offs = [];
       try { if (q.length >= 3) { const all = await (window.__mcOffers = window.__mcOffers || getJson('ofertas.json')); const ws = q.split(/\s+/).filter(Boolean);
         offs = all.filter((o) => { const t = norm([o.sn, o.t, o.p, ...(o.pts || [])].join(' ')); return ws.every((w) => t.includes(w)); }).sort((a, c) => (norm(c.sn || '').includes(q) - norm(a.sn || '').includes(q)) || a.d.localeCompare(c.d)).slice(0, 4)
-          .map((o) => [`${o.sn}: ${new Date(o.d + 'T12:00').toLocaleDateString('es-ES', { day: 'numeric', month: 'short', year: 'numeric' })}, ${o.n} ${o.n === 1 ? "noche" : "noches"} desde ${o.p}`, `/salidas/${o.i}/`, `Salida · desde ${eur(o.pr)}`]); } } catch {}
+          .map((o) => [`${o.sn}: ${new Date(o.d + 'T12:00').toLocaleDateString('es-ES', { day: 'numeric', month: 'short', year: 'numeric' })}, ${o.n} ${o.n === 1 ? "noche" : "noches"} desde ${o.p}`, `/salidas/${o.i}/`, (o.r ? `Salida · ${eur(o.r)} con tasas` : `Salida · desde ${eur(o.pr)}`)]); } } catch {}
       // Resultados agrupados por tipo
       const groups = {}; [...hits, ...offs].forEach((h) => { const u = h[1], g = /^\/salidas\//.test(u) ? 'Salidas' : /^\/barcos\//.test(u) ? 'Barcos' : /^\/destinos\/|^\/ofertas\/[a-z-]+\/$/.test(u) && /Destino|salidas/.test(h[2]) ? 'Destinos y ofertas' : /^\/puertos\/|escala|desde-/.test(u) ? 'Puertos' : /^\/guias\/|Guía/.test(u + h[2]) ? 'Guías' : 'Más'; (groups[g] = groups[g] || []).push(h); });
       let n = 0; const order = ['Barcos', 'Salidas', 'Destinos y ofertas', 'Puertos', 'Guías', 'Más'];
