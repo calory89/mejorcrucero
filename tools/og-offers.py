@@ -62,7 +62,7 @@ if os.path.exists(pages_f):
         while d.textlength(title, font=font(sz, True)) > 1060 and sz > 34: sz -= 4
         d.text((70, 330), title, font=font(sz, True), fill='white')
         d.text((70, 340 + sz + 14), o['sub'], font=font(36), fill='#e6eef7')
-        p = 'desde ' + eur(o['price']) + ' por persona'
+        p = 'desde ' + eur(o['price']) + ' con tasas'
         d.rounded_rectangle((70, 500, 70 + d.textlength(p, font=font(40, True)) + 48, 572), 16, fill='#ffc400')
         d.text((94, 512), p, font=font(40, True), fill='#0b2540')
         if o.get('credit'): d.text((1130, 600), o['credit'][:90], font=font(18), fill='#dbe6f3', anchor='rs')

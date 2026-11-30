@@ -920,7 +920,8 @@ function toolCompare() {
   const opts = [...ships].sort((a, b) => a.name.localeCompare(b.name)).map((s) => `<option value="${s.slug}">${esc(s.name)}</option>`).join('');
   const body = `<section class="wrap block page-h"><h1>Comparar barcos de crucero</h1><p class="lead-p">Elige hasta 3 barcos y míralos frente a frente.</p>
   <form class="cmp-form" id="cmp-form">${[0, 1, 2].map((i) => `<label><span>Barco ${i + 1}</span><select name="s${i}"><option value="">–</option>${opts}</select></label>`).join('')}</form>
-  <div id="cmp-out" class="cmp-out" aria-live="polite"></div></section>`;
+  <div id="cmp-out" class="cmp-out" aria-live="polite"></div></section>
+  ${(() => { const seen = new Set(), lineUsed = new Set(); const pairs = ships.filter((a) => a.sailings.length).sort((a, b) => b.sailings.length - a.sailings.length).map((a) => { if (seen.has(a.slug) || lineUsed.has(a.lineSlug)) return null; const b = ships.filter((o) => o.lineSlug === a.lineSlug && o.slug !== a.slug && o.sailings.length && !seen.has(o.slug) && o.gt && a.gt).sort((p, q) => Math.abs(p.gt - a.gt) - Math.abs(q.gt - a.gt))[0]; if (!b) return null; seen.add(a.slug); seen.add(b.slug); lineUsed.add(a.lineSlug); return [a, b]; }).filter(Boolean).slice(0, 8); return pairs.length ? `<section class="wrap block"><h2>Ideas para comparar</h2><p class="muted small">Barcos hermanos (misma naviera, tamaño parecido) de las navieras con más salidas a la venta ahora.</p><div class="chips">${pairs.map(([a, b]) => `<a class="chip" href="/herramientas/comparar/?b=${a.slug},${b.slug}">${esc(a.name)} vs ${esc(b.name)}</a>`).join('')}</div></section>` : ''; })()}`;
   return layout({ title: 'Comparar barcos de crucero frente a frente', desc: 'Compara hasta 3 barcos de crucero: naviera, año, tamaño, pasajeros, espacio por pasajero y cargos de servicio.', url: '/herramientas/comparar/', body, crumbs: toolCrumbs('Comparar', '/herramientas/comparar/') });
 }
 
