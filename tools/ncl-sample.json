@@ -1,10 +1,10 @@
 {
  "sample": {
   "itinerary": {
-   "objectId": "23468015_CRUISE_INSIDE_2",
+   "objectId": "23468014_CRUISE_OCEANVIEW_2",
    "bundleType": "cruise",
    "code": "GETAWAY5PCVCZMNPIPCV",
-   "packageId": "23468015",
+   "packageId": "23468014",
    "title": "5 días Caribe Occidental desde Orlando (Puerto Cañaveral)",
    "startingLocation": "Orlando (Port Canaveral), Florida",
    "image": {
@@ -48,8 +48,8 @@
    "taxesAndFees": {
     "text": ""
    },
-   "combinedPrice": 230,
-   "basePrice": 319,
+   "combinedPrice": 220,
+   "basePrice": 299,
    "weight": 999,
    "deals": [
     {
@@ -93,16 +93,14 @@
      "code": "HAVEN",
      "title": "The Haven",
      "statusText": "Available",
-     "combinedPrice": 1595,
-     "basePrice": 3069
+     "combinedPrice": 2685,
+     "basePrice": 5249
     },
     {
-     "status": "AVAILABLE",
+     "status": "SOLD_OUT",
      "code": "MINISUITE",
      "title": "Club Balcony Suite",
-     "statusText": "Available",
-     "combinedPrice": 430,
-     "basePrice": 739
+     "statusText": "Sold Out"
     },
     {
      "status": "AVAILABLE",
@@ -117,16 +115,16 @@
      "code": "OCEANVIEW",
      "title": "Camarote exterior",
      "statusText": "Available",
-     "combinedPrice": 295,
-     "basePrice": 449
+     "combinedPrice": 220,
+     "basePrice": 299
     },
     {
      "status": "AVAILABLE",
      "code": "INSIDE",
      "title": "Camarote interior",
      "statusText": "Available",
-     "combinedPrice": 265,
-     "basePrice": 389
+     "combinedPrice": 240,
+     "basePrice": 339
     },
     {
      "status": "SOLO_GUEST_ONLY",
