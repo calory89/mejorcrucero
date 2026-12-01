@@ -1,6 +1,6 @@
 // Blog de MejorCrucero: artículos que se reescriben en cada build SOLO con datos reales de las salidas
 // (precio de la web oficial de cada naviera). Nada inventado: si no hay datos suficientes, el artículo no se publica.
-import { esc, eur, fmt, cap, layout, write, SITE, BUILD_DATE, shareBar, leadForm, videoFacade } from './lib.js';
+import { esc, eur, fmt, cap, layout, write, SITE, BUILD_DATE, shareBar, leadForm, videoFacade, cj, gygLink, affA, placeName, bookingHotels } from './lib.js';
 import { CONFIG } from './data/content.js';
 
 const MES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
@@ -22,6 +22,26 @@ export function makeBlog({ sailings, OFF, bySlug, LINES }) {
 
   const table = (list) => `<div class="table-wrap"><table class="rank-t keep-t"><thead><tr><th>Crucero</th><th>Salida</th><th>Noches</th><th>Desde</th><th>Por noche</th></tr></thead><tbody>${list.map((x) => `<tr><td><a href="${OFF.url(x)}">${esc(shipName(x))}</a><br><small>${esc(OFF.destName(x.destination, x))} · ${esc(lineName(x))}</small></td><td>${fshort(x.date)}<br><small>${esc(x.depart_port || '')}</small></td><td>${x.nights}</td><td><b>${eur(OFF.real(x).total)}</b></td><td>${eur(OFF.ppn(x))}</td></tr>`).join('')}</tbody></table></div>`;
 
+  // "Antes de embarcar": consejo escrito con los datos del propio artículo (puertos de salida y escalas que más se repiten),
+  // con enlaces de afiliado dentro del texto (Booking.com para hotel y traslado, GetYourGuide para las escalas). Todos rel="sponsored".
+  function prep(L, slug) {
+    const sid = 'blog-' + slug.slice(0, 40);
+    const dep = {}; L.forEach((x) => { if (x.depart_port) dep[x.depart_port] = (dep[x.depart_port] || 0) + 1; });
+    const deps = Object.entries(dep).sort((a, b) => b[1] - a[1]).slice(0, 2).map(([n]) => n);
+    const esc2 = {}; L.forEach((x) => { const seen = new Set(); OFF.portsOf(x).slice(1, -1).forEach((p) => { if (!p.name || p.name === x.depart_port || p.name.length < 3 || seen.has(p.name)) return; seen.add(p.name); esc2[p.name] = (esc2[p.name] || 0) + 1; }); });
+    const tops = Object.entries(esc2).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([n]) => n);
+    if (!deps.length) return '';
+    const H = (n) => affA(cj('hotel', bookingHotels(placeName(n)), sid), 'hotel', sid, esc(placeName(n)));
+    const T = affA(cj('taxi', null, sid), 'taxi', sid, 'traslado al puerto con precio cerrado');
+    const G = (n) => affA(gygLink(n, sid), 'gyg', sid, esc(placeName(n)));
+    const pct = Math.round((dep[deps[0]] / L.length) * 100);
+    const and = (a) => (a.length > 1 ? `${a.slice(0, -1).join(', ')} y ${a[a.length - 1]}` : a[0]);
+    return `<h2>Antes de embarcar</h2>
+<p>${pct >= 50 ? `${pct} de cada 100 de estas salidas embarcan en ${esc(placeName(deps[0]))}` : `Los puertos de embarque que más se repiten son ${esc(and(deps.map(placeName)))}`}. Si llegas en avión o en tren el mismo día, un retraso puede dejarte en tierra: el barco no espera. Dormir la víspera en un hotel en ${deps.map(H).join(' o en ')} y reservar un ${T} quita ese riesgo de en medio.</p>
+${tops.length ? `<p>En las escalas, las que más aparecen son ${and(tops.map((n) => esc(placeName(n))))}. Puedes contratar las excursiones de la naviera o ir por libre; por libre eliges tú el horario y el tamaño del grupo, pero la hora de vuelta al barco la vigilas tú. Excursiones por libre en ${and(tops.map(G))}.</p>` : ''}
+<p class="muted small">Los enlaces de hotel, traslado y excursiones son de afiliado (Booking.com y GetYourGuide): si reservas, nos llevamos una comisión y tú pagas lo mismo.</p>`;
+  }
+
   function add({ slug, title, h1, desc, kicker, intro, list, sort = byPpn, min = 5, top = 10, faq = [], extra = '', related = [] }) {
     const L = uniq([...list].sort(sort));
     if (L.length < min) return;
@@ -42,6 +62,7 @@ ${table(T)}
 <h2>Las mejores ofertas, en detalle</h2>
 <div class="grid">${T.slice(0, 6).map((x) => OFF.card(x)).join('')}</div>
 ${extra ? extra(L, stats) : ''}
+${prep(L, slug)}
 ${(() => { const seen = new Set(); const vs = T.map((x) => bySlug[x.ship]).filter((sh) => sh && sh.videos?.length && !seen.has(sh.slug) && seen.add(sh.slug)).slice(0, 3); return vs.length ? `<h2>Mira los barcos por dentro</h2><div class="vh-grid">${vs.map((sh) => { const v = sh.videos.find((z) => z[2]) || sh.videos[0]; return `<article class="vh-ship">${videoFacade(v[0], v[1], v[2])}<h3><a href="/barcos/${sh.slug}/#videos">${esc(sh.name)}</a></h3></article>`; }).join('')}</div>` : ''; })()}
 <section class="faq"><h2>Preguntas frecuentes</h2>${faqs.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>
 ${related.length ? `<h2>Sigue buscando</h2><div class="chips">${related.map(([u, t]) => `<a class="chip" href="${u}">${esc(t)}</a>`).join('')}</div>` : ''}

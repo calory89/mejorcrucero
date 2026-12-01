@@ -617,7 +617,19 @@ export function makeOffers({ sailings, bySlug, LINES, DESTINATIONS, forWhom, all
     for (const [slug, name, intro, rng] of SPECIAL) {
       const l = sailings.filter((x) => years.some((Y) => { const [a, b] = rng(Y); return aboard(x, a, b); }));
       if (l.length < 3) continue;
-      out.push([`ofertas/${slug}/index.html`, hub({ url: `/ofertas/${slug}/`, title: `${name} ${y}: ofertas y precios`, h1: name, intro, what: slug === 'nochevieja' ? 'para Nochevieja' : slug === 'navidad' ? 'para Navidad' : slug === 'semana-santa' ? 'para Semana Santa' : 'para el puente de diciembre', list: l, sortBy: 'date', crumbs: [['Inicio', '/'], ['Ofertas', '/ofertas/'], [name, `/ofertas/${slug}/`]] })]);
+      // Guía propia de las fechas especiales, escrita solo con los datos de las salidas del listado
+      const guide = (() => { const sp = l.filter(fromSpain); const ch = [...sp].sort((a, b) => real(a).total - real(b).total)[0]; const dc = {}; l.forEach((x) => { const n = destName(x.destination, x); dc[n] = (dc[n] || 0) + 1; }); const td = Object.entries(dc).sort((a, b) => b[1] - a[1]).slice(0, 3);
+        const nc = {}; l.forEach((x) => { nc[bucket(x.nights)] = (nc[bucket(x.nights)] || 0) + 1; }); const BN = { mini: 'de 2 a 4 noches', semana: 'de 5 a 8 noches', dos: 'de 9 a 14 noches', larga: 'de más de 14 noches' }; const tn = Object.entries(nc).sort((a, b) => b[1] - a[1])[0];
+        const both = slug === 'navidad' ? l.filter((x) => years.some((Y) => aboard(x, new Date(Date.UTC(Y, 11, 31)), new Date(Date.UTC(Y, 11, 31, 23))))).length : 0;
+        const ports = {}; sp.forEach((x) => { const c = x.depart_port.split(' (')[0]; ports[c] = (ports[c] || 0) + 1; }); const tp = Object.entries(ports).sort((a, b) => b[1] - a[1]).slice(0, 4);
+        const bits = [];
+        bits.push(`Hay ${l.length} salidas ${slug === 'navidad' ? 'en las que pasas el 24 o el 25 de diciembre a bordo' : 'en estas fechas'}; ${sp.length ? `${sp.length} salen de un puerto español${tp.length ? ` (${tp.map(([c, k]) => `${esc(c)}: ${k}`).join(', ')})` : ''}` : 'ninguna sale de un puerto español'}.`);
+        if (td.length) bits.push(`Los destinos con más salidas son ${td.map(([n, k]) => `${esc(n)} (${k})`).join(', ')}.`);
+        if (tn) bits.push(`La duración más habitual es ${BN[tn[0]]} (${tn[1]} salidas).`);
+        if (both) bits.push(`${both} de ellas también pasan Nochevieja a bordo: <a href="/ofertas/nochevieja/">ver las de Nochevieja</a>.`);
+        if (ch) bits.push(`La más barata saliendo de España es el <a href="${url(ch)}">${esc(shipName(ch))} del ${fdate(ch.date, { day: 'numeric', month: 'long' })}</a> desde ${esc(ch.depart_port)}, ${ch.nights} noches por ${eur(real(ch).total)} por persona con tasas.`);
+        return `<section class="wrap block guide-mini"><h2>${esc(name)}: lo que dicen los datos</h2><p>${bits.join(' ')}</p><p class="small muted">Cálculo propio con los precios de las webs oficiales de las navieras, actualizado en cada comprobación. Las cenas especiales y el programa de fiestas los decide cada naviera: confírmalos al reservar.</p></section>`; })();
+      out.push([`ofertas/${slug}/index.html`, hub({ url: `/ofertas/${slug}/`, title: `${name} ${y}: ofertas y precios`, h1: name, intro, after: guide, what: slug === 'nochevieja' ? 'para Nochevieja' : slug === 'navidad' ? 'para Navidad' : slug === 'semana-santa' ? 'para Semana Santa' : 'para el puente de diciembre', list: l, sortBy: 'date', crumbs: [['Inicio', '/'], ['Ofertas', '/ofertas/'], [name, `/ofertas/${slug}/`]] })]);
     }
     // Más combinaciones con salidas reales: estaciones, fin de semana, noche en puerto, todo incluido, gran descuento, muchos días de mar, muchos países
     const season = (m) => (m === 11 || m <= 1 ? 'invierno' : m <= 4 ? 'primavera' : m <= 7 ? 'verano' : 'otono');
