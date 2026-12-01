@@ -1,44 +1,44 @@
 {
  "sample": {
   "itinerary": {
-   "objectId": "23468014_CRUISE_OCEANVIEW_2",
+   "objectId": "25382934_CRUISE_INSIDE_2",
    "bundleType": "cruise",
-   "code": "GETAWAY5PCVCZMNPIPCV",
-   "packageId": "23468014",
-   "title": "5 días Caribe Occidental desde Orlando (Puerto Cañaveral)",
-   "startingLocation": "Orlando (Port Canaveral), Florida",
+   "code": "DAWN5JAXNPINASJAX",
+   "packageId": "25382934",
+   "title": "5 días Bahamas desde/hasta Jacksonville: Great Stirrup Cay y Nassau",
+   "startingLocation": "Jacksonville, Florida, EE.",
    "image": {
-    "src": "/content/dam/ncl/us/en/itineraries/bahamas-itineraries/1440_NCL_GSC_CLIFF_SIDE.jpg",
+    "src": "/content/dam/ncl/us/en/itineraries/drupal_aqua/1440_GSC_GETAWAY3MIANASNPIMIA_6.jpg",
     "alt": "cq5dam.thumbnail.319.319.png"
    },
    "captionTitles": [],
    "destinations": [
     {
-     "code": "CARIBBEAN",
-     "title": "Caribe"
+     "code": "BAHAMAS",
+     "title": "Bahamas"
     }
    ],
    "embarkationPort": {
-    "code": "PCV",
-    "title": "Orlando (Port Canaveral), Florida"
+    "code": "JAX",
+    "title": "Jacksonville, Florida, EE."
    },
    "disembarkationPort": {
-    "code": "PCV",
-    "title": "Orlando (Port Canaveral), Florida"
+    "code": "JAX",
+    "title": "Jacksonville, Florida, EE."
    },
    "portsOfCall": [
     {
-     "code": "CZM",
-     "title": "Cozumel, México"
-    },
-    {
      "code": "NPI",
      "title": "Great Stirrup Cay, Bahamas"
+    },
+    {
+     "code": "NAS",
+     "title": "Nassau, Bahamas"
     }
    ],
    "ship": {
-    "code": "GETAWAY",
-    "title": "Norwegian Getaway"
+    "code": "DAWN",
+    "title": "Norwegian Dawn"
    },
    "duration": {
     "days": 5,
@@ -48,8 +48,8 @@
    "taxesAndFees": {
     "text": ""
    },
-   "combinedPrice": 220,
-   "basePrice": 299,
+   "combinedPrice": 240,
+   "basePrice": 249,
    "weight": 999,
    "deals": [
     {
@@ -63,6 +63,12 @@
      "title": "Solo crucero",
      "weight": 9,
      "featured": false
+    },
+    {
+     "code": "Past-Guest-Offer",
+     "title": "Oferta para huéspedes anteriores",
+     "weight": 7,
+     "featured": true
     },
     {
      "code": "free-at-sea-half-price-offer",
@@ -80,43 +86,45 @@
   },
   "sailing": {
    "sailing": {
-    "packageId": "23468014",
-    "sailingId": "59663",
-    "vacationStartDate": "2026-12-04T00:00:00",
-    "vacationEndDate": "2026-12-09T00:00:00",
-    "sailStartDate": "2026-12-04T00:00:00",
-    "sailEndDate": "2026-12-09T00:00:00"
+    "packageId": "25382934",
+    "sailingId": "61801",
+    "vacationStartDate": "2026-12-05T00:00:00",
+    "vacationEndDate": "2026-12-10T00:00:00",
+    "sailStartDate": "2026-12-05T00:00:00",
+    "sailEndDate": "2026-12-10T00:00:00"
    },
    "stateroomTypesPricing": [
     {
      "status": "AVAILABLE",
-     "code": "HAVEN",
-     "title": "The Haven",
+     "code": "SUITE",
+     "title": "Suite",
      "statusText": "Available",
-     "combinedPrice": 2685,
-     "basePrice": 5249
+     "combinedPrice": 780,
+     "basePrice": 1349
     },
     {
-     "status": "SOLD_OUT",
+     "status": "AVAILABLE",
      "code": "MINISUITE",
      "title": "Club Balcony Suite",
-     "statusText": "Sold Out"
+     "statusText": "Available",
+     "combinedPrice": 375,
+     "basePrice": 519
     },
     {
      "status": "AVAILABLE",
      "code": "BALCONY",
      "title": "Camarote con balcón",
      "statusText": "Available",
-     "combinedPrice": 355,
-     "basePrice": 569
+     "combinedPrice": 300,
+     "basePrice": 369
     },
     {
      "status": "AVAILABLE",
      "code": "OCEANVIEW",
      "title": "Camarote exterior",
      "statusText": "Available",
-     "combinedPrice": 220,
-     "basePrice": 299
+     "combinedPrice": 250,
+     "basePrice": 269
     },
     {
      "status": "AVAILABLE",
@@ -124,13 +132,7 @@
      "title": "Camarote interior",
      "statusText": "Available",
      "combinedPrice": 240,
-     "basePrice": 339
-    },
-    {
-     "status": "SOLO_GUEST_ONLY",
-     "code": "STUDIO",
-     "title": "Estudio",
-     "statusText": "Solo Guests Only"
+     "basePrice": 249
     }
    ]
   },
@@ -140,14 +142,14 @@
     "events": [
      {
       "eventType": "PORT",
-      "date": "2026-12-04T16:00:00",
+      "date": "2026-12-05T15:00:00",
       "order": 1,
-      "title": "Orlando (Port Canaveral), Florida",
-      "description": "<p>Los cruceros de NCL desde Port Canaveral ofrecen una escapada sin preocupaciones\na Las Bahamas y el Caribe desde una práctica ubicación céntrica en Florida. <a href=\"http://www.ncl.com/\" rel=\"nofollow\">Norwegian Cruise Line</a> se dedica a ofrecer\nescapadas sin esfuerzo — del tipo en el que cada persona puede crear sus propias vacaciones\nideales. A bordo, cada día ofrece algo para todos, con infinitas\noportunidades de hacer exactamente lo que te encanta — desde emociones de alta energía como\npistas de carreras y toboganes acuáticos hasta múltiples piscinas y jacuzzis, un spa de fama mundial,\nclubes infantiles gratuitos y más. Luego, todos pueden reunirse para\ndisfrutar de comidas compartidas en nuestros restaurantes galardonados. La aventura continúa\nen tierra mientras navegas de un hermoso destino al siguiente — incluso pasando un\ndía en nuestra exclusiva isla privada, Great Stirrup Cay. Y con los\nparques temáticos de fama mundial de Orlando y la Costa Espacial de Florida a solo un corto trayecto en coche desde el\npuerto, puedes añadir una excursión de un día de tu lista de deseos antes o después de tu travesía. Desde\ncrear recuerdos juntos mientras exploras destinos increíbles hasta hacer\nexactamente lo que te encanta a bordo, un crucero de NCL desde Port Canaveral lo hace fácil\npara que todos vacacionen a su manera.</p>",
+      "title": "Jacksonville, Florida, EE.",
+      "description": "Conocida por los lugareños como Jax, Jacksonville es el centro de cultura, música, deportes y actividades al aire libre del noreste de Florida. La ciudad se extiende desde la costa atlántica hasta ambos lados del río St. John, lo que la hace ideal para aventuras acuáticas y vistas panorámicas. Elija una de sus numerosas playas doradas para relajarse o explorar sus idílicos parques: Jacksonville cuenta con el sistema de parques urbanos más grande del país. O sumérjase en la cultura local recorriendo museos, visitando vecindarios históricos y saboreando una deliciosa cocina. Con una amplia variedad de atracciones, aquí encontrará algo nuevo y maravilloso para hacer en un abrir y cerrar de ojos, ya sea que esta sea su primera o quinta visita a Jacksonville.",
       "images": [
        {
-        "path": "/content/dam/ncl/us/en/destinations-ports/caribbean-central-america/agnostic/NCL-Caribbean-Cruise-Rollercoaster.jpg",
-        "title": "NCL-Caribbean-Cruise-Rollercoaster.jpg",
+        "path": "/content/dam/ncl/us/en/destinations-ports/caribbean-central-america/agnostic/NCL-Caribbean-Cruise-Jacksonville-Pier-Dawn.jpg",
+        "title": "NCL-Caribbean-Cruise-Jacksonville-Pier-Dawn.jpg",
         "alt": "cq5dam.thumbnail.319.319.png"
        }
       ],
@@ -156,8 +158,8 @@
        "isEmbarkation": true,
        "isDisembarkation": false,
        "isOverNight": false,
-       "dailySchedule": "4:00 PM",
-       "code": "PCV"
+       "dailySchedule": "3:00 PM",
+       "code": "JAX"
       }
      }
     ]
@@ -167,14 +169,14 @@
     "events": [
      {
       "eventType": "AT_SEA",
-      "date": "2026-12-05T00:00:00",
+      "date": "2026-12-06T00:00:00",
       "order": 1,
-      "title": "Disfrutar. Brindar. Vivir. Descubrir. Desconectar. Y repetir.",
-      "description": "Disfruta de unas vistas increíbles en The Waterfront, mientras comes en magníficos restaurantes como Cagney’s Steakhouse y Sugarcane Mojito Bar. Juega con tus amigos en el complejo deportivo, donde la actividad nunca se detiene, y vive emociones fuertes en los toboganes acuáticos The Whip y Free Fall. O bien relájate en el Mandara Spa. Y cuando se pone el sol, comienza el entretenimiento: ¡musicales, comedia, concursos y mucho más!",
+      "title": "Eat. Drink. Play. Explore. Relax. Repeat.",
+      "description": "From top to bottom and from bow to stern, Norwegian Dawn has enough onboard activities to fill every minute of your cruise. Indulge in a refreshing swim, cocktail or ice cream treat at The Oasis Pool. Dine in Los Lobos Cantina, an upscale Mexican restaurant or drop by The Cellars, a Michael Mondavi Family Wine Bar for a tasting. Ready for play time? From sports courts to a jogging track, Dawn is game.",
       "images": [
        {
-        "path": "/content/dam/ncl/us/en/lifestyle/homepage/ncl_Gtwy_Ocho_Rios_8.jpg",
-        "title": "ncl_Gtwy_Ocho_Rios_8.jpg",
+        "path": "/content/dam/ncl/us/en/lifestyle/homepage/ncl_DAWN_Dolphin_side_at_sea_RT.jpg",
+        "title": "ncl_DAWN_Dolphin_side_at_sea_RT.jpg",
         "alt": "cq5dam.thumbnail.319.319.png"
        }
       ]
@@ -186,15 +188,15 @@
     "events": [
      {
       "eventType": "PORT",
-      "date": "2026-12-06T07:00:00",
+      "date": "2026-12-07T07:00:00",
       "order": 1,
-      "title": "Cozumel, México",
-      "description": "La isla de Cozumel, ubicada en el extremo de la Península de Yucatán, sigue siendo conocida por sus fantásticas oportunidades de pesca, esnórquel y buceo. Y a pesar del crecimiento del turismo en los últimos años, la isla y su única ciudad, San Miguel, conservan gran parte de su calidez y encanto originales.",
+      "title": "Great Stirrup Cay, Bahamas",
+      "description": "Great Stirrup Cay es un paraíso tropical, exclusivo de NCL\nhuéspedes. Ubicado en las hermosas Bahamas, aquí encontrará playas de arena blanca,\ndeliciosos bocados, villas privadas, Mandara Spa y esnórquel de talla mundial. ",
       "images": [
        {
-        "path": "/content/dam/ncl/us/en/destinations-ports/north-america/mexico/cozumel/NCL-Cozumel-Cruise-FamousFor-Beach-Blog.jpg",
-        "title": "NCL-Cozumel-Cruise-FamousFor-Beach-Blog.jpg",
-        "alt": "a1a4878ef3950d4b31008095951d87806c06d50c.png"
+        "path": "/content/dam/ncl/us/en/destinations-ports/caribbean-central-america/bahamas/great-stirrup-cay/NCL-Bahamas-GSC-Cruise2.png",
+        "title": "NCL-Bahamas-GSC-Cruise2.png",
+        "alt": "cq5dam.thumbnail.319.319.png"
        }
       ],
       "portInfo": {
@@ -202,8 +204,8 @@
        "isEmbarkation": false,
        "isDisembarkation": false,
        "isOverNight": false,
-       "dailySchedule": "7:00 AM - 6:00 PM",
-       "code": "CZM"
+       "dailySchedule": "7:00 AM - 5:00 PM",
+       "code": "NPI"
       }
      }
     ]
