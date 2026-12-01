@@ -48,6 +48,10 @@ export const CONFIG = {
       vpn: { aid: '13942081', name: 'NordVPN', what: 'VPN para el wifi del barco', def: null },
       orlando: { aid: '12834895', name: 'Undercover Tourist', what: 'Entradas a parques de Orlando', def: null },
       // CruiseDirect (CJ 965192) aprobado y activo; "Evergreen Link for CruiseDirect" admite deep link (27-nov-2026).
+      // GetYourGuide INT (CJ 5566445), aprobado; "ES Get Your Guide Homepage" admite deep link (comprobado 1-dic-2026: llega a la búsqueda con cjevent)
+      gyg: { aid: '15084034', name: 'GetYourGuide', what: 'Excursiones y tours por libre', def: 'https://www.getyourguide.com/es-es/' },
+      // Sembo (CJ 7743119), enlace de texto "SEMBO - SPAIN" (sin deep link: lleva a sembo.es)
+      sembo: { aid: '17259505', name: 'Sembo', what: 'Hoteles y escapadas', def: null },
       cruisedirect: { aid: '15734200', name: 'CruiseDirect', what: 'Reservar crucero (EE. UU., USD)', def: 'https://www.cruisedirect.com/' },
     },
   },

@@ -1428,3 +1428,13 @@ html body .hero .search-big button.btn.js-ab>span{color:#0b1f4b!important}
 .gal-nav{position:fixed;top:50%;transform:translateY(-50%);width:48px;height:64px;border:0;border-radius:10px;background:rgba(255,255,255,.14);color:#fff;font-size:2.2rem;cursor:pointer;z-index:2}
 .gal-nav:hover{background:rgba(255,255,255,.28)}.gal-prev{left:10px}.gal-next{right:10px}
 @media (max-width:600px){.gal-g{grid-template-columns:repeat(2,1fr);gap:8px}.gal-nav{width:40px;height:52px}}
+/* Prepara tu crucero (listados) y excursiones por escala (salidas) */
+.plan-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:8px 0}
+.plan-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.plan-c h3{margin:0 0 8px}.plan-c .chips{display:flex;flex-wrap:wrap;gap:6px}.plan-c .chip small{color:inherit;font-weight:400;margin-left:4px}
+.plan-main{border-color:var(--coral,#e8613c);background:linear-gradient(180deg,rgba(232,97,60,.06),transparent)}
+.plan-ul{margin:0;padding-left:18px}.plan-ul li{margin:4px 0}
+.esc-list{list-style:none;margin:10px 0;padding:0;display:grid;gap:8px}
+.esc-list li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.esc-n{display:flex;flex-direction:column}.esc-n small{color:var(--muted)}
+.esc-a{display:flex;flex-wrap:wrap;gap:6px}.chip-ghost{background:transparent}

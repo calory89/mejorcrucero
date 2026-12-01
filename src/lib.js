@@ -160,6 +160,11 @@ export function cj(kind, url, sid = 'web') {
   const u = url || L.def;
   return `${CONFIG.cj.host}/click-${CONFIG.cj.pid}-${L.aid}?sid=${encodeURIComponent('mc-' + sid)}${u ? '&url=' + encodeURIComponent(u) : ''}`;
 }
+// GetYourGuide: búsqueda en español de excursiones en una escala (el nombre del puerto sin el país entre paréntesis)
+export const placeName = (n) => String(n || '').split(' (')[0].split(',')[0].trim();
+export const gygUrl = (place) => `https://www.getyourguide.com/es-es/s/?q=${encodeURIComponent(placeName(place))}`;
+export const gygLink = (place, sid = 'web') => cj('gyg', gygUrl(place), sid);
+export const affA = (href, kind, sid, html, cls = '') => `<a${cls ? ` class="${cls}"` : ''} href="${href}" target="_blank" rel="sponsored noopener" data-aff="cj-${kind}" data-page="${esc(sid)}">${html}</a>`;
 export const bookingHotels = (city, checkin, checkout) => `https://www.booking.com/searchresults.es.html?ss=${encodeURIComponent(city)}&lang=es&group_adults=2${checkin ? `&checkin=${checkin}&checkout=${checkout}` : ''}`;
 // Caja "Prepara tu viaje al puerto": hotel la noche antes, traslado, vuelo, coche y excursiones (CJ)
 export function tripBox(city, { date, sid = 'web', title, attrCity } = {}) {
@@ -170,6 +175,7 @@ export function tripBox(city, { date, sid = 'web', title, attrCity } = {}) {
   ${a('taxi', null, '🚕', 'Traslado al puerto', 'Taxi reservado con precio cerrado · Booking.com')}
   ${a('flight', null, '✈️', `Vuelo a ${city}`, 'Compara vuelos · Booking.com')}
   ${a('car', null, '🚗', 'Coche de alquiler', 'Para llegar o hacer excursiones · Holiday Autos')}
+  ${a('gyg', gygUrl(attrCity || city), '🧭', `Qué hacer en ${attrCity || city}`, 'Tours y excursiones con opiniones · GetYourGuide')}
   ${a('attr', null, '🎟️', `Excursiones en ${attrCity || city}`, 'Entradas y tours por libre · Booking.com')}
   </div><p class="muted small">Enlaces de afiliado: si reservas, podemos cobrar una comisión y tú pagas lo mismo.</p></section>`;
 }
