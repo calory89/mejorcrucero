@@ -1445,3 +1445,4 @@ html body .hero .search-big button.btn.js-ab>span{color:#0b1f4b!important}
 .prep-strip{margin:8px 0 4px;padding:8px 12px;border:1px dashed var(--line);border-radius:10px;background:var(--card)}
 .ship-strip{display:block;margin-top:6px;font-size:.92em}
 .jump{margin:6px 0 2px}
+.month-nav{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0}.month-nav .chip{padding:6px 11px;font-size:.85rem}.month-nav .chip small{color:inherit;opacity:.85}.chip-on{border-color:var(--sea);font-weight:700;border-width:2px}@media (max-width:640px){.month-nav{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.month-nav>*{flex:0 0 auto}}
