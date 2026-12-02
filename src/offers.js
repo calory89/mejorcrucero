@@ -473,7 +473,7 @@ export function makeOffers({ sailings, bySlug, LINES, DESTINATIONS, forWhom, all
   // coche y VPN para el wifi del barco. Solo programas de afiliación aprobados (CJ); se calcula con las salidas reales del listado.
   function planBox(list, what, u, escala = null) {
     if (list.length < 3) return '';
-    const sid = 'hub-' + u.replace(/^\/|\/$/g, '').replace(/\//g, '-').slice(0, 40);
+    const sid = 'hub-' + (u.replace(/^\/|\/$/g, '').replace(/\//g, '-').slice(0, 40) || 'portada');
     const cnt = {}; for (const x of list) { const seen = new Set(); for (const p of portsOf(x).slice(1, -1)) { if (!p.name || p.name.length < 3 || p.name === x.depart_port || seen.has(p.name) || p.name === escala) continue; seen.add(p.name); cnt[p.name] = (cnt[p.name] || 0) + 1; } }
     const top = Object.entries(cnt).sort((a, b) => b[1] - a[1]).slice(0, 8);
     const dep = {}; list.forEach((x) => { if (x.depart_port) dep[x.depart_port] = (dep[x.depart_port] || 0) + 1; });
