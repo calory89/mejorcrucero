@@ -1,14 +1,14 @@
 {
  "sample": {
   "itinerary": {
-   "objectId": "25382934_CRUISE_INSIDE_2",
+   "objectId": "23379739_CRUISE_INSIDE_2",
    "bundleType": "cruise",
-   "code": "DAWN5JAXNPINASJAX",
-   "packageId": "25382934",
-   "title": "5 días Bahamas desde/hasta Jacksonville: Great Stirrup Cay y Nassau",
-   "startingLocation": "Jacksonville, Florida, EE.",
+   "code": "JOY4MIANPINASMIA",
+   "packageId": "23379739",
+   "title": "4 días Bahamas desde/hasta Miami: Great Stirrup Cay y Nassau",
+   "startingLocation": "Miami, Florida, EE.",
    "image": {
-    "src": "/content/dam/ncl/us/en/itineraries/drupal_aqua/1440_GSC_GETAWAY3MIANASNPIMIA_6.jpg",
+    "src": "/content/dam/ncl/us/en/itineraries/drupal_gem/1440_GSC_AQUA2MIANPIMIA.jpg",
     "alt": "cq5dam.thumbnail.319.319.png"
    },
    "captionTitles": [],
@@ -19,12 +19,12 @@
     }
    ],
    "embarkationPort": {
-    "code": "JAX",
-    "title": "Jacksonville, Florida, EE."
+    "code": "MIA",
+    "title": "Miami, Florida, EE."
    },
    "disembarkationPort": {
-    "code": "JAX",
-    "title": "Jacksonville, Florida, EE."
+    "code": "MIA",
+    "title": "Miami, Florida, EE."
    },
    "portsOfCall": [
     {
@@ -37,20 +37,20 @@
     }
    ],
    "ship": {
-    "code": "DAWN",
-    "title": "Norwegian Dawn"
+    "code": "JOY",
+    "title": "Norwegian Joy"
    },
    "duration": {
-    "days": 5,
-    "text": "5-day Cruise"
+    "days": 4,
+    "text": "4-day Cruise"
    },
    "currencyCode": "EUR",
    "taxesAndFees": {
     "text": ""
    },
-   "combinedPrice": 240,
-   "basePrice": 249,
-   "weight": 999,
+   "combinedPrice": 230,
+   "basePrice": 309,
+   "weight": 1000,
    "deals": [
     {
      "code": "50-off-all-cruises-offer",
@@ -65,18 +65,6 @@
      "featured": false
     },
     {
-     "code": "Past-Guest-Offer",
-     "title": "Oferta para huéspedes anteriores",
-     "weight": 7,
-     "featured": true
-    },
-    {
-     "code": "free-at-sea-half-price-offer",
-     "title": "Black Friday",
-     "weight": 37,
-     "featured": true
-    },
-    {
      "code": "free-at-sea-upgrade-package-offer",
      "title": "Reciba los 4 paquetes",
      "weight": 6,
@@ -86,53 +74,59 @@
   },
   "sailing": {
    "sailing": {
-    "packageId": "25382934",
-    "sailingId": "61801",
-    "vacationStartDate": "2026-12-05T00:00:00",
-    "vacationEndDate": "2026-12-10T00:00:00",
-    "sailStartDate": "2026-12-05T00:00:00",
-    "sailEndDate": "2026-12-10T00:00:00"
+    "packageId": "23379739",
+    "sailingId": "59361",
+    "vacationStartDate": "2026-12-14T00:00:00",
+    "vacationEndDate": "2026-12-18T00:00:00",
+    "sailStartDate": "2026-12-14T00:00:00",
+    "sailEndDate": "2026-12-18T00:00:00"
    },
    "stateroomTypesPricing": [
     {
      "status": "AVAILABLE",
+     "code": "HAVEN",
+     "title": "The Haven",
+     "statusText": "Available",
+     "combinedPrice": 1475,
+     "basePrice": 2819
+    },
+    {
+     "status": "SOLD_OUT",
      "code": "SUITE",
      "title": "Suite",
-     "statusText": "Available",
-     "combinedPrice": 780,
-     "basePrice": 1349
+     "statusText": "Sold Out"
     },
     {
      "status": "AVAILABLE",
      "code": "MINISUITE",
      "title": "Club Balcony Suite",
      "statusText": "Available",
-     "combinedPrice": 375,
-     "basePrice": 519
+     "combinedPrice": 360,
+     "basePrice": 589
     },
     {
      "status": "AVAILABLE",
      "code": "BALCONY",
      "title": "Camarote con balcón",
      "statusText": "Available",
-     "combinedPrice": 300,
-     "basePrice": 369
+     "combinedPrice": 315,
+     "basePrice": 499
     },
     {
      "status": "AVAILABLE",
      "code": "OCEANVIEW",
      "title": "Camarote exterior",
      "statusText": "Available",
-     "combinedPrice": 250,
-     "basePrice": 269
+     "combinedPrice": 315,
+     "basePrice": 499
     },
     {
      "status": "AVAILABLE",
      "code": "INSIDE",
      "title": "Camarote interior",
      "statusText": "Available",
-     "combinedPrice": 240,
-     "basePrice": 249
+     "combinedPrice": 230,
+     "basePrice": 309
     }
    ]
   },
@@ -142,14 +136,24 @@
     "events": [
      {
       "eventType": "PORT",
-      "date": "2026-12-05T15:00:00",
+      "date": "2026-12-14T16:00:00",
       "order": 1,
-      "title": "Jacksonville, Florida, EE.",
-      "description": "Conocida por los lugareños como Jax, Jacksonville es el centro de cultura, música, deportes y actividades al aire libre del noreste de Florida. La ciudad se extiende desde la costa atlántica hasta ambos lados del río St. John, lo que la hace ideal para aventuras acuáticas y vistas panorámicas. Elija una de sus numerosas playas doradas para relajarse o explorar sus idílicos parques: Jacksonville cuenta con el sistema de parques urbanos más grande del país. O sumérjase en la cultura local recorriendo museos, visitando vecindarios históricos y saboreando una deliciosa cocina. Con una amplia variedad de atracciones, aquí encontrará algo nuevo y maravilloso para hacer en un abrir y cerrar de ojos, ya sea que esta sea su primera o quinta visita a Jacksonville.",
+      "title": "Miami, Florida, EE.",
+      "description": "La sorprendente combinación de culturas y ambientes urbanos llamativos de Miami la convierten en un lugar para ver. Visite el moderno distrito Art Decó de South Beach, Calle Ocho en Little Havana, los vecindarios de primera categoría de Coconut Grove y Coral Gables y el ecosistema único de los Everglades.\n\n¿Busca un crucero desde Miami?  Consulte nuestra selección de cruceros por el Caribe.",
       "images": [
        {
-        "path": "/content/dam/ncl/us/en/destinations-ports/caribbean-central-america/agnostic/NCL-Caribbean-Cruise-Jacksonville-Pier-Dawn.jpg",
-        "title": "NCL-Caribbean-Cruise-Jacksonville-Pier-Dawn.jpg",
+        "path": "/content/dam/ncl/us/en/itineraries/bahamas-itineraries/881x400-Miami-Beach.jpg",
+        "title": "881x400-Miami-Beach.jpg",
+        "alt": "ac2939eacf16e21c774b222b1b8d354389601c37.png"
+       },
+       {
+        "path": "/content/dam/ncl/us/en/destinations-ports/north-america/united-states/agnostic/NCL-Florida-Cruise-Sky-Aerial-Sunset-Miami.jpeg",
+        "title": "NCL-Florida-Cruise-Sky-Aerial-Sunset-Miami.jpeg",
+        "alt": "cq5dam.thumbnail.319.319.png"
+       },
+       {
+        "path": "/content/dam/ncl/us/en/destinations-ports/caribbean-central-america/agnostic/NCL-Caribbean-Cruise-Miami.jpg",
+        "title": "NCL-Caribbean-Cruise-Miami.jpg",
         "alt": "cq5dam.thumbnail.319.319.png"
        }
       ],
@@ -158,8 +162,8 @@
        "isEmbarkation": true,
        "isDisembarkation": false,
        "isOverNight": false,
-       "dailySchedule": "3:00 PM",
-       "code": "JAX"
+       "dailySchedule": "4:00 PM",
+       "code": "MIA"
       }
      }
     ]
@@ -168,27 +172,8 @@
     "day": 2,
     "events": [
      {
-      "eventType": "AT_SEA",
-      "date": "2026-12-06T00:00:00",
-      "order": 1,
-      "title": "Eat. Drink. Play. Explore. Relax. Repeat.",
-      "description": "From top to bottom and from bow to stern, Norwegian Dawn has enough onboard activities to fill every minute of your cruise. Indulge in a refreshing swim, cocktail or ice cream treat at The Oasis Pool. Dine in Los Lobos Cantina, an upscale Mexican restaurant or drop by The Cellars, a Michael Mondavi Family Wine Bar for a tasting. Ready for play time? From sports courts to a jogging track, Dawn is game.",
-      "images": [
-       {
-        "path": "/content/dam/ncl/us/en/lifestyle/homepage/ncl_DAWN_Dolphin_side_at_sea_RT.jpg",
-        "title": "ncl_DAWN_Dolphin_side_at_sea_RT.jpg",
-        "alt": "cq5dam.thumbnail.319.319.png"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "day": 3,
-    "events": [
-     {
       "eventType": "PORT",
-      "date": "2026-12-07T07:00:00",
+      "date": "2026-12-15T07:00:00",
       "order": 1,
       "title": "Great Stirrup Cay, Bahamas",
       "description": "Great Stirrup Cay es un paraíso tropical, exclusivo de NCL\nhuéspedes. Ubicado en las hermosas Bahamas, aquí encontrará playas de arena blanca,\ndeliciosos bocados, villas privadas, Mandara Spa y esnórquel de talla mundial. ",
@@ -207,6 +192,25 @@
        "dailySchedule": "7:00 AM - 5:00 PM",
        "code": "NPI"
       }
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "events": [
+     {
+      "eventType": "AT_SEA",
+      "date": "2026-12-16T00:00:00",
+      "order": 1,
+      "title": "Disfrutar. Brindar. Vivir. Descubrir. Desconectar. Y repetir.",
+      "description": "Adéntrate en un mundo lleno de alegría, que te deleitará con cócteles en el Vibe Beach Club, solo para adultos, y momentos de relajación total en la Thermal Suite del Mandara Spa. Las opciones de restauración de Joy complacen hasta los paladares más exigentes. Cuenta con tres restaurantes principales incluidos con menús que cambian a diario, así como almuerzos junto al mar o cenas bajo las estrellas en The Waterfront. Termina tu día con un espectáculo por la noche.",
+      "images": [
+       {
+        "path": "/content/dam/ncl/us/en/lifestyle/homepage/ncl_Joy_Aerial_Sea_0070.jpg",
+        "title": "ncl_Joy_Aerial_Sea_0070.jpg",
+        "alt": "cq5dam.thumbnail.319.319.png"
+       }
+      ]
      }
     ]
    }
