@@ -486,6 +486,22 @@ export function makeOffers({ sailings, bySlug, LINES, DESTINATIONS, forWhom, all
     parts.push(`<div class="plan-c"><h3 class="h-sm">Internet a bordo</h3><p class="small">El wifi del barco es una red compartida con miles de pasajeros. Si vas a entrar en el banco o en el correo, una VPN cifra lo que envías. ${A('vpn', cj('vpn', null, sid), 'NordVPN ↗', '')}</p></div>`);
     return `<section class="wrap block plan"><h2>Prepara tu crucero ${esc(what || '')}</h2><div class="plan-g">${parts.join('')}</div><p class="muted small">Enlaces de afiliado (GetYourGuide, Booking.com, Holiday Autos, NordVPN): si reservas, nos llevamos una comisión y tú pagas lo mismo. No cambian el orden de las ofertas.</p></section>`;
   }
+  // "Lo que dicen los datos": resumen propio de un listado, solo con sus salidas (para las páginas que más tráfico ganan)
+  function dataGuide(l, name) {
+    if (l.length < 5) return '';
+    const sp = l.filter(fromSpain), ch = [...sp].sort((a, b) => real(a).total - real(b).total)[0], chAll = [...l].sort((a, b) => real(a).total - real(b).total)[0];
+    const cnt = (f) => { const m = {}; l.forEach((x) => { const k = f(x); if (k) m[k] = (m[k] || 0) + 1; }); return Object.entries(m).sort((a, b) => b[1] - a[1]); };
+    const td = cnt((x) => destName(x.destination, x)).slice(0, 3), tp = cnt((x) => x.depart_port && x.depart_port.split(' (')[0]).slice(0, 4), tl = cnt((x) => bySlug[x.ship]?.lineShort).slice(0, 3);
+    const BN = { mini: 'de 2 a 4 noches', semana: 'de 5 a 8 noches', dos: 'de 9 a 14 noches', larga: 'de más de 14 noches' }; const tn = cnt((x) => bucket(x.nights))[0];
+    const ppns = l.map(ppn).sort((a, b) => a - b), med = ppns[Math.floor(ppns.length / 2)];
+    const bits = [`Hay ${l.length} salidas; ${sp.length ? `${sp.length} salen de un puerto español` : 'ninguna sale de un puerto español'}${tp.length ? ` y los puertos de salida más repetidos son ${tp.map(([c, k]) => `${esc(c)} (${k})`).join(', ')}` : ''}.`];
+    if (td.length > 1) bits.push(`Por destino: ${td.map(([n, k]) => `${esc(n)} (${k})`).join(', ')}.`);
+    if (tl.length === 1 && tl[0][1] === l.length) bits.push(`Todas son de ${esc(tl[0][0])}.`); else if (tl.length) bits.push(`Las navieras con más salidas son ${tl.map(([n, k]) => `${esc(n)} (${k})`).join(', ')}.`);
+    if (tn) bits.push(`La duración más habitual es ${BN[tn[0]]} (${tn[1]} salidas) y la mitad cuesta menos de ${eur(med)} por noche con tasas.`);
+    if (ch) bits.push(`La más barata saliendo de España es el <a href="${url(ch)}">${esc(shipName(ch))} del ${fdate(ch.date, { day: 'numeric', month: 'long' })}</a> desde ${esc(ch.depart_port)}, ${ch.nights} noches por ${eur(real(ch).total)} por persona con tasas.`);
+    else if (chAll) bits.push(`La más barata es el <a href="${url(chAll)}">${esc(shipName(chAll))} del ${fdate(chAll.date, { day: 'numeric', month: 'long' })}</a> desde ${esc(chAll.depart_port)}, por ${eur(real(chAll).total)} por persona con tasas.`);
+    return `<section class="wrap block guide-mini"><h2>${esc(name)}: lo que dicen los datos</h2><p>${bits.join(' ')}</p><p class="small muted">Cálculo propio con los precios de las webs oficiales de las navieras, actualizado en cada comprobación.</p></section>`;
+  }
   function hub({ url: u, title, h1, intro, list, crumbs, sortBy = 'score', extra = '', what = '', after = '', schemaExtra = null, pager = false, escala = null }) {
     const sorted = [...list].sort(sortBy === 'date' ? (a, b) => a.date.localeCompare(b.date) : (a, b) => rankOf(b) - rankOf(a) || minPrice(a) - minPrice(b));
     const cheapest = [...list].sort((a, b) => real(a).total - real(b).total)[0];
@@ -502,6 +518,7 @@ export function makeOffers({ sailings, bySlug, LINES, DESTINATIONS, forWhom, all
     ${u === '/ofertas/' ? quickLinks() : ''}${extra}</section>
     <section class="wrap block"><h2 class="sr">Listado de ofertas</h2>${list.length ? `<div class="grid" id="offer-grid" data-all="${sorted.map((x) => x.id).join(',')}">${sorted.slice(0, 48).map(cardFull).join('')}</div>${pager && sorted.length > 48 ? `<nav class="pager small" aria-label="Páginas del listado"><span>Todas las ofertas por páginas:</span> ${Array.from({ length: Math.ceil(sorted.length / 48) - 1 }, (_, i) => `<a href="${u}pagina/${i + 2}/">${i + 2}</a>`).join(' ')}</nav>` : ''}` : `<div class="tip">No hay salidas con precio ahora mismo. Crea una alerta y te avisamos.</div>${leadForm('ofertas-vacio', 'Avisadme')}`}</section>
     ${list.length ? `<section class="wrap block"><div class="cta-band cta-inline"><div class="cta-in"><div><h2>Te avisamos de los nuevos chollos: ${esc(h1 || title)}</h2><p>Un email cuando aparezca una oferta mejor. Como mucho uno a la semana.</p></div>${leadForm('hub:' + u, 'Avisadme')}</div></div></section>` : ''}
+    ${/^\/ofertas\/(minicruceros|fin-de-semana|pais-[^/]+|barco-[^/]+|ultima-hora|bajadas|chollos)\/$/.test(u) || u === '/ultima-hora/' ? dataGuide(list, h1 || title) : ''}
     ${planBox(list, what, u, escala)}
     ${list.length > 30 ? heatmap(list) : ''}${list.length > 5 ? `<section class="wrap block">${monthTable(list)}</section>` : ''}${after}${hubFaq(list, what)}
     ${related(list, u)}
