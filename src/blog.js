@@ -12,7 +12,7 @@ const fshort = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('es-ES', { d
 const median = (a) => { const s = [...a].sort((x, y) => x - y); return s.length ? s[Math.floor(s.length / 2)] : null; };
 
 export function makeBlog({ sailings, OFF, bySlug, LINES }) {
-  const shipName = (x) => bySlug[x.ship]?.name || x.ship_name || x.ship;
+  const shipName = (x) => bySlug[x.ship]?.name || x.ship_name || String(x.ship || '').split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
   const lineName = (x) => bySlug[x.ship]?.lineShort || Object.values(LINES).find((z) => z.slug === x.line)?.short || x.line;
   const today = BUILD_DATE;
   const fromSpain = (x) => !!ES_PORTS[x.depart_port_slug];
