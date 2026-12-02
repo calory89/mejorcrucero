@@ -10,8 +10,6 @@ export const CONFIG = {
     cruisedirect: { name: 'CruiseDirect', url: 'https://www.cruisedirect.com/', param: '' }, // va por CJ: activo cuando exista cj.links.cruisedirect.aid
     // Logitravel ES por Awin (aceptado el 28-oct-2026): awinmid 11074, publisher 3132800. Enlaces con lib.js affLink/ltLink
     logitravel: { name: 'Logitravel', url: 'https://www.logitravel.com/cruceros/', param: '', awin: { mid: '11074' } },
-    crucerosnet: { name: 'Crucerosnet', url: 'https://www.crucerosnet.com/', param: '' },
-    vayacruceros: { name: 'VayaCruceros', url: 'https://www.vayacruceros.com/', param: '' },
     civitatis: { name: 'Civitatis', base: 'https://www.civitatis.com/es/', param: '' }, // p.ej. 'aid=1234'
   },
   // Endpoint POST (JSON) para alertas de precio y newsletter. Vacío = se guardan solo en el dispositivo.
