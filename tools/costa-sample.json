@@ -1,6 +1,6 @@
 [
  {
-  "itineraryId": "MRS13A0X",
+  "itineraryId": "SVN12A12",
   "itineraryImage": "",
   "itineraryImageAlt": "",
   "doubleImage": {
@@ -48,45 +48,41 @@
    },
    "alt": ""
   },
-  "itineraryPath": "/content/costa/master_website/es_ES/cruises/MRS13A0X/FS13261204.html",
-  "cruiseId": "FS13261204_MRS13A0X",
+  "itineraryPath": "/content/costa/master_website/es_ES/cruises/SVN12A12/FS12261205.html",
+  "cruiseId": "FS12261205_SVN12A12",
   "tourId": "",
-  "title": "Cruceros Oceánicos desde Marsella",
-  "dayAndNightName": "14 días (13 noches)",
+  "title": "Cruceros Oceánicos desde Savona",
+  "dayAndNightName": "13 días (12 noches)",
   "nightTitle": "",
   "serviceCharges": [
    {
     "currency": "EUR",
     "adultAmount": "12",
     "childAmount": "6",
-    "totalAdultAmount": "156",
-    "totalChildAmount": "78"
+    "totalAdultAmount": "144",
+    "totalChildAmount": "72"
    }
   ],
   "portsList": [
    {
-    "portName": "Marsella",
+    "portName": "Savona",
     "dayIndicator": "1"
    },
    {
-    "portName": "Savona",
+    "portName": "Barcelona",
     "dayIndicator": "2"
    },
    {
-    "portName": "Barcelona",
-    "dayIndicator": "3"
-   },
-   {
     "portName": "Málaga",
-    "dayIndicator": "5"
+    "dayIndicator": "4"
    },
    {
     "portName": "Las Palmas | Gran Canaria",
-    "dayIndicator": "7"
+    "dayIndicator": "6"
    },
    {
     "portName": "Guadalupe",
-    "dayIndicator": "14"
+    "dayIndicator": "13"
    }
   ],
   "portCharges": {
@@ -103,11 +99,6 @@
    "OC"
   ],
   "portImages": [
-   {
-    "imagePath": "/content/dam/costa/inventory-assets/ports/MRS/mrs-marsiglia-port-1b.jpg",
-    "portName": "Marsella",
-    "alt": ""
-   },
    {
     "imagePath": "/content/dam/costa/inventory-assets/ports/SVN/c037-2.jpg",
     "portName": "Savona",
@@ -139,8 +130,7 @@
    "AGP",
    "BCN",
    "LPA",
-   "PTP",
-   "MRS"
+   "PTP"
   ],
   "shipName": "Costa Fascinosa",
   "cruiseThematic": {
@@ -148,33 +138,33 @@
    "imageAlt": "",
    "text": ""
   },
-  "departurePortName": "Marsella",
-  "departurePortCode": "MRS",
+  "departurePortName": "Savona",
+  "departurePortCode": "SVN",
   "shipId": "FS",
   "shipVersion": "v1",
-  "visitingCountries": "Francia, Italia, España, Guadalupe",
-  "departureDate": "2026-12-04T00:00:00Z",
+  "visitingCountries": "Italia, España, Guadalupe",
+  "departureDate": "2026-12-05T00:00:00Z",
   "arrivalPortName": "Guadalupe",
   "arrivalPortCode": "PTP",
   "destinationName": "Cruceros Oceánicos",
-  "price_EUR_Gold": "839.0",
-  "price_EUR_Blue": "839.0",
-  "price_EUR_Bronze_MYBRONZE": "839.0",
-  "price_EUR_Platinum_MYPLATIN": "839.0",
-  "price_EUR_Bronze": "839.0",
-  "price_EUR_Silver_ALSILVER": "1134.0",
-  "price_EUR_Platinum_ALPLATIN": "1134.0",
-  "price_EUR_Blue_ALBLUE": "1134.0",
-  "price_EUR_anonymous": "839.0",
-  "price_EUR_Platinum": "839.0",
-  "price_EUR_anonymous_MYALLINC": "1134.0",
-  "price_EUR_Bronze_ALBRONZE": "1134.0",
-  "price_EUR_Blue_MYBLUE": "839.0",
-  "price_EUR_Silver": "839.0",
-  "price_EUR_Gold_MYGOLDEN": "839.0",
-  "price_EUR_Gold_ALGOLDEN": "1134.0",
-  "price_EUR_Silver_MYSILVER": "839.0",
-  "price_EUR_anonymous_MYCRUISE": "839.0",
+  "price_EUR_Gold": "789.0",
+  "price_EUR_Blue": "789.0",
+  "price_EUR_Bronze_MYBRONZE": "789.0",
+  "price_EUR_Platinum_MYPLATIN": "789.0",
+  "price_EUR_Bronze": "789.0",
+  "price_EUR_Silver_ALSILVER": "1064.0",
+  "price_EUR_Platinum_ALPLATIN": "1064.0",
+  "price_EUR_Blue_ALBLUE": "1064.0",
+  "price_EUR_anonymous": "789.0",
+  "price_EUR_Platinum": "789.0",
+  "price_EUR_anonymous_MYALLINC": "1064.0",
+  "price_EUR_Bronze_ALBRONZE": "1064.0",
+  "price_EUR_Blue_MYBLUE": "789.0",
+  "price_EUR_Silver": "789.0",
+  "price_EUR_Gold_MYGOLDEN": "789.0",
+  "price_EUR_Gold_ALGOLDEN": "1064.0",
+  "price_EUR_Silver_MYSILVER": "789.0",
+  "price_EUR_anonymous_MYCRUISE": "789.0",
   "solrPriceAirAndSea_EUR_Gold": "0.0",
   "solrPriceAirAndSea_EUR_Blue": "0.0",
   "solrPriceAirAndSea_EUR_anonymous": "0.0",
@@ -723,7 +713,7 @@
   "gatewayCode_EUR_Bronze": "",
   "regions": [],
   "dealCodes": [],
-  "duration": "14",
+  "duration": "13",
   "cruiseType": "",
   "arrivalDate": "2026-12-17T00:00:00Z",
   "availabilityStatus": "GREEN",
@@ -732,7 +722,7 @@
   "isSellable": true
  },
  {
-  "itineraryId": "MRS16A0R",
+  "itineraryId": "SVN15A0S",
   "itineraryImage": "",
   "itineraryImageAlt": "",
   "doubleImage": {
@@ -780,53 +770,49 @@
    },
    "alt": ""
   },
-  "itineraryPath": "/content/costa/master_website/es_ES/cruises/MRS16A0R/FS16261204.html",
-  "cruiseId": "FS16261204_MRS16A0R",
+  "itineraryPath": "/content/costa/master_website/es_ES/cruises/SVN15A0S/FS15261205.html",
+  "cruiseId": "FS15261205_SVN15A0S",
   "tourId": "",
-  "title": "Cruceros Oceánicos desde Marsella",
-  "dayAndNightName": "17 días (16 noches)",
+  "title": "Cruceros Oceánicos desde Savona",
+  "dayAndNightName": "16 días (15 noches)",
   "nightTitle": "",
   "serviceCharges": [
    {
     "currency": "EUR",
     "adultAmount": "12",
     "childAmount": "6",
-    "totalAdultAmount": "192",
-    "totalChildAmount": "96"
+    "totalAdultAmount": "180",
+    "totalChildAmount": "90"
    }
   ],
   "portsList": [
    {
-    "portName": "Marsella",
+    "portName": "Savona",
     "dayIndicator": "1"
    },
    {
-    "portName": "Savona",
+    "portName": "Barcelona",
     "dayIndicator": "2"
    },
    {
-    "portName": "Barcelona",
-    "dayIndicator": "3"
-   },
-   {
     "portName": "Málaga",
-    "dayIndicator": "5"
+    "dayIndicator": "4"
    },
    {
     "portName": "Las Palmas | Gran Canaria",
-    "dayIndicator": "7"
+    "dayIndicator": "6"
    },
    {
     "portName": "Guadalupe",
-    "dayIndicator": "14"
+    "dayIndicator": "13"
    },
    {
     "portName": "San Martín",
-    "dayIndicator": "15"
+    "dayIndicator": "14"
    },
    {
     "portName": "La Romana / Santo Domingo",
-    "dayIndicator": "17"
+    "dayIndicator": "16"
    }
   ],
   "portCharges": {
@@ -842,11 +828,6 @@
    "OC"
   ],
   "portImages": [
-   {
-    "imagePath": "/content/dam/costa/inventory-assets/ports/MRS/mrs-marsiglia-port-1b.jpg",
-    "portName": "Marsella",
-    "alt": ""
-   },
    {
     "imagePath": "/content/dam/costa/inventory-assets/ports/SVN/c037-2.jpg",
     "portName": "Savona",
@@ -890,8 +871,7 @@
    "AGP",
    "BCN",
    "LPA",
-   "PTP",
-   "MRS"
+   "PTP"
   ],
   "shipName": "Costa Fascinosa",
   "cruiseThematic": {
@@ -899,33 +879,33 @@
    "imageAlt": "",
    "text": ""
   },
-  "departurePortName": "Marsella",
-  "departurePortCode": "MRS",
+  "departurePortName": "Savona",
+  "departurePortCode": "SVN",
   "shipId": "FS",
   "shipVersion": "v1",
-  "visitingCountries": "Francia, Italia, España, Guadalupe, Antillas Neerlandesas, República Dominicana",
-  "departureDate": "2026-12-04T00:00:00Z",
+  "visitingCountries": "Italia, España, Guadalupe, Antillas Neerlandesas, República Dominicana",
+  "departureDate": "2026-12-05T00:00:00Z",
   "arrivalPortName": "La Romana / Santo Domingo",
   "arrivalPortCode": "LRM",
   "destinationName": "Cruceros Oceánicos",
-  "price_EUR_Gold": "795.0",
-  "price_EUR_Blue": "888.0",
-  "price_EUR_Bronze_MYBRONZE": "857.0",
-  "price_EUR_Platinum_MYPLATIN": "795.0",
-  "price_EUR_Bronze": "857.0",
-  "price_EUR_Silver_ALSILVER": "1191.0",
-  "price_EUR_Platinum_ALPLATIN": "1160.0",
-  "price_EUR_Blue_ALBLUE": "1253.0",
-  "price_EUR_anonymous": "919.0",
-  "price_EUR_Platinum": "795.0",
-  "price_EUR_anonymous_MYALLINC": "1284.0",
-  "price_EUR_Bronze_ALBRONZE": "1222.0",
-  "price_EUR_Blue_MYBLUE": "888.0",
-  "price_EUR_Silver": "826.0",
-  "price_EUR_Gold_MYGOLDEN": "795.0",
-  "price_EUR_Gold_ALGOLDEN": "1160.0",
-  "price_EUR_Silver_MYSILVER": "826.0",
-  "price_EUR_anonymous_MYCRUISE": "919.0",
+  "price_EUR_Gold": "843.0",
+  "price_EUR_Blue": "945.0",
+  "price_EUR_Bronze_MYBRONZE": "911.0",
+  "price_EUR_Platinum_MYPLATIN": "843.0",
+  "price_EUR_Bronze": "911.0",
+  "price_EUR_Silver_ALSILVER": "1222.0",
+  "price_EUR_Platinum_ALPLATIN": "1188.0",
+  "price_EUR_Blue_ALBLUE": "1290.0",
+  "price_EUR_anonymous": "979.0",
+  "price_EUR_Platinum": "843.0",
+  "price_EUR_anonymous_MYALLINC": "1324.0",
+  "price_EUR_Bronze_ALBRONZE": "1256.0",
+  "price_EUR_Blue_MYBLUE": "945.0",
+  "price_EUR_Silver": "877.0",
+  "price_EUR_Gold_MYGOLDEN": "843.0",
+  "price_EUR_Gold_ALGOLDEN": "1188.0",
+  "price_EUR_Silver_MYSILVER": "877.0",
+  "price_EUR_anonymous_MYCRUISE": "979.0",
   "solrPriceAirAndSea_EUR_Gold": "0.0",
   "solrPriceAirAndSea_EUR_Blue": "0.0",
   "solrPriceAirAndSea_EUR_anonymous": "0.0",
@@ -998,23 +978,23 @@
   "roomTypeId_EUR_Gold": "I",
   "roomTypeId_EUR_Gold_ALGOLDEN": "I",
   "roomTypeId_EUR_Silver_ALSILVER": "I",
-  "basePrice_EUR_Platinum_MYPLATIN": "919.0",
-  "basePrice_EUR_Blue": "888.0",
-  "basePrice_EUR_Gold": "795.0",
-  "basePrice_EUR_Blue_MYBLUE": "919.0",
-  "basePrice_EUR_Bronze_MYBRONZE": "919.0",
+  "basePrice_EUR_Platinum_MYPLATIN": "979.0",
+  "basePrice_EUR_Blue": "945.0",
+  "basePrice_EUR_Gold": "843.0",
+  "basePrice_EUR_Blue_MYBLUE": "979.0",
+  "basePrice_EUR_Bronze_MYBRONZE": "979.0",
   "basePrice_EUR_anonymous": "0.0",
-  "basePrice_EUR_Platinum_ALPLATIN": "1284.0",
-  "basePrice_EUR_Gold_MYGOLDEN": "919.0",
-  "basePrice_EUR_Silver": "826.0",
+  "basePrice_EUR_Platinum_ALPLATIN": "1324.0",
+  "basePrice_EUR_Gold_MYGOLDEN": "979.0",
+  "basePrice_EUR_Silver": "877.0",
   "basePrice_EUR_anonymous_MYCRUISE": "0.0",
-  "basePrice_EUR_Gold_ALGOLDEN": "1284.0",
-  "basePrice_EUR_Silver_MYSILVER": "919.0",
-  "basePrice_EUR_Blue_ALBLUE": "1284.0",
-  "basePrice_EUR_Platinum": "795.0",
-  "basePrice_EUR_Silver_ALSILVER": "1284.0",
-  "basePrice_EUR_Bronze_ALBRONZE": "1284.0",
-  "basePrice_EUR_Bronze": "857.0",
+  "basePrice_EUR_Gold_ALGOLDEN": "1324.0",
+  "basePrice_EUR_Silver_MYSILVER": "979.0",
+  "basePrice_EUR_Blue_ALBLUE": "1324.0",
+  "basePrice_EUR_Platinum": "843.0",
+  "basePrice_EUR_Silver_ALSILVER": "1324.0",
+  "basePrice_EUR_Bronze_ALBRONZE": "1324.0",
+  "basePrice_EUR_Bronze": "911.0",
   "basePrice_EUR_anonymous_MYALLINC": "0.0",
   "baseTaxExpenses_EUR_Silver_MYSILVER": "0.0",
   "baseTaxExpenses_EUR_Gold_ALGOLDEN": "0.0",
@@ -1546,7 +1526,7 @@
   "gatewayCode_EUR_Bronze": "",
   "regions": [],
   "dealCodes": [],
-  "duration": "17",
+  "duration": "16",
   "cruiseType": "",
   "arrivalDate": "2026-12-20T00:00:00Z",
   "availabilityStatus": "GREEN",
