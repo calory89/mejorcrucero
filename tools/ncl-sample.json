@@ -1,10 +1,10 @@
 {
  "sample": {
   "itinerary": {
-   "objectId": "25382934_CRUISE_INSIDE_2",
+   "objectId": "25660961_CRUISE_INSIDE_2",
    "bundleType": "cruise",
    "code": "DAWN5JAXNPINASJAX",
-   "packageId": "25382934",
+   "packageId": "25660961",
    "title": "5 días Bahamas desde/hasta Jacksonville: Great Stirrup Cay y Nassau",
    "startingLocation": "Jacksonville, Florida, EE.",
    "image": {
@@ -48,8 +48,8 @@
    "taxesAndFees": {
     "text": ""
    },
-   "combinedPrice": 240,
-   "basePrice": 249,
+   "combinedPrice": 455,
+   "basePrice": 709,
    "weight": 999,
    "deals": [
     {
@@ -74,12 +74,12 @@
   },
   "sailing": {
    "sailing": {
-    "packageId": "25382934",
-    "sailingId": "61801",
-    "vacationStartDate": "2026-12-05T00:00:00",
-    "vacationEndDate": "2026-12-10T00:00:00",
-    "sailStartDate": "2026-12-05T00:00:00",
-    "sailEndDate": "2026-12-10T00:00:00"
+    "packageId": "25660961",
+    "sailingId": "62244",
+    "vacationStartDate": "2028-02-26T00:00:00",
+    "vacationEndDate": "2028-03-02T00:00:00",
+    "sailStartDate": "2028-02-26T00:00:00",
+    "sailEndDate": "2028-03-02T00:00:00"
    },
    "stateroomTypesPricing": [
     {
@@ -87,40 +87,40 @@
      "code": "SUITE",
      "title": "Suite",
      "statusText": "Available",
-     "combinedPrice": 780,
-     "basePrice": 1349
+     "combinedPrice": 2020,
+     "basePrice": 3859
     },
     {
      "status": "AVAILABLE",
      "code": "MINISUITE",
      "title": "Club Balcony Suite",
      "statusText": "Available",
-     "combinedPrice": 375,
-     "basePrice": 519
+     "combinedPrice": 705,
+     "basePrice": 1229
     },
     {
      "status": "AVAILABLE",
      "code": "BALCONY",
      "title": "Camarote con balcón",
      "statusText": "Available",
-     "combinedPrice": 300,
-     "basePrice": 369
+     "combinedPrice": 655,
+     "basePrice": 1109
     },
     {
      "status": "AVAILABLE",
      "code": "OCEANVIEW",
      "title": "Camarote exterior",
      "statusText": "Available",
-     "combinedPrice": 250,
-     "basePrice": 269
+     "combinedPrice": 515,
+     "basePrice": 829
     },
     {
      "status": "AVAILABLE",
      "code": "INSIDE",
      "title": "Camarote interior",
      "statusText": "Available",
-     "combinedPrice": 240,
-     "basePrice": 249
+     "combinedPrice": 455,
+     "basePrice": 709
     }
    ]
   },
@@ -130,7 +130,7 @@
     "events": [
      {
       "eventType": "PORT",
-      "date": "2026-12-05T15:00:00",
+      "date": "2028-02-26T15:00:00",
       "order": 1,
       "title": "Jacksonville, Florida, EE.",
       "description": "Conocida por los lugareños como Jax, Jacksonville es el centro de cultura, música, deportes y actividades al aire libre del noreste de Florida. La ciudad se extiende desde la costa atlántica hasta ambos lados del río St. John, lo que la hace ideal para aventuras acuáticas y vistas panorámicas. Elija una de sus numerosas playas doradas para relajarse o explorar sus idílicos parques: Jacksonville cuenta con el sistema de parques urbanos más grande del país. O sumérjase en la cultura local recorriendo museos, visitando vecindarios históricos y saboreando una deliciosa cocina. Con una amplia variedad de atracciones, aquí encontrará algo nuevo y maravilloso para hacer en un abrir y cerrar de ojos, ya sea que esta sea su primera o quinta visita a Jacksonville.",
@@ -157,7 +157,7 @@
     "events": [
      {
       "eventType": "AT_SEA",
-      "date": "2026-12-06T00:00:00",
+      "date": "2028-02-27T00:00:00",
       "order": 1,
       "title": "Eat. Drink. Play. Explore. Relax. Repeat.",
       "description": "From top to bottom and from bow to stern, Norwegian Dawn has enough onboard activities to fill every minute of your cruise. Indulge in a refreshing swim, cocktail or ice cream treat at The Oasis Pool. Dine in Los Lobos Cantina, an upscale Mexican restaurant or drop by The Cellars, a Michael Mondavi Family Wine Bar for a tasting. Ready for play time? From sports courts to a jogging track, Dawn is game.",
@@ -176,7 +176,7 @@
     "events": [
      {
       "eventType": "PORT",
-      "date": "2026-12-07T07:00:00",
+      "date": "2028-02-28T07:00:00",
       "order": 1,
       "title": "Great Stirrup Cay, Bahamas",
       "description": "Great Stirrup Cay es un paraíso tropical, exclusivo de NCL\nhuéspedes. Ubicado en las hermosas Bahamas, aquí encontrará playas de arena blanca,\ndeliciosos bocados, villas privadas, Mandara Spa y esnórquel de talla mundial. ",
