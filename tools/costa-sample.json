@@ -1,860 +1,5 @@
 [
  {
-  "itineraryId": "LPA10A06",
-  "itineraryImage": "",
-  "itineraryImageAlt": "",
-  "doubleImage": {
-   "0": {
-    "1x": ".image.512.512.low.png",
-    "2x": ".image.1024.1024.low.png"
-   },
-   "376": {
-    "1x": ".image.818.576.medium.png",
-    "2x": ".image.1636.1152.medium.png"
-   },
-   "769": {
-    "1x": ".image.1200.584.high.png",
-    "2x": ".image.2400.1168.high.png"
-   },
-   "alt": ""
-  },
-  "renditions": {
-   "0": {
-    "1x": ".image.286.133.low.png",
-    "2x": ".image.572.266.low.png"
-   },
-   "376": {
-    "1x": ".image.294.328.medium.png",
-    "2x": ".image.588.656.medium.png"
-   },
-   "769": {
-    "1x": ".image.380.248.high.png",
-    "2x": ".image.760.496.high.png"
-   },
-   "alt": ""
-  },
-  "portImagesRenditions": {
-   "0": {
-    "1x": ".image.355.240.low.png",
-    "2x": ".image.710.480.low.png"
-   },
-   "376": {
-    "1x": ".image.260.330.medium.png",
-    "2x": ".image.520.660.medium.png"
-   },
-   "769": {
-    "1x": ".image.490.330.high.png",
-    "2x": ".image.980.660.high.png"
-   },
-   "alt": ""
-  },
-  "itineraryPath": "/content/costa/master_website/es_ES/cruises/LPA10A06/FS10261210.html",
-  "cruiseId": "FS10261210_LPA10A06",
-  "tourId": "",
-  "title": "Cruceros Oceánicos desde Las Palmas | Gran Canaria",
-  "dayAndNightName": "11 días (10 noches)",
-  "nightTitle": "",
-  "serviceCharges": [
-   {
-    "currency": "EUR",
-    "adultAmount": "12",
-    "childAmount": "6",
-    "totalAdultAmount": "120",
-    "totalChildAmount": "60"
-   }
-  ],
-  "portsList": [
-   {
-    "portName": "Las Palmas | Gran Canaria",
-    "dayIndicator": "1"
-   },
-   {
-    "portName": "Guadalupe",
-    "dayIndicator": "8"
-   },
-   {
-    "portName": "San Martín",
-    "dayIndicator": "9"
-   },
-   {
-    "portName": "La Romana / Santo Domingo",
-    "dayIndicator": "11"
-   }
-  ],
-  "portCharges": {
-   "childAmount": "250",
-   "infantAmount": "250",
-   "adultAmount": "250",
-   "currencyCode": "EUR"
-  },
-  "documents": [
-   "Pasaporte"
-  ],
-  "destinationIds": [
-   "OC"
-  ],
-  "portImages": [
-   {
-    "imagePath": "/content/dam/costa/inventory-assets/ports/LPA/lpa-las-palmas-port-1.jpg",
-    "portName": "Las Palmas | Gran Canaria",
-    "alt": "La ciudad costera de Las Palmas en un crucero Costa"
-   },
-   {
-    "imagePath": "/content/dam/costa/inventory-assets/ports/PTP/ptp-guadalupa-port-1.jpg",
-    "portName": "Guadalupe",
-    "alt": "La playa caribeña de Guadalupe en un crucero Costa"
-   },
-   {
-    "imagePath": "/content/dam/costa/inventory-assets/ports/SXM/sxm-st. maarten-port-1.jpg",
-    "portName": "San Martín",
-    "alt": "St. Maarten en un crucero Costa"
-   },
-   {
-    "imagePath": "/content/dam/costa/inventory-assets/ports/LRM/lrm-la romana-port-1.jpg",
-    "portName": "La Romana / Santo Domingo",
-    "alt": "La hermosa playa de La Romana en un crucero Costa"
-   }
-  ],
-  "portsOfCall": [
-   "LRM",
-   "SXM",
-   "LPA",
-   "PTP"
-  ],
-  "shipName": "Costa Fascinosa",
-  "cruiseThematic": {
-   "imageUrl": "",
-   "imageAlt": "",
-   "text": ""
-  },
-  "departurePortName": "Las Palmas | Gran Canaria",
-  "departurePortCode": "LPA",
-  "shipId": "FS",
-  "shipVersion": "v1",
-  "visitingCountries": "España, Guadalupe, Antillas Neerlandesas, República Dominicana",
-  "departureDate": "2026-12-10T00:00:00Z",
-  "arrivalPortName": "La Romana / Santo Domingo",
-  "arrivalPortCode": "LRM",
-  "destinationName": "Cruceros Oceánicos",
-  "price_EUR_Gold": "936.0",
-  "price_EUR_Blue": "1064.0",
-  "price_EUR_Bronze_MYBRONZE": "1021.0",
-  "price_EUR_Platinum_MYPLATIN": "936.0",
-  "price_EUR_Bronze": "1021.0",
-  "price_EUR_Silver_ALSILVER": "1208.0",
-  "price_EUR_Platinum_ALPLATIN": "1166.0",
-  "price_EUR_Blue_ALBLUE": "1294.0",
-  "price_EUR_anonymous": "1109.0",
-  "price_EUR_Platinum": "936.0",
-  "price_EUR_anonymous_MYALLINC": "1339.0",
-  "price_EUR_Bronze_ALBRONZE": "1251.0",
-  "price_EUR_Blue_MYBLUE": "1064.0",
-  "price_EUR_Silver": "978.0",
-  "price_EUR_Gold_MYGOLDEN": "936.0",
-  "price_EUR_Gold_ALGOLDEN": "1166.0",
-  "price_EUR_Silver_MYSILVER": "978.0",
-  "price_EUR_anonymous_MYCRUISE": "1109.0",
-  "solrPriceAirAndSea_EUR_Gold": "0.0",
-  "solrPriceAirAndSea_EUR_Blue": "0.0",
-  "solrPriceAirAndSea_EUR_anonymous": "0.0",
-  "solrPriceAirAndSea_EUR_Silver_ALSILVER": "0.0",
-  "solrPriceAirAndSea_EUR_anonymous_MYCRUISE": "0.0",
-  "solrPriceAirAndSea_EUR_Bronze_ALBRONZE": "0.0",
-  "solrPriceAirAndSea_EUR_Blue_MYBLUE": "0.0",
-  "solrPriceAirAndSea_EUR_Blue_ALBLUE": "0.0",
-  "solrPriceAirAndSea_EUR_Platinum_ALPLATIN": "0.0",
-  "solrPriceAirAndSea_EUR_Platinum_MYPLATIN": "0.0",
-  "solrPriceAirAndSea_EUR_Silver": "0.0",
-  "solrPriceAirAndSea_EUR_Platinum": "0.0",
-  "solrPriceAirAndSea_EUR_Silver_MYSILVER": "0.0",
-  "solrPriceAirAndSea_EUR_anonymous_MYALLINC": "0.0",
-  "solrPriceAirAndSea_EUR_Bronze_MYBRONZE": "0.0",
-  "solrPriceAirAndSea_EUR_Gold_ALGOLDEN": "0.0",
-  "solrPriceAirAndSea_EUR_Bronze": "0.0",
-  "solrPriceAirAndSea_EUR_Gold_MYGOLDEN": "0.0",
-  "solrBrochurePriceAirAndSea_EUR_Gold_MYGOLDEN": "0.0",
-  "solrBrochurePriceAirAndSea_EUR_Silver": "0.0",
-  "solrBrochurePriceAirAndSea_EUR_Silver_MYSILVER": "0.0",
-  "solrBrochurePriceAirAndSea_EUR_Platinum_MYPLATIN": "0.0",
-  "solrBrochurePriceAirAndSea_EUR_Bronze_MYBRONZE": "0.0",
-  "solrBrochurePriceAirAndSea_EUR_Platinum": "0.0",
-  "solrBrochurePriceAirAndSea_EUR_anonymous_MYCRUISE": "0.0",
-  "solrBrochurePriceAirAndSea_EUR_Silver_ALSILVER": "0.0",
-  "solrBrochurePriceAirAndSea_EUR_Bronze": "0.0",
-  "solrBrochurePriceAirAndSea_EUR_Blue": "0.0",
-  "solrBrochurePriceAirAndSea_EUR_Gold": "0.0",
-  "solrBrochurePriceAirAndSea_EUR_Platinum_ALPLATIN": "0.0",
-  "solrBrochurePriceAirAndSea_EUR_Bronze_ALBRONZE": "0.0",
-  "solrBrochurePriceAirAndSea_EUR_Blue_MYBLUE": "0.0",
-  "solrBrochurePriceAirAndSea_EUR_Gold_ALGOLDEN": "0.0",
-  "solrBrochurePriceAirAndSea_EUR_anonymous_MYALLINC": "0.0",
-  "solrBrochurePriceAirAndSea_EUR_Blue_ALBLUE": "0.0",
-  "solrBrochurePriceAirAndSea_EUR_anonymous": "0.0",
-  "taxExpenses_EUR_Blue_MYBLUE": "0.0",
-  "taxExpenses_EUR_Blue": "0.0",
-  "taxExpenses_EUR_Gold": "0.0",
-  "taxExpenses_EUR_Blue_ALBLUE": "0.0",
-  "taxExpenses_EUR_Silver_ALSILVER": "0.0",
-  "taxExpenses_EUR_anonymous": "0.0",
-  "taxExpenses_EUR_Silver": "0.0",
-  "taxExpenses_EUR_Platinum_MYPLATIN": "0.0",
-  "taxExpenses_EUR_Bronze_ALBRONZE": "0.0",
-  "taxExpenses_EUR_Silver_MYSILVER": "0.0",
-  "taxExpenses_EUR_anonymous_MYALLINC": "0.0",
-  "taxExpenses_EUR_Bronze_MYBRONZE": "0.0",
-  "taxExpenses_EUR_Gold_MYGOLDEN": "0.0",
-  "taxExpenses_EUR_Bronze": "0.0",
-  "taxExpenses_EUR_Platinum": "0.0",
-  "taxExpenses_EUR_anonymous_MYCRUISE": "0.0",
-  "taxExpenses_EUR_Gold_ALGOLDEN": "0.0",
-  "taxExpenses_EUR_Platinum_ALPLATIN": "0.0",
-  "roomTypeId_EUR_anonymous_MYCRUISE": "I",
-  "roomTypeId_EUR_Bronze": "I",
-  "roomTypeId_EUR_Platinum_MYPLATIN": "I",
-  "roomTypeId_EUR_Silver_MYSILVER": "I",
-  "roomTypeId_EUR_Platinum_ALPLATIN": "I",
-  "roomTypeId_EUR_Gold_MYGOLDEN": "I",
-  "roomTypeId_EUR_anonymous": "I",
-  "roomTypeId_EUR_Blue_ALBLUE": "I",
-  "roomTypeId_EUR_Silver": "I",
-  "roomTypeId_EUR_Bronze_MYBRONZE": "I",
-  "roomTypeId_EUR_anonymous_MYALLINC": "I",
-  "roomTypeId_EUR_Blue_MYBLUE": "I",
-  "roomTypeId_EUR_Bronze_ALBRONZE": "I",
-  "roomTypeId_EUR_Platinum": "I",
-  "roomTypeId_EUR_Blue": "I",
-  "roomTypeId_EUR_Gold": "I",
-  "roomTypeId_EUR_Gold_ALGOLDEN": "I",
-  "roomTypeId_EUR_Silver_ALSILVER": "I",
-  "basePrice_EUR_Platinum_MYPLATIN": "1108.0",
-  "basePrice_EUR_Blue": "1064.0",
-  "basePrice_EUR_Gold": "936.0",
-  "basePrice_EUR_Blue_MYBLUE": "1107.0",
-  "basePrice_EUR_Bronze_MYBRONZE": "1107.0",
-  "basePrice_EUR_anonymous": "0.0",
-  "basePrice_EUR_Platinum_ALPLATIN": "1338.0",
-  "basePrice_EUR_Gold_MYGOLDEN": "1108.0",
-  "basePrice_EUR_Silver": "978.0",
-  "basePrice_EUR_anonymous_MYCRUISE": "0.0",
-  "basePrice_EUR_Gold_ALGOLDEN": "1338.0",
-  "basePrice_EUR_Silver_MYSILVER": "1106.0",
-  "basePrice_EUR_Blue_ALBLUE": "1337.0",
-  "basePrice_EUR_Platinum": "936.0",
-  "basePrice_EUR_Silver_ALSILVER": "1336.0",
-  "basePrice_EUR_Bronze_ALBRONZE": "1337.0",
-  "basePrice_EUR_Bronze": "1021.0",
-  "basePrice_EUR_anonymous_MYALLINC": "0.0",
-  "baseTaxExpenses_EUR_Silver_MYSILVER": "0.0",
-  "baseTaxExpenses_EUR_Gold_ALGOLDEN": "0.0",
-  "baseTaxExpenses_EUR_Platinum_ALPLATIN": "0.0",
-  "baseTaxExpenses_EUR_Gold": "0.0",
-  "baseTaxExpenses_EUR_Blue": "0.0",
-  "baseTaxExpenses_EUR_Silver": "0.0",
-  "baseTaxExpenses_EUR_Blue_ALBLUE": "0.0",
-  "baseTaxExpenses_EUR_Bronze_MYBRONZE": "0.0",
-  "baseTaxExpenses_EUR_anonymous_MYCRUISE": "0.0",
-  "baseTaxExpenses_EUR_Platinum": "0.0",
-  "baseTaxExpenses_EUR_anonymous": "0.0",
-  "baseTaxExpenses_EUR_Platinum_MYPLATIN": "0.0",
-  "baseTaxExpenses_EUR_Bronze": "0.0",
-  "baseTaxExpenses_EUR_Bronze_ALBRONZE": "0.0",
-  "baseTaxExpenses_EUR_Silver_ALSILVER": "0.0",
-  "baseTaxExpenses_EUR_Gold_MYGOLDEN": "0.0",
-  "baseTaxExpenses_EUR_anonymous_MYALLINC": "0.0",
-  "baseTaxExpenses_EUR_Blue_MYBLUE": "0.0",
-  "taxesAndFeesCombined_EUR_Platinum": "false",
-  "taxesAndFeesCombined_EUR_anonymous": "false",
-  "taxesAndFeesCombined_EUR_Gold": "false",
-  "taxesAndFeesCombined_EUR_Blue": "false",
-  "taxesAndFeesCombined_EUR_Silver": "false",
-  "taxesAndFeesCombined_EUR_Bronze": "false",
-  "airportName_EUR_Gold": "",
-  "airportName_EUR_Blue": "",
-  "airportName_EUR_Silver": "",
-  "airportName_EUR_Platinum": "",
-  "airportName_EUR_Bronze": "",
-  "airportName_EUR_anonymous": "",
-  "packageType_EUR_Platinum_MYPLATIN": "",
-  "packageType_EUR_Blue": "",
-  "packageType_EUR_Gold": "",
-  "packageType_EUR_anonymous": "",
-  "packageType_EUR_Gold_MYGOLDEN": "",
-  "packageType_EUR_Platinum": "",
-  "packageType_EUR_anonymous_MYALLINC": "",
-  "packageType_EUR_Bronze": "",
-  "packageType_EUR_Silver_MYSILVER": "",
-  "packageType_EUR_Gold_ALGOLDEN": "",
-  "packageType_EUR_Bronze_MYBRONZE": "",
-  "packageType_EUR_Silver": "",
-  "packageType_EUR_Platinum_ALPLATIN": "",
-  "packageType_EUR_Blue_ALBLUE": "",
-  "packageType_EUR_Blue_MYBLUE": "",
-  "packageType_EUR_anonymous_MYCRUISE": "",
-  "packageType_EUR_Silver_ALSILVER": "",
-  "packageType_EUR_Bronze_ALBRONZE": "",
-  "roomTypeName_EUR_Bronze_MYBRONZE": "Camarote Interior",
-  "roomTypeName_EUR_Platinum": "Camarote Interior",
-  "roomTypeName_EUR_anonymous_MYCRUISE": "Camarote Interior",
-  "roomTypeName_EUR_anonymous": "Camarote Interior",
-  "roomTypeName_EUR_Gold": "Camarote Interior",
-  "roomTypeName_EUR_Blue": "Camarote Interior",
-  "roomTypeName_EUR_Silver_MYSILVER": "Camarote Interior",
-  "roomTypeName_EUR_Gold_MYGOLDEN": "Camarote Interior",
-  "roomTypeName_EUR_Bronze": "Camarote Interior",
-  "roomTypeName_EUR_Silver_ALSILVER": "Camarote Interior",
-  "roomTypeName_EUR_Bronze_ALBRONZE": "Camarote Interior",
-  "roomTypeName_EUR_Gold_ALGOLDEN": "Camarote Interior",
-  "roomTypeName_EUR_Blue_ALBLUE": "Camarote Interior",
-  "roomTypeName_EUR_Silver": "Camarote Interior",
-  "roomTypeName_EUR_Platinum_ALPLATIN": "Camarote Interior",
-  "roomTypeName_EUR_Blue_MYBLUE": "Camarote Interior",
-  "roomTypeName_EUR_anonymous_MYALLINC": "Camarote Interior",
-  "roomTypeName_EUR_Platinum_MYPLATIN": "Camarote Interior",
-  "fare_EUR_anonymous_MYCRUISE": "MYCRUISE",
-  "fare_EUR_Bronze": "MYBRONZE",
-  "fare_EUR_Platinum_MYPLATIN": "MYPLATIN",
-  "fare_EUR_Silver_ALSILVER": "ALSILVER",
-  "fare_EUR_Silver_MYSILVER": "MYSILVER",
-  "fare_EUR_Silver": "MYSILVER",
-  "fare_EUR_Blue_MYBLUE": "MYBLUE",
-  "fare_EUR_anonymous_MYALLINC": "MYALLINC",
-  "fare_EUR_Gold_ALGOLDEN": "ALGOLDEN",
-  "fare_EUR_Gold": "MYGOLDEN",
-  "fare_EUR_Blue": "MYBLUE",
-  "fare_EUR_Bronze_MYBRONZE": "MYBRONZE",
-  "fare_EUR_anonymous": "MYCRUISE",
-  "fare_EUR_Platinum": "MYPLATIN",
-  "fare_EUR_Bronze_ALBRONZE": "ALBRONZE",
-  "fare_EUR_Gold_MYGOLDEN": "MYGOLDEN",
-  "fare_EUR_Platinum_ALPLATIN": "ALPLATIN",
-  "fare_EUR_Blue_ALBLUE": "ALBLUE",
-  "classification_EUR_Silver_MYSILVER": "MYSILVER",
-  "classification_EUR_anonymous_MYALLINC": "MYALLINC",
-  "classification_EUR_Gold_ALGOLDEN": "ALGOLDEN",
-  "classification_EUR_Silver": "ALSILVER",
-  "classification_EUR_Gold_MYGOLDEN": "MYGOLDEN",
-  "classification_EUR_Platinum_ALPLATIN": "ALPLATIN",
-  "classification_EUR_Blue_ALBLUE": "ALBLUE",
-  "classification_EUR_Bronze_ALBRONZE": "ALBRONZE",
-  "classification_EUR_anonymous_MYCRUISE": "MYCRUISE",
-  "classification_EUR_Bronze": "ALBRONZE",
-  "classification_EUR_Silver_ALSILVER": "ALSILVER",
-  "classification_EUR_Platinum_MYPLATIN": "MYPLATIN",
-  "classification_EUR_Bronze_MYBRONZE": "MYBRONZE",
-  "classification_EUR_Blue_MYBLUE": "MYBLUE",
-  "classification_EUR_anonymous": "MYALLINC",
-  "classification_EUR_Platinum": "ALPLATIN",
-  "classification_EUR_Blue": "ALBLUE",
-  "classification_EUR_Gold": "ALGOLDEN",
-  "serviceChargesIncluded_EUR_Silver_ALSILVER": "true",
-  "serviceChargesIncluded_EUR_Platinum": "true",
-  "serviceChargesIncluded_EUR_Bronze": "true",
-  "serviceChargesIncluded_EUR_Bronze_MYBRONZE": "true",
-  "serviceChargesIncluded_EUR_Gold_MYGOLDEN": "true",
-  "serviceChargesIncluded_EUR_Platinum_MYPLATIN": "true",
-  "serviceChargesIncluded_EUR_Silver": "true",
-  "serviceChargesIncluded_EUR_Blue": "true",
-  "serviceChargesIncluded_EUR_Gold": "true",
-  "serviceChargesIncluded_EUR_anonymous": "true",
-  "serviceChargesIncluded_EUR_Blue_ALBLUE": "true",
-  "serviceChargesIncluded_EUR_anonymous_MYCRUISE": "true",
-  "serviceChargesIncluded_EUR_Silver_MYSILVER": "true",
-  "serviceChargesIncluded_EUR_Gold_ALGOLDEN": "true",
-  "serviceChargesIncluded_EUR_Platinum_ALPLATIN": "true",
-  "serviceChargesIncluded_EUR_Blue_MYBLUE": "true",
-  "serviceChargesIncluded_EUR_Bronze_ALBRONZE": "true",
-  "serviceChargesIncluded_EUR_anonymous_MYALLINC": "true",
-  "roomCategoryId_EUR_Bronze": "I1",
-  "roomCategoryId_EUR_Silver": "I1",
-  "roomCategoryId_EUR_Bronze_ALBRONZE": "I1",
-  "roomCategoryId_EUR_anonymous": "I1",
-  "roomCategoryId_EUR_Silver_MYSILVER": "I1",
-  "roomCategoryId_EUR_Gold": "I1",
-  "roomCategoryId_EUR_Blue": "I1",
-  "roomCategoryId_EUR_anonymous_MYALLINC": "I1",
-  "roomCategoryId_EUR_Bronze_MYBRONZE": "I1",
-  "roomCategoryId_EUR_Platinum": "I1",
-  "roomCategoryId_EUR_Silver_ALSILVER": "I1",
-  "roomCategoryId_EUR_Blue_ALBLUE": "I1",
-  "roomCategoryId_EUR_Blue_MYBLUE": "I1",
-  "roomCategoryId_EUR_Platinum_ALPLATIN": "I1",
-  "roomCategoryId_EUR_Platinum_MYPLATIN": "I1",
-  "roomCategoryId_EUR_Gold_MYGOLDEN": "I1",
-  "roomCategoryId_EUR_anonymous_MYCRUISE": "I1",
-  "roomCategoryId_EUR_Gold_ALGOLDEN": "I1",
-  "offerNames_EUR_Blue_MYBLUE": [
-   {
-    "id": "COMFADVA",
-    "name": "COMF.ADVANCED PRICE 90DD"
-   },
-   {
-    "id": "FCCFAKCC",
-    "name": "Double Points FCC"
-   },
-   {
-    "id": "FKREPET2",
-    "name": "¡10.000 puntos extra C|Club!"
-   },
-   {
-    "id": "FKXMASPR",
-    "name": "FAKE XMAS PROMO"
-   },
-   {
-    "id": "NPMYHSC",
-    "name": "NPM 2021 HSC INCLUDED"
-   },
-   {
-    "id": "PRIVILEG",
-    "name": "Descuentos de {discount} %"
-   }
-  ],
-  "offerNames_EUR_Blue_ALBLUE": [
-   {
-    "id": "COMFADVA",
-    "name": "COMF.ADVANCED PRICE 90DD"
-   },
-   {
-    "id": "FCCFAKCC",
-    "name": "Double Points FCC"
-   },
-   {
-    "id": "FKREPET2",
-    "name": "¡10.000 puntos extra C|Club!"
-   },
-   {
-    "id": "FKXMASPR",
-    "name": "FAKE XMAS PROMO"
-   },
-   {
-    "id": "NPMYALLI",
-    "name": "NPM ALLINCLUSIVE 2021"
-   },
-   {
-    "id": "PRIVILEG",
-    "name": "Descuentos de {discount} %"
-   }
-  ],
-  "offerNames_EUR_Bronze_ALBRONZE": [
-   {
-    "id": "COMFADVA",
-    "name": "COMF.ADVANCED PRICE 90DD"
-   },
-   {
-    "id": "FCCFAKCC",
-    "name": "Double Points FCC"
-   },
-   {
-    "id": "FKREPET2",
-    "name": "¡10.000 puntos extra C|Club!"
-   },
-   {
-    "id": "FKXMASPR",
-    "name": "FAKE XMAS PROMO"
-   },
-   {
-    "id": "NPMYALLI",
-    "name": "NPM ALLINCLUSIVE 2021"
-   },
-   {
-    "id": "PRIVILEG",
-    "name": "Descuentos de {discount} %"
-   }
-  ],
-  "offerNames_EUR_anonymous": [
-   {
-    "id": "COMFADVA",
-    "name": "COMF.ADVANCED PRICE 90DD"
-   },
-   {
-    "id": "FKREPET2",
-    "name": "¡10.000 puntos extra C|Club!"
-   },
-   {
-    "id": "FKXMASPR",
-    "name": "FAKE XMAS PROMO"
-   },
-   {
-    "id": "NPMYHSC",
-    "name": "NPM 2021 HSC INCLUDED"
-   },
-   {
-    "id": "PRIVILEG",
-    "name": "Descuentos de {discount} %"
-   }
-  ],
-  "offerNames_EUR_Bronze": [
-   {
-    "id": "COMFADVA",
-    "name": "COMF.ADVANCED PRICE 90DD"
-   },
-   {
-    "id": "FCCFAKCC",
-    "name": "Double Points FCC"
-   },
-   {
-    "id": "FKREPET2",
-    "name": "¡10.000 puntos extra C|Club!"
-   },
-   {
-    "id": "FKXMASPR",
-    "name": "FAKE XMAS PROMO"
-   },
-   {
-    "id": "NPMYHSC",
-    "name": "NPM 2021 HSC INCLUDED"
-   },
-   {
-    "id": "PRIVILEG",
-    "name": "Descuentos de {discount} %"
-   }
-  ],
-  "offerNames_EUR_Silver_ALSILVER": [
-   {
-    "id": "COMFADVA",
-    "name": "COMF.ADVANCED PRICE 90DD"
-   },
-   {
-    "id": "FCCFAKCC",
-    "name": "Double Points FCC"
-   },
-   {
-    "id": "FKREPET2",
-    "name": "¡10.000 puntos extra C|Club!"
-   },
-   {
-    "id": "FKXMASPR",
-    "name": "FAKE XMAS PROMO"
-   },
-   {
-    "id": "NPMYALLI",
-    "name": "NPM ALLINCLUSIVE 2021"
-   },
-   {
-    "id": "PRIVILEG",
-    "name": "Descuentos de {discount} %"
-   }
-  ],
-  "offerNames_EUR_Gold_MYGOLDEN": [
-   {
-    "id": "COMFADVA",
-    "name": "COMF.ADVANCED PRICE 90DD"
-   },
-   {
-    "id": "FCCFAKCC",
-    "name": "Double Points FCC"
-   },
-   {
-    "id": "FKREPET2",
-    "name": "¡10.000 puntos extra C|Club!"
-   },
-   {
-    "id": "FKXMASPR",
-    "name": "FAKE XMAS PROMO"
-   },
-   {
-    "id": "NPMYHSC",
-    "name": "NPM 2021 HSC INCLUDED"
-   },
-   {
-    "id": "PRIVILEG",
-    "name": "Descuentos de {discount} %"
-   }
-  ],
-  "offerNames_EUR_Bronze_MYBRONZE": [
-   {
-    "id": "COMFADVA",
-    "name": "COMF.ADVANCED PRICE 90DD"
-   },
-   {
-    "id": "FCCFAKCC",
-    "name": "Double Points FCC"
-   },
-   {
-    "id": "FKREPET2",
-    "name": "¡10.000 puntos extra C|Club!"
-   },
-   {
-    "id": "FKXMASPR",
-    "name": "FAKE XMAS PROMO"
-   },
-   {
-    "id": "NPMYHSC",
-    "name": "NPM 2021 HSC INCLUDED"
-   },
-   {
-    "id": "PRIVILEG",
-    "name": "Descuentos de {discount} %"
-   }
-  ],
-  "offerNames_EUR_Platinum_ALPLATIN": [
-   {
-    "id": "COMFADVA",
-    "name": "COMF.ADVANCED PRICE 90DD"
-   },
-   {
-    "id": "FCCFAKCC",
-    "name": "Double Points FCC"
-   },
-   {
-    "id": "FKREPET2",
-    "name": "¡10.000 puntos extra C|Club!"
-   },
-   {
-    "id": "FKXMASPR",
-    "name": "FAKE XMAS PROMO"
-   },
-   {
-    "id": "NPMYALLI",
-    "name": "NPM ALLINCLUSIVE 2021"
-   },
-   {
-    "id": "PRIVILEG",
-    "name": "Descuentos de {discount} %"
-   }
-  ],
-  "offerNames_EUR_Platinum": [
-   {
-    "id": "COMFADVA",
-    "name": "COMF.ADVANCED PRICE 90DD"
-   },
-   {
-    "id": "FCCFAKCC",
-    "name": "Double Points FCC"
-   },
-   {
-    "id": "FKREPET2",
-    "name": "¡10.000 puntos extra C|Club!"
-   },
-   {
-    "id": "FKXMASPR",
-    "name": "FAKE XMAS PROMO"
-   },
-   {
-    "id": "NPMYHSC",
-    "name": "NPM 2021 HSC INCLUDED"
-   },
-   {
-    "id": "PRIVILEG",
-    "name": "Descuentos de {discount} %"
-   }
-  ],
-  "offerNames_EUR_Gold_ALGOLDEN": [
-   {
-    "id": "COMFADVA",
-    "name": "COMF.ADVANCED PRICE 90DD"
-   },
-   {
-    "id": "FCCFAKCC",
-    "name": "Double Points FCC"
-   },
-   {
-    "id": "FKREPET2",
-    "name": "¡10.000 puntos extra C|Club!"
-   },
-   {
-    "id": "FKXMASPR",
-    "name": "FAKE XMAS PROMO"
-   },
-   {
-    "id": "NPMYALLI",
-    "name": "NPM ALLINCLUSIVE 2021"
-   },
-   {
-    "id": "PRIVILEG",
-    "name": "Descuentos de {discount} %"
-   }
-  ],
-  "offerNames_EUR_anonymous_MYALLINC": [
-   {
-    "id": "COMFADVA",
-    "name": "COMF.ADVANCED PRICE 90DD"
-   },
-   {
-    "id": "FKREPET2",
-    "name": "¡10.000 puntos extra C|Club!"
-   },
-   {
-    "id": "FKXMASPR",
-    "name": "FAKE XMAS PROMO"
-   },
-   {
-    "id": "NPMYALLI",
-    "name": "NPM ALLINCLUSIVE 2021"
-   },
-   {
-    "id": "PRIVILEG",
-    "name": "Descuentos de {discount} %"
-   }
-  ],
-  "offerNames_EUR_Silver_MYSILVER": [
-   {
-    "id": "COMFADVA",
-    "name": "COMF.ADVANCED PRICE 90DD"
-   },
-   {
-    "id": "FCCFAKCC",
-    "name": "Double Points FCC"
-   },
-   {
-    "id": "FKREPET2",
-    "name": "¡10.000 puntos extra C|Club!"
-   },
-   {
-    "id": "FKXMASPR",
-    "name": "FAKE XMAS PROMO"
-   },
-   {
-    "id": "NPMYHSC",
-    "name": "NPM 2021 HSC INCLUDED"
-   },
-   {
-    "id": "PRIVILEG",
-    "name": "Descuentos de {discount} %"
-   }
-  ],
-  "offerNames_EUR_Silver": [
-   {
-    "id": "COMFADVA",
-    "name": "COMF.ADVANCED PRICE 90DD"
-   },
-   {
-    "id": "FCCFAKCC",
-    "name": "Double Points FCC"
-   },
-   {
-    "id": "FKREPET2",
-    "name": "¡10.000 puntos extra C|Club!"
-   },
-   {
-    "id": "FKXMASPR",
-    "name": "FAKE XMAS PROMO"
-   },
-   {
-    "id": "NPMYHSC",
-    "name": "NPM 2021 HSC INCLUDED"
-   },
-   {
-    "id": "PRIVILEG",
-    "name": "Descuentos de {discount} %"
-   }
-  ],
-  "offerNames_EUR_Platinum_MYPLATIN": [
-   {
-    "id": "COMFADVA",
-    "name": "COMF.ADVANCED PRICE 90DD"
-   },
-   {
-    "id": "FCCFAKCC",
-    "name": "Double Points FCC"
-   },
-   {
-    "id": "FKREPET2",
-    "name": "¡10.000 puntos extra C|Club!"
-   },
-   {
-    "id": "FKXMASPR",
-    "name": "FAKE XMAS PROMO"
-   },
-   {
-    "id": "NPMYHSC",
-    "name": "NPM 2021 HSC INCLUDED"
-   },
-   {
-    "id": "PRIVILEG",
-    "name": "Descuentos de {discount} %"
-   }
-  ],
-  "offerNames_EUR_Gold": [
-   {
-    "id": "COMFADVA",
-    "name": "COMF.ADVANCED PRICE 90DD"
-   },
-   {
-    "id": "FCCFAKCC",
-    "name": "Double Points FCC"
-   },
-   {
-    "id": "FKREPET2",
-    "name": "¡10.000 puntos extra C|Club!"
-   },
-   {
-    "id": "FKXMASPR",
-    "name": "FAKE XMAS PROMO"
-   },
-   {
-    "id": "NPMYHSC",
-    "name": "NPM 2021 HSC INCLUDED"
-   },
-   {
-    "id": "PRIVILEG",
-    "name": "Descuentos de {discount} %"
-   }
-  ],
-  "offerNames_EUR_Blue": [
-   {
-    "id": "COMFADVA",
-    "name": "COMF.ADVANCED PRICE 90DD"
-   },
-   {
-    "id": "FCCFAKCC",
-    "name": "Double Points FCC"
-   },
-   {
-    "id": "FKREPET2",
-    "name": "¡10.000 puntos extra C|Club!"
-   },
-   {
-    "id": "FKXMASPR",
-    "name": "FAKE XMAS PROMO"
-   },
-   {
-    "id": "NPMYHSC",
-    "name": "NPM 2021 HSC INCLUDED"
-   },
-   {
-    "id": "PRIVILEG",
-    "name": "Descuentos de {discount} %"
-   }
-  ],
-  "offerNames_EUR_anonymous_MYCRUISE": [
-   {
-    "id": "COMFADVA",
-    "name": "COMF.ADVANCED PRICE 90DD"
-   },
-   {
-    "id": "FKREPET2",
-    "name": "¡10.000 puntos extra C|Club!"
-   },
-   {
-    "id": "FKXMASPR",
-    "name": "FAKE XMAS PROMO"
-   },
-   {
-    "id": "NPMYHSC",
-    "name": "NPM 2021 HSC INCLUDED"
-   },
-   {
-    "id": "PRIVILEG",
-    "name": "Descuentos de {discount} %"
-   }
-  ],
-  "gatewayCode_EUR_Platinum": "",
-  "gatewayCode_EUR_Silver": "",
-  "gatewayCode_EUR_Blue": "",
-  "gatewayCode_EUR_Gold": "",
-  "gatewayCode_EUR_anonymous": "",
-  "gatewayCode_EUR_Bronze": "",
-  "regions": [],
-  "dealCodes": [],
-  "duration": "11",
-  "cruiseType": "",
-  "arrivalDate": "2026-12-20T00:00:00Z",
-  "availabilityStatus": "GREEN",
-  "isSoldOut": false,
-  "isOptionalFlightAvailable": false,
-  "isSellable": true
- },
- {
   "itineraryId": "LPA07A37",
   "itineraryImage": "",
   "itineraryImageAlt": "",
@@ -2300,6 +1445,861 @@
   "availabilityStatus": "GREEN",
   "isSoldOut": false,
   "isOptionalFlightAvailable": true,
+  "isSellable": true
+ },
+ {
+  "itineraryId": "LPA10A06",
+  "itineraryImage": "",
+  "itineraryImageAlt": "",
+  "doubleImage": {
+   "0": {
+    "1x": ".image.512.512.low.png",
+    "2x": ".image.1024.1024.low.png"
+   },
+   "376": {
+    "1x": ".image.818.576.medium.png",
+    "2x": ".image.1636.1152.medium.png"
+   },
+   "769": {
+    "1x": ".image.1200.584.high.png",
+    "2x": ".image.2400.1168.high.png"
+   },
+   "alt": ""
+  },
+  "renditions": {
+   "0": {
+    "1x": ".image.286.133.low.png",
+    "2x": ".image.572.266.low.png"
+   },
+   "376": {
+    "1x": ".image.294.328.medium.png",
+    "2x": ".image.588.656.medium.png"
+   },
+   "769": {
+    "1x": ".image.380.248.high.png",
+    "2x": ".image.760.496.high.png"
+   },
+   "alt": ""
+  },
+  "portImagesRenditions": {
+   "0": {
+    "1x": ".image.355.240.low.png",
+    "2x": ".image.710.480.low.png"
+   },
+   "376": {
+    "1x": ".image.260.330.medium.png",
+    "2x": ".image.520.660.medium.png"
+   },
+   "769": {
+    "1x": ".image.490.330.high.png",
+    "2x": ".image.980.660.high.png"
+   },
+   "alt": ""
+  },
+  "itineraryPath": "/content/costa/master_website/es_ES/cruises/LPA10A06/FS10261210.html",
+  "cruiseId": "FS10261210_LPA10A06",
+  "tourId": "",
+  "title": "Cruceros Oceánicos desde Las Palmas | Gran Canaria",
+  "dayAndNightName": "11 días (10 noches)",
+  "nightTitle": "",
+  "serviceCharges": [
+   {
+    "currency": "EUR",
+    "adultAmount": "12",
+    "childAmount": "6",
+    "totalAdultAmount": "120",
+    "totalChildAmount": "60"
+   }
+  ],
+  "portsList": [
+   {
+    "portName": "Las Palmas | Gran Canaria",
+    "dayIndicator": "1"
+   },
+   {
+    "portName": "Guadalupe",
+    "dayIndicator": "8"
+   },
+   {
+    "portName": "San Martín",
+    "dayIndicator": "9"
+   },
+   {
+    "portName": "La Romana / Santo Domingo",
+    "dayIndicator": "11"
+   }
+  ],
+  "portCharges": {
+   "childAmount": "250",
+   "infantAmount": "250",
+   "adultAmount": "250",
+   "currencyCode": "EUR"
+  },
+  "documents": [
+   "Pasaporte"
+  ],
+  "destinationIds": [
+   "OC"
+  ],
+  "portImages": [
+   {
+    "imagePath": "/content/dam/costa/inventory-assets/ports/LPA/lpa-las-palmas-port-1.jpg",
+    "portName": "Las Palmas | Gran Canaria",
+    "alt": "La ciudad costera de Las Palmas en un crucero Costa"
+   },
+   {
+    "imagePath": "/content/dam/costa/inventory-assets/ports/PTP/ptp-guadalupa-port-1.jpg",
+    "portName": "Guadalupe",
+    "alt": "La playa caribeña de Guadalupe en un crucero Costa"
+   },
+   {
+    "imagePath": "/content/dam/costa/inventory-assets/ports/SXM/sxm-st. maarten-port-1.jpg",
+    "portName": "San Martín",
+    "alt": "St. Maarten en un crucero Costa"
+   },
+   {
+    "imagePath": "/content/dam/costa/inventory-assets/ports/LRM/lrm-la romana-port-1.jpg",
+    "portName": "La Romana / Santo Domingo",
+    "alt": "La hermosa playa de La Romana en un crucero Costa"
+   }
+  ],
+  "portsOfCall": [
+   "LRM",
+   "SXM",
+   "LPA",
+   "PTP"
+  ],
+  "shipName": "Costa Fascinosa",
+  "cruiseThematic": {
+   "imageUrl": "",
+   "imageAlt": "",
+   "text": ""
+  },
+  "departurePortName": "Las Palmas | Gran Canaria",
+  "departurePortCode": "LPA",
+  "shipId": "FS",
+  "shipVersion": "v1",
+  "visitingCountries": "España, Guadalupe, Antillas Neerlandesas, República Dominicana",
+  "departureDate": "2026-12-10T00:00:00Z",
+  "arrivalPortName": "La Romana / Santo Domingo",
+  "arrivalPortCode": "LRM",
+  "destinationName": "Cruceros Oceánicos",
+  "price_EUR_Gold": "936.0",
+  "price_EUR_Blue": "1064.0",
+  "price_EUR_Bronze_MYBRONZE": "1021.0",
+  "price_EUR_Platinum_MYPLATIN": "936.0",
+  "price_EUR_Bronze": "1021.0",
+  "price_EUR_Silver_ALSILVER": "1208.0",
+  "price_EUR_Platinum_ALPLATIN": "1166.0",
+  "price_EUR_Blue_ALBLUE": "1294.0",
+  "price_EUR_anonymous": "1109.0",
+  "price_EUR_Platinum": "936.0",
+  "price_EUR_anonymous_MYALLINC": "1339.0",
+  "price_EUR_Bronze_ALBRONZE": "1251.0",
+  "price_EUR_Blue_MYBLUE": "1064.0",
+  "price_EUR_Silver": "978.0",
+  "price_EUR_Gold_MYGOLDEN": "936.0",
+  "price_EUR_Gold_ALGOLDEN": "1166.0",
+  "price_EUR_Silver_MYSILVER": "978.0",
+  "price_EUR_anonymous_MYCRUISE": "1109.0",
+  "solrPriceAirAndSea_EUR_Gold": "0.0",
+  "solrPriceAirAndSea_EUR_Blue": "0.0",
+  "solrPriceAirAndSea_EUR_anonymous": "0.0",
+  "solrPriceAirAndSea_EUR_Silver_ALSILVER": "0.0",
+  "solrPriceAirAndSea_EUR_anonymous_MYCRUISE": "0.0",
+  "solrPriceAirAndSea_EUR_Bronze_ALBRONZE": "0.0",
+  "solrPriceAirAndSea_EUR_Blue_MYBLUE": "0.0",
+  "solrPriceAirAndSea_EUR_Blue_ALBLUE": "0.0",
+  "solrPriceAirAndSea_EUR_Platinum_ALPLATIN": "0.0",
+  "solrPriceAirAndSea_EUR_Platinum_MYPLATIN": "0.0",
+  "solrPriceAirAndSea_EUR_Silver": "0.0",
+  "solrPriceAirAndSea_EUR_Platinum": "0.0",
+  "solrPriceAirAndSea_EUR_Silver_MYSILVER": "0.0",
+  "solrPriceAirAndSea_EUR_anonymous_MYALLINC": "0.0",
+  "solrPriceAirAndSea_EUR_Bronze_MYBRONZE": "0.0",
+  "solrPriceAirAndSea_EUR_Gold_ALGOLDEN": "0.0",
+  "solrPriceAirAndSea_EUR_Bronze": "0.0",
+  "solrPriceAirAndSea_EUR_Gold_MYGOLDEN": "0.0",
+  "solrBrochurePriceAirAndSea_EUR_Gold_MYGOLDEN": "0.0",
+  "solrBrochurePriceAirAndSea_EUR_Silver": "0.0",
+  "solrBrochurePriceAirAndSea_EUR_Silver_MYSILVER": "0.0",
+  "solrBrochurePriceAirAndSea_EUR_Platinum_MYPLATIN": "0.0",
+  "solrBrochurePriceAirAndSea_EUR_Bronze_MYBRONZE": "0.0",
+  "solrBrochurePriceAirAndSea_EUR_Platinum": "0.0",
+  "solrBrochurePriceAirAndSea_EUR_anonymous_MYCRUISE": "0.0",
+  "solrBrochurePriceAirAndSea_EUR_Silver_ALSILVER": "0.0",
+  "solrBrochurePriceAirAndSea_EUR_Bronze": "0.0",
+  "solrBrochurePriceAirAndSea_EUR_Blue": "0.0",
+  "solrBrochurePriceAirAndSea_EUR_Gold": "0.0",
+  "solrBrochurePriceAirAndSea_EUR_Platinum_ALPLATIN": "0.0",
+  "solrBrochurePriceAirAndSea_EUR_Bronze_ALBRONZE": "0.0",
+  "solrBrochurePriceAirAndSea_EUR_Blue_MYBLUE": "0.0",
+  "solrBrochurePriceAirAndSea_EUR_Gold_ALGOLDEN": "0.0",
+  "solrBrochurePriceAirAndSea_EUR_anonymous_MYALLINC": "0.0",
+  "solrBrochurePriceAirAndSea_EUR_Blue_ALBLUE": "0.0",
+  "solrBrochurePriceAirAndSea_EUR_anonymous": "0.0",
+  "taxExpenses_EUR_Blue_MYBLUE": "0.0",
+  "taxExpenses_EUR_Blue": "0.0",
+  "taxExpenses_EUR_Gold": "0.0",
+  "taxExpenses_EUR_Blue_ALBLUE": "0.0",
+  "taxExpenses_EUR_Silver_ALSILVER": "0.0",
+  "taxExpenses_EUR_anonymous": "0.0",
+  "taxExpenses_EUR_Silver": "0.0",
+  "taxExpenses_EUR_Platinum_MYPLATIN": "0.0",
+  "taxExpenses_EUR_Bronze_ALBRONZE": "0.0",
+  "taxExpenses_EUR_Silver_MYSILVER": "0.0",
+  "taxExpenses_EUR_anonymous_MYALLINC": "0.0",
+  "taxExpenses_EUR_Bronze_MYBRONZE": "0.0",
+  "taxExpenses_EUR_Gold_MYGOLDEN": "0.0",
+  "taxExpenses_EUR_Bronze": "0.0",
+  "taxExpenses_EUR_Platinum": "0.0",
+  "taxExpenses_EUR_anonymous_MYCRUISE": "0.0",
+  "taxExpenses_EUR_Gold_ALGOLDEN": "0.0",
+  "taxExpenses_EUR_Platinum_ALPLATIN": "0.0",
+  "roomTypeId_EUR_anonymous_MYCRUISE": "I",
+  "roomTypeId_EUR_Bronze": "I",
+  "roomTypeId_EUR_Platinum_MYPLATIN": "I",
+  "roomTypeId_EUR_Silver_MYSILVER": "I",
+  "roomTypeId_EUR_Platinum_ALPLATIN": "I",
+  "roomTypeId_EUR_Gold_MYGOLDEN": "I",
+  "roomTypeId_EUR_anonymous": "I",
+  "roomTypeId_EUR_Blue_ALBLUE": "I",
+  "roomTypeId_EUR_Silver": "I",
+  "roomTypeId_EUR_Bronze_MYBRONZE": "I",
+  "roomTypeId_EUR_anonymous_MYALLINC": "I",
+  "roomTypeId_EUR_Blue_MYBLUE": "I",
+  "roomTypeId_EUR_Bronze_ALBRONZE": "I",
+  "roomTypeId_EUR_Platinum": "I",
+  "roomTypeId_EUR_Blue": "I",
+  "roomTypeId_EUR_Gold": "I",
+  "roomTypeId_EUR_Gold_ALGOLDEN": "I",
+  "roomTypeId_EUR_Silver_ALSILVER": "I",
+  "basePrice_EUR_Platinum_MYPLATIN": "1108.0",
+  "basePrice_EUR_Blue": "1064.0",
+  "basePrice_EUR_Gold": "936.0",
+  "basePrice_EUR_Blue_MYBLUE": "1107.0",
+  "basePrice_EUR_Bronze_MYBRONZE": "1107.0",
+  "basePrice_EUR_anonymous": "0.0",
+  "basePrice_EUR_Platinum_ALPLATIN": "1338.0",
+  "basePrice_EUR_Gold_MYGOLDEN": "1108.0",
+  "basePrice_EUR_Silver": "978.0",
+  "basePrice_EUR_anonymous_MYCRUISE": "0.0",
+  "basePrice_EUR_Gold_ALGOLDEN": "1338.0",
+  "basePrice_EUR_Silver_MYSILVER": "1106.0",
+  "basePrice_EUR_Blue_ALBLUE": "1337.0",
+  "basePrice_EUR_Platinum": "936.0",
+  "basePrice_EUR_Silver_ALSILVER": "1336.0",
+  "basePrice_EUR_Bronze_ALBRONZE": "1337.0",
+  "basePrice_EUR_Bronze": "1021.0",
+  "basePrice_EUR_anonymous_MYALLINC": "0.0",
+  "baseTaxExpenses_EUR_Silver_MYSILVER": "0.0",
+  "baseTaxExpenses_EUR_Gold_ALGOLDEN": "0.0",
+  "baseTaxExpenses_EUR_Platinum_ALPLATIN": "0.0",
+  "baseTaxExpenses_EUR_Gold": "0.0",
+  "baseTaxExpenses_EUR_Blue": "0.0",
+  "baseTaxExpenses_EUR_Silver": "0.0",
+  "baseTaxExpenses_EUR_Blue_ALBLUE": "0.0",
+  "baseTaxExpenses_EUR_Bronze_MYBRONZE": "0.0",
+  "baseTaxExpenses_EUR_anonymous_MYCRUISE": "0.0",
+  "baseTaxExpenses_EUR_Platinum": "0.0",
+  "baseTaxExpenses_EUR_anonymous": "0.0",
+  "baseTaxExpenses_EUR_Platinum_MYPLATIN": "0.0",
+  "baseTaxExpenses_EUR_Bronze": "0.0",
+  "baseTaxExpenses_EUR_Bronze_ALBRONZE": "0.0",
+  "baseTaxExpenses_EUR_Silver_ALSILVER": "0.0",
+  "baseTaxExpenses_EUR_Gold_MYGOLDEN": "0.0",
+  "baseTaxExpenses_EUR_anonymous_MYALLINC": "0.0",
+  "baseTaxExpenses_EUR_Blue_MYBLUE": "0.0",
+  "taxesAndFeesCombined_EUR_Platinum": "false",
+  "taxesAndFeesCombined_EUR_anonymous": "false",
+  "taxesAndFeesCombined_EUR_Gold": "false",
+  "taxesAndFeesCombined_EUR_Blue": "false",
+  "taxesAndFeesCombined_EUR_Silver": "false",
+  "taxesAndFeesCombined_EUR_Bronze": "false",
+  "airportName_EUR_Gold": "",
+  "airportName_EUR_Blue": "",
+  "airportName_EUR_Silver": "",
+  "airportName_EUR_Platinum": "",
+  "airportName_EUR_Bronze": "",
+  "airportName_EUR_anonymous": "",
+  "packageType_EUR_Platinum_MYPLATIN": "",
+  "packageType_EUR_Blue": "",
+  "packageType_EUR_Gold": "",
+  "packageType_EUR_anonymous": "",
+  "packageType_EUR_Gold_MYGOLDEN": "",
+  "packageType_EUR_Platinum": "",
+  "packageType_EUR_anonymous_MYALLINC": "",
+  "packageType_EUR_Bronze": "",
+  "packageType_EUR_Silver_MYSILVER": "",
+  "packageType_EUR_Gold_ALGOLDEN": "",
+  "packageType_EUR_Bronze_MYBRONZE": "",
+  "packageType_EUR_Silver": "",
+  "packageType_EUR_Platinum_ALPLATIN": "",
+  "packageType_EUR_Blue_ALBLUE": "",
+  "packageType_EUR_Blue_MYBLUE": "",
+  "packageType_EUR_anonymous_MYCRUISE": "",
+  "packageType_EUR_Silver_ALSILVER": "",
+  "packageType_EUR_Bronze_ALBRONZE": "",
+  "roomTypeName_EUR_Bronze_MYBRONZE": "Camarote Interior",
+  "roomTypeName_EUR_Platinum": "Camarote Interior",
+  "roomTypeName_EUR_anonymous_MYCRUISE": "Camarote Interior",
+  "roomTypeName_EUR_anonymous": "Camarote Interior",
+  "roomTypeName_EUR_Gold": "Camarote Interior",
+  "roomTypeName_EUR_Blue": "Camarote Interior",
+  "roomTypeName_EUR_Silver_MYSILVER": "Camarote Interior",
+  "roomTypeName_EUR_Gold_MYGOLDEN": "Camarote Interior",
+  "roomTypeName_EUR_Bronze": "Camarote Interior",
+  "roomTypeName_EUR_Silver_ALSILVER": "Camarote Interior",
+  "roomTypeName_EUR_Bronze_ALBRONZE": "Camarote Interior",
+  "roomTypeName_EUR_Gold_ALGOLDEN": "Camarote Interior",
+  "roomTypeName_EUR_Blue_ALBLUE": "Camarote Interior",
+  "roomTypeName_EUR_Silver": "Camarote Interior",
+  "roomTypeName_EUR_Platinum_ALPLATIN": "Camarote Interior",
+  "roomTypeName_EUR_Blue_MYBLUE": "Camarote Interior",
+  "roomTypeName_EUR_anonymous_MYALLINC": "Camarote Interior",
+  "roomTypeName_EUR_Platinum_MYPLATIN": "Camarote Interior",
+  "fare_EUR_anonymous_MYCRUISE": "MYCRUISE",
+  "fare_EUR_Bronze": "MYBRONZE",
+  "fare_EUR_Platinum_MYPLATIN": "MYPLATIN",
+  "fare_EUR_Silver_ALSILVER": "ALSILVER",
+  "fare_EUR_Silver_MYSILVER": "MYSILVER",
+  "fare_EUR_Silver": "MYSILVER",
+  "fare_EUR_Blue_MYBLUE": "MYBLUE",
+  "fare_EUR_anonymous_MYALLINC": "MYALLINC",
+  "fare_EUR_Gold_ALGOLDEN": "ALGOLDEN",
+  "fare_EUR_Gold": "MYGOLDEN",
+  "fare_EUR_Blue": "MYBLUE",
+  "fare_EUR_Bronze_MYBRONZE": "MYBRONZE",
+  "fare_EUR_anonymous": "MYCRUISE",
+  "fare_EUR_Platinum": "MYPLATIN",
+  "fare_EUR_Bronze_ALBRONZE": "ALBRONZE",
+  "fare_EUR_Gold_MYGOLDEN": "MYGOLDEN",
+  "fare_EUR_Platinum_ALPLATIN": "ALPLATIN",
+  "fare_EUR_Blue_ALBLUE": "ALBLUE",
+  "classification_EUR_Silver_MYSILVER": "MYSILVER",
+  "classification_EUR_anonymous_MYALLINC": "MYALLINC",
+  "classification_EUR_Gold_ALGOLDEN": "ALGOLDEN",
+  "classification_EUR_Silver": "ALSILVER",
+  "classification_EUR_Gold_MYGOLDEN": "MYGOLDEN",
+  "classification_EUR_Platinum_ALPLATIN": "ALPLATIN",
+  "classification_EUR_Blue_ALBLUE": "ALBLUE",
+  "classification_EUR_Bronze_ALBRONZE": "ALBRONZE",
+  "classification_EUR_anonymous_MYCRUISE": "MYCRUISE",
+  "classification_EUR_Bronze": "ALBRONZE",
+  "classification_EUR_Silver_ALSILVER": "ALSILVER",
+  "classification_EUR_Platinum_MYPLATIN": "MYPLATIN",
+  "classification_EUR_Bronze_MYBRONZE": "MYBRONZE",
+  "classification_EUR_Blue_MYBLUE": "MYBLUE",
+  "classification_EUR_anonymous": "MYALLINC",
+  "classification_EUR_Platinum": "ALPLATIN",
+  "classification_EUR_Blue": "ALBLUE",
+  "classification_EUR_Gold": "ALGOLDEN",
+  "serviceChargesIncluded_EUR_Silver_ALSILVER": "true",
+  "serviceChargesIncluded_EUR_Platinum": "true",
+  "serviceChargesIncluded_EUR_Bronze": "true",
+  "serviceChargesIncluded_EUR_Bronze_MYBRONZE": "true",
+  "serviceChargesIncluded_EUR_Gold_MYGOLDEN": "true",
+  "serviceChargesIncluded_EUR_Platinum_MYPLATIN": "true",
+  "serviceChargesIncluded_EUR_Silver": "true",
+  "serviceChargesIncluded_EUR_Blue": "true",
+  "serviceChargesIncluded_EUR_Gold": "true",
+  "serviceChargesIncluded_EUR_anonymous": "true",
+  "serviceChargesIncluded_EUR_Blue_ALBLUE": "true",
+  "serviceChargesIncluded_EUR_anonymous_MYCRUISE": "true",
+  "serviceChargesIncluded_EUR_Silver_MYSILVER": "true",
+  "serviceChargesIncluded_EUR_Gold_ALGOLDEN": "true",
+  "serviceChargesIncluded_EUR_Platinum_ALPLATIN": "true",
+  "serviceChargesIncluded_EUR_Blue_MYBLUE": "true",
+  "serviceChargesIncluded_EUR_Bronze_ALBRONZE": "true",
+  "serviceChargesIncluded_EUR_anonymous_MYALLINC": "true",
+  "roomCategoryId_EUR_Bronze": "I1",
+  "roomCategoryId_EUR_Silver": "I1",
+  "roomCategoryId_EUR_Bronze_ALBRONZE": "I1",
+  "roomCategoryId_EUR_anonymous": "I1",
+  "roomCategoryId_EUR_Silver_MYSILVER": "I1",
+  "roomCategoryId_EUR_Gold": "I1",
+  "roomCategoryId_EUR_Blue": "I1",
+  "roomCategoryId_EUR_anonymous_MYALLINC": "I1",
+  "roomCategoryId_EUR_Bronze_MYBRONZE": "I1",
+  "roomCategoryId_EUR_Platinum": "I1",
+  "roomCategoryId_EUR_Silver_ALSILVER": "I1",
+  "roomCategoryId_EUR_Blue_ALBLUE": "I1",
+  "roomCategoryId_EUR_Blue_MYBLUE": "I1",
+  "roomCategoryId_EUR_Platinum_ALPLATIN": "I1",
+  "roomCategoryId_EUR_Platinum_MYPLATIN": "I1",
+  "roomCategoryId_EUR_Gold_MYGOLDEN": "I1",
+  "roomCategoryId_EUR_anonymous_MYCRUISE": "I1",
+  "roomCategoryId_EUR_Gold_ALGOLDEN": "I1",
+  "offerNames_EUR_Blue_MYBLUE": [
+   {
+    "id": "COMFADVA",
+    "name": "COMF.ADVANCED PRICE 90DD"
+   },
+   {
+    "id": "FCCFAKCC",
+    "name": "Double Points FCC"
+   },
+   {
+    "id": "FKREPET2",
+    "name": "¡10.000 puntos extra C|Club!"
+   },
+   {
+    "id": "FKXMASPR",
+    "name": "FAKE XMAS PROMO"
+   },
+   {
+    "id": "NPMYHSC",
+    "name": "NPM 2021 HSC INCLUDED"
+   },
+   {
+    "id": "PRIVILEG",
+    "name": "Descuentos de {discount} %"
+   }
+  ],
+  "offerNames_EUR_Blue_ALBLUE": [
+   {
+    "id": "COMFADVA",
+    "name": "COMF.ADVANCED PRICE 90DD"
+   },
+   {
+    "id": "FCCFAKCC",
+    "name": "Double Points FCC"
+   },
+   {
+    "id": "FKREPET2",
+    "name": "¡10.000 puntos extra C|Club!"
+   },
+   {
+    "id": "FKXMASPR",
+    "name": "FAKE XMAS PROMO"
+   },
+   {
+    "id": "NPMYALLI",
+    "name": "NPM ALLINCLUSIVE 2021"
+   },
+   {
+    "id": "PRIVILEG",
+    "name": "Descuentos de {discount} %"
+   }
+  ],
+  "offerNames_EUR_Bronze_ALBRONZE": [
+   {
+    "id": "COMFADVA",
+    "name": "COMF.ADVANCED PRICE 90DD"
+   },
+   {
+    "id": "FCCFAKCC",
+    "name": "Double Points FCC"
+   },
+   {
+    "id": "FKREPET2",
+    "name": "¡10.000 puntos extra C|Club!"
+   },
+   {
+    "id": "FKXMASPR",
+    "name": "FAKE XMAS PROMO"
+   },
+   {
+    "id": "NPMYALLI",
+    "name": "NPM ALLINCLUSIVE 2021"
+   },
+   {
+    "id": "PRIVILEG",
+    "name": "Descuentos de {discount} %"
+   }
+  ],
+  "offerNames_EUR_anonymous": [
+   {
+    "id": "COMFADVA",
+    "name": "COMF.ADVANCED PRICE 90DD"
+   },
+   {
+    "id": "FKREPET2",
+    "name": "¡10.000 puntos extra C|Club!"
+   },
+   {
+    "id": "FKXMASPR",
+    "name": "FAKE XMAS PROMO"
+   },
+   {
+    "id": "NPMYHSC",
+    "name": "NPM 2021 HSC INCLUDED"
+   },
+   {
+    "id": "PRIVILEG",
+    "name": "Descuentos de {discount} %"
+   }
+  ],
+  "offerNames_EUR_Bronze": [
+   {
+    "id": "COMFADVA",
+    "name": "COMF.ADVANCED PRICE 90DD"
+   },
+   {
+    "id": "FCCFAKCC",
+    "name": "Double Points FCC"
+   },
+   {
+    "id": "FKREPET2",
+    "name": "¡10.000 puntos extra C|Club!"
+   },
+   {
+    "id": "FKXMASPR",
+    "name": "FAKE XMAS PROMO"
+   },
+   {
+    "id": "NPMYHSC",
+    "name": "NPM 2021 HSC INCLUDED"
+   },
+   {
+    "id": "PRIVILEG",
+    "name": "Descuentos de {discount} %"
+   }
+  ],
+  "offerNames_EUR_Silver_ALSILVER": [
+   {
+    "id": "COMFADVA",
+    "name": "COMF.ADVANCED PRICE 90DD"
+   },
+   {
+    "id": "FCCFAKCC",
+    "name": "Double Points FCC"
+   },
+   {
+    "id": "FKREPET2",
+    "name": "¡10.000 puntos extra C|Club!"
+   },
+   {
+    "id": "FKXMASPR",
+    "name": "FAKE XMAS PROMO"
+   },
+   {
+    "id": "NPMYALLI",
+    "name": "NPM ALLINCLUSIVE 2021"
+   },
+   {
+    "id": "PRIVILEG",
+    "name": "Descuentos de {discount} %"
+   }
+  ],
+  "offerNames_EUR_Gold_MYGOLDEN": [
+   {
+    "id": "COMFADVA",
+    "name": "COMF.ADVANCED PRICE 90DD"
+   },
+   {
+    "id": "FCCFAKCC",
+    "name": "Double Points FCC"
+   },
+   {
+    "id": "FKREPET2",
+    "name": "¡10.000 puntos extra C|Club!"
+   },
+   {
+    "id": "FKXMASPR",
+    "name": "FAKE XMAS PROMO"
+   },
+   {
+    "id": "NPMYHSC",
+    "name": "NPM 2021 HSC INCLUDED"
+   },
+   {
+    "id": "PRIVILEG",
+    "name": "Descuentos de {discount} %"
+   }
+  ],
+  "offerNames_EUR_Bronze_MYBRONZE": [
+   {
+    "id": "COMFADVA",
+    "name": "COMF.ADVANCED PRICE 90DD"
+   },
+   {
+    "id": "FCCFAKCC",
+    "name": "Double Points FCC"
+   },
+   {
+    "id": "FKREPET2",
+    "name": "¡10.000 puntos extra C|Club!"
+   },
+   {
+    "id": "FKXMASPR",
+    "name": "FAKE XMAS PROMO"
+   },
+   {
+    "id": "NPMYHSC",
+    "name": "NPM 2021 HSC INCLUDED"
+   },
+   {
+    "id": "PRIVILEG",
+    "name": "Descuentos de {discount} %"
+   }
+  ],
+  "offerNames_EUR_Platinum_ALPLATIN": [
+   {
+    "id": "COMFADVA",
+    "name": "COMF.ADVANCED PRICE 90DD"
+   },
+   {
+    "id": "FCCFAKCC",
+    "name": "Double Points FCC"
+   },
+   {
+    "id": "FKREPET2",
+    "name": "¡10.000 puntos extra C|Club!"
+   },
+   {
+    "id": "FKXMASPR",
+    "name": "FAKE XMAS PROMO"
+   },
+   {
+    "id": "NPMYALLI",
+    "name": "NPM ALLINCLUSIVE 2021"
+   },
+   {
+    "id": "PRIVILEG",
+    "name": "Descuentos de {discount} %"
+   }
+  ],
+  "offerNames_EUR_Platinum": [
+   {
+    "id": "COMFADVA",
+    "name": "COMF.ADVANCED PRICE 90DD"
+   },
+   {
+    "id": "FCCFAKCC",
+    "name": "Double Points FCC"
+   },
+   {
+    "id": "FKREPET2",
+    "name": "¡10.000 puntos extra C|Club!"
+   },
+   {
+    "id": "FKXMASPR",
+    "name": "FAKE XMAS PROMO"
+   },
+   {
+    "id": "NPMYHSC",
+    "name": "NPM 2021 HSC INCLUDED"
+   },
+   {
+    "id": "PRIVILEG",
+    "name": "Descuentos de {discount} %"
+   }
+  ],
+  "offerNames_EUR_Gold_ALGOLDEN": [
+   {
+    "id": "COMFADVA",
+    "name": "COMF.ADVANCED PRICE 90DD"
+   },
+   {
+    "id": "FCCFAKCC",
+    "name": "Double Points FCC"
+   },
+   {
+    "id": "FKREPET2",
+    "name": "¡10.000 puntos extra C|Club!"
+   },
+   {
+    "id": "FKXMASPR",
+    "name": "FAKE XMAS PROMO"
+   },
+   {
+    "id": "NPMYALLI",
+    "name": "NPM ALLINCLUSIVE 2021"
+   },
+   {
+    "id": "PRIVILEG",
+    "name": "Descuentos de {discount} %"
+   }
+  ],
+  "offerNames_EUR_anonymous_MYALLINC": [
+   {
+    "id": "COMFADVA",
+    "name": "COMF.ADVANCED PRICE 90DD"
+   },
+   {
+    "id": "FKREPET2",
+    "name": "¡10.000 puntos extra C|Club!"
+   },
+   {
+    "id": "FKXMASPR",
+    "name": "FAKE XMAS PROMO"
+   },
+   {
+    "id": "NPMYALLI",
+    "name": "NPM ALLINCLUSIVE 2021"
+   },
+   {
+    "id": "PRIVILEG",
+    "name": "Descuentos de {discount} %"
+   }
+  ],
+  "offerNames_EUR_Silver_MYSILVER": [
+   {
+    "id": "COMFADVA",
+    "name": "COMF.ADVANCED PRICE 90DD"
+   },
+   {
+    "id": "FCCFAKCC",
+    "name": "Double Points FCC"
+   },
+   {
+    "id": "FKREPET2",
+    "name": "¡10.000 puntos extra C|Club!"
+   },
+   {
+    "id": "FKXMASPR",
+    "name": "FAKE XMAS PROMO"
+   },
+   {
+    "id": "NPMYHSC",
+    "name": "NPM 2021 HSC INCLUDED"
+   },
+   {
+    "id": "PRIVILEG",
+    "name": "Descuentos de {discount} %"
+   }
+  ],
+  "offerNames_EUR_Silver": [
+   {
+    "id": "COMFADVA",
+    "name": "COMF.ADVANCED PRICE 90DD"
+   },
+   {
+    "id": "FCCFAKCC",
+    "name": "Double Points FCC"
+   },
+   {
+    "id": "FKREPET2",
+    "name": "¡10.000 puntos extra C|Club!"
+   },
+   {
+    "id": "FKXMASPR",
+    "name": "FAKE XMAS PROMO"
+   },
+   {
+    "id": "NPMYHSC",
+    "name": "NPM 2021 HSC INCLUDED"
+   },
+   {
+    "id": "PRIVILEG",
+    "name": "Descuentos de {discount} %"
+   }
+  ],
+  "offerNames_EUR_Platinum_MYPLATIN": [
+   {
+    "id": "COMFADVA",
+    "name": "COMF.ADVANCED PRICE 90DD"
+   },
+   {
+    "id": "FCCFAKCC",
+    "name": "Double Points FCC"
+   },
+   {
+    "id": "FKREPET2",
+    "name": "¡10.000 puntos extra C|Club!"
+   },
+   {
+    "id": "FKXMASPR",
+    "name": "FAKE XMAS PROMO"
+   },
+   {
+    "id": "NPMYHSC",
+    "name": "NPM 2021 HSC INCLUDED"
+   },
+   {
+    "id": "PRIVILEG",
+    "name": "Descuentos de {discount} %"
+   }
+  ],
+  "offerNames_EUR_Gold": [
+   {
+    "id": "COMFADVA",
+    "name": "COMF.ADVANCED PRICE 90DD"
+   },
+   {
+    "id": "FCCFAKCC",
+    "name": "Double Points FCC"
+   },
+   {
+    "id": "FKREPET2",
+    "name": "¡10.000 puntos extra C|Club!"
+   },
+   {
+    "id": "FKXMASPR",
+    "name": "FAKE XMAS PROMO"
+   },
+   {
+    "id": "NPMYHSC",
+    "name": "NPM 2021 HSC INCLUDED"
+   },
+   {
+    "id": "PRIVILEG",
+    "name": "Descuentos de {discount} %"
+   }
+  ],
+  "offerNames_EUR_Blue": [
+   {
+    "id": "COMFADVA",
+    "name": "COMF.ADVANCED PRICE 90DD"
+   },
+   {
+    "id": "FCCFAKCC",
+    "name": "Double Points FCC"
+   },
+   {
+    "id": "FKREPET2",
+    "name": "¡10.000 puntos extra C|Club!"
+   },
+   {
+    "id": "FKXMASPR",
+    "name": "FAKE XMAS PROMO"
+   },
+   {
+    "id": "NPMYHSC",
+    "name": "NPM 2021 HSC INCLUDED"
+   },
+   {
+    "id": "PRIVILEG",
+    "name": "Descuentos de {discount} %"
+   }
+  ],
+  "offerNames_EUR_anonymous_MYCRUISE": [
+   {
+    "id": "COMFADVA",
+    "name": "COMF.ADVANCED PRICE 90DD"
+   },
+   {
+    "id": "FKREPET2",
+    "name": "¡10.000 puntos extra C|Club!"
+   },
+   {
+    "id": "FKXMASPR",
+    "name": "FAKE XMAS PROMO"
+   },
+   {
+    "id": "NPMYHSC",
+    "name": "NPM 2021 HSC INCLUDED"
+   },
+   {
+    "id": "PRIVILEG",
+    "name": "Descuentos de {discount} %"
+   }
+  ],
+  "gatewayCode_EUR_Platinum": "",
+  "gatewayCode_EUR_Silver": "",
+  "gatewayCode_EUR_Blue": "",
+  "gatewayCode_EUR_Gold": "",
+  "gatewayCode_EUR_anonymous": "",
+  "gatewayCode_EUR_Bronze": "",
+  "regions": [],
+  "dealCodes": [],
+  "duration": "11",
+  "cruiseType": "",
+  "arrivalDate": "2026-12-20T00:00:00Z",
+  "availabilityStatus": "GREEN",
+  "isSoldOut": false,
+  "isOptionalFlightAvailable": false,
   "isSellable": true
  }
 ]
