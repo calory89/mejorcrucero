@@ -190,8 +190,8 @@
   "imageUrl": "/service/GetItineraryRandomImage.aspx?RegionCode=BH&Key=4DaysBHRTheBahamasCarnivalConquest&format=image",
   "id": "BHR_MIA_CQ_4_Mon",
   "code": "BHR",
-  "image": "/-/media/Images/explore/destinations/ports/carnival-bahamas-port-celebration-key-search-4.jpg?useCustomFunctions=1&centerCrop=1",
-  "imageSquare": "/-/media/Images/explore/destinations/ports/carnival-bahamas-port-celebration-key-search-4.jpg?useCustomFunctions=1&centerCrop=1",
+  "image": "/-/media/Images/explore/destinations/ports/carnival-bahamas-cruise-search-relaxaway-half-moon-cay-3.jpg?useCustomFunctions=1&centerCrop=1",
+  "imageSquare": "/-/media/Images/explore/destinations/ports/carnival-bahamas-cruise-search-relaxaway-half-moon-cay-3.jpg?useCustomFunctions=1&centerCrop=1",
   "stateroomMetaInformation": [
    {
     "metacode": "IS",
@@ -225,7 +225,7 @@
   "specialScoops": [],
   "imageRandomizationInfo": {
    "crop": "Center",
-   "metaTag": "carnival-bahamas-port-celebration-key-1",
+   "metaTag": "carnival-relaxaway-half-moon-cay-cruise-search-2",
    "photoCredit": null
   },
   "itineraryTitle": "4-Day The Bahamas from Miami, FL",
