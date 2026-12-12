@@ -45,7 +45,7 @@
     "text": ""
    },
    "combinedPrice": 249,
-   "basePrice": 239,
+   "basePrice": 349,
    "weight": 1000,
    "deals": [
     {
@@ -95,42 +95,48 @@
      "code": "HAVEN",
      "title": "The Haven",
      "statusText": "Available",
-     "combinedPrice": 1429
+     "combinedPrice": 1429,
+     "basePrice": 2729
     },
     {
      "status": "AVAILABLE",
      "code": "SUITE",
      "title": "Suite",
      "statusText": "Available",
-     "combinedPrice": 684
+     "combinedPrice": 684,
+     "basePrice": 1239
     },
     {
      "status": "AVAILABLE",
      "code": "MINISUITE",
      "title": "Club Balcony Suite",
      "statusText": "Available",
-     "combinedPrice": 339
+     "combinedPrice": 339,
+     "basePrice": 529
     },
     {
      "status": "AVAILABLE",
      "code": "BALCONY",
      "title": "Camarote con balcón",
      "statusText": "Available",
-     "combinedPrice": 294
+     "combinedPrice": 294,
+     "basePrice": 439
     },
     {
      "status": "AVAILABLE",
      "code": "OCEANVIEW",
      "title": "Camarote exterior",
      "statusText": "Available",
-     "combinedPrice": 264
+     "combinedPrice": 264,
+     "basePrice": 379
     },
     {
      "status": "AVAILABLE",
      "code": "INSIDE",
      "title": "Camarote interior",
      "statusText": "Available",
-     "combinedPrice": 249
+     "combinedPrice": 249,
+     "basePrice": 349
     }
    ]
   },
