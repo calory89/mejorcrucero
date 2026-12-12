@@ -1,6 +1,6 @@
 {
  "itinerary": {
-  "roundtrip": true,
+  "roundtrip": false,
   "leadSailing": {
    "fromPrice": 202,
    "fromPriceCurrency": "USD",
@@ -190,8 +190,8 @@
   "imageUrl": "/service/GetItineraryRandomImage.aspx?RegionCode=BH&Key=4DaysBHRTheBahamasCarnivalConquest&format=image",
   "id": "BHR_MIA_CQ_4_Mon",
   "code": "BHR",
-  "image": "/-/media/Images/explore/destinations/ports/carnival-bahamas-cruise-search-relaxaway-half-moon-cay-4.jpg?useCustomFunctions=1&centerCrop=1",
-  "imageSquare": "/-/media/Images/explore/destinations/ports/carnival-bahamas-cruise-search-relaxaway-half-moon-cay-4.jpg?useCustomFunctions=1&centerCrop=1",
+  "image": "",
+  "imageSquare": "",
   "stateroomMetaInformation": [
    {
     "metacode": "IS",
@@ -224,8 +224,8 @@
   ],
   "specialScoops": [],
   "imageRandomizationInfo": {
-   "crop": "Center",
-   "metaTag": "carnival-relaxaway-half-moon-cay-cruise-search-1",
+   "crop": null,
+   "metaTag": null,
    "photoCredit": null
   },
   "itineraryTitle": "4-Day The Bahamas from Miami, FL",
@@ -236,11 +236,7 @@
   "dur": 4,
   "shipCode": "CQ",
   "shipName": "Carnival Conquest",
-  "portsToDisplay": [
-   "Miami",
-   "RelaxAway, Half Moon Cay™",
-   "Celebration Key™"
-  ],
+  "portsToDisplay": [],
   "itineraryURL": "/itinerary/4-day-the-bahamas-cruise/miami/conquest/4-days/bhr?itinportcode=MIA&military=N&senior=N&pastGuest=N&evsel=&hideSailingEvents=true&locality=1&currency=USD"
  }
 }
