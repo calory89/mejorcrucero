@@ -5,8 +5,8 @@
    "bundleType": "cruise",
    "code": "JOY4MIANPIMIA",
    "packageId": "23379750",
-   "title": "4 días Bahamas desde/hasta Miami: Great Stirrup Cay",
-   "startingLocation": "Miami, Florida, EE.",
+   "title": "4-Day Bahamas Round-trip from Miami: Great Stirrup Cay",
+   "startingLocation": "Miami, Florida",
    "image": {
     "src": "/content/dam/ncl/us/en/itineraries/drupal_aqua/1440_GSC_GETAWAY3MIANASNPIMIA_6.jpg",
     "alt": "cq5dam.thumbnail.319.319.png"
@@ -20,11 +20,11 @@
    ],
    "embarkationPort": {
     "code": "MIA",
-    "title": "Miami, Florida, EE."
+    "title": "Miami, Florida"
    },
    "disembarkationPort": {
     "code": "MIA",
-    "title": "Miami, Florida, EE."
+    "title": "Miami, Florida"
    },
    "portsOfCall": [
     {
@@ -34,24 +34,48 @@
    ],
    "ship": {
     "code": "JOY",
-    "title": "Norwegian Joy"
+    "title": "Norwegian Joy"
    },
    "duration": {
     "days": 4,
     "text": "4-day Cruise"
    },
-   "currencyCode": "EUR",
+   "currencyCode": "CAD",
    "taxesAndFees": {
     "text": ""
    },
-   "combinedPrice": 249,
-   "basePrice": 349,
+   "combinedPrice": 341,
+   "basePrice": 384,
    "weight": 1000,
    "deals": [
     {
+     "code": "excursion-credits-offer",
+     "title": "Excursion Credits",
+     "weight": 4,
+     "featured": false
+    },
+    {
+     "code": "free-wifi-offer",
+     "title": "Wi-Fi Package",
+     "weight": 3,
+     "featured": false
+    },
+    {
      "code": "50-off-all-cruises-offer",
-     "title": "50% de descuento en todos los cruceros",
+     "title": "50% Off All Cruises",
      "weight": 8,
+     "featured": false
+    },
+    {
+     "code": "unlimited-open-bar-offer",
+     "title": "Unlimited Open Bar",
+     "weight": 1,
+     "featured": false
+    },
+    {
+     "code": "specialty-dining-offer",
+     "title": "Specialty Dining",
+     "weight": 2,
      "featured": false
     },
     {
@@ -61,22 +85,10 @@
      "featured": true
     },
     {
-     "code": "just-cruise-offer",
-     "title": "Solo crucero",
-     "weight": 9,
-     "featured": false
-    },
-    {
      "code": "Past-Guest-Offer",
-     "title": "Oferta para huéspedes anteriores",
+     "title": "Past Guest Offer",
      "weight": 7,
      "featured": true
-    },
-    {
-     "code": "free-at-sea-upgrade-package-offer",
-     "title": "Reciba los 4 paquetes",
-     "weight": 6,
-     "featured": false
     }
    ]
   },
@@ -93,50 +105,48 @@
     {
      "status": "AVAILABLE",
      "code": "HAVEN",
-     "title": "The Haven",
+     "title": "The Haven",
      "statusText": "Available",
-     "combinedPrice": 1429,
-     "basePrice": 2729
+     "combinedPrice": 1983
     },
     {
      "status": "AVAILABLE",
      "code": "SUITE",
      "title": "Suite",
      "statusText": "Available",
-     "combinedPrice": 684,
-     "basePrice": 1239
+     "combinedPrice": 812
     },
     {
      "status": "AVAILABLE",
      "code": "MINISUITE",
-     "title": "Club Balcony Suite",
+     "title": "Club Balcony Suite",
      "statusText": "Available",
-     "combinedPrice": 339,
-     "basePrice": 529
+     "combinedPrice": 484,
+     "basePrice": 527
     },
     {
      "status": "AVAILABLE",
      "code": "BALCONY",
-     "title": "Camarote con balcón",
+     "title": "Balcony",
      "statusText": "Available",
-     "combinedPrice": 294,
-     "basePrice": 439
+     "combinedPrice": 398,
+     "basePrice": 455
     },
     {
      "status": "AVAILABLE",
      "code": "OCEANVIEW",
-     "title": "Camarote exterior",
+     "title": "Oceanview",
      "statusText": "Available",
-     "combinedPrice": 264,
-     "basePrice": 379
+     "combinedPrice": 356,
+     "basePrice": 413
     },
     {
      "status": "AVAILABLE",
      "code": "INSIDE",
-     "title": "Camarote interior",
+     "title": "Inside",
      "statusText": "Available",
-     "combinedPrice": 249,
-     "basePrice": 349
+     "combinedPrice": 341,
+     "basePrice": 384
     }
    ]
   },
@@ -148,8 +158,8 @@
       "eventType": "PORT",
       "date": "2027-03-01T16:00:00",
       "order": 1,
-      "title": "Miami, Florida, EE.",
-      "description": "La sorprendente combinación de culturas y ambientes urbanos llamativos de Miami la convierten en un lugar para ver. Visite el moderno distrito Art Decó de South Beach, Calle Ocho en Little Havana, los vecindarios de primera categoría de Coconut Grove y Coral Gables y el ecosistema único de los Everglades.\n\n¿Busca un crucero desde Miami?  Consulte nuestra selección de cruceros por el Caribe.",
+      "title": "Miami, Florida",
+      "description": "Miami's amazing medley of cultures and flashy urban settings makes it a scene to be seen. Visit the trendy Art Deco district of South Beach, Calle Ocho in Little Havana, the super-upscale neighbourhoods of Coconut Grove and Coral Gables and the unique ecosystem of the Everglades.\n\nLooking for a cruise from Miami?  Check out our selection of Caribbean cruises.",
       "images": [
        {
         "path": "/content/dam/ncl/us/en/itineraries/bahamas-itineraries/881x400-Miami-Beach.jpg",
@@ -185,8 +195,8 @@
       "eventType": "AT_SEA",
       "date": "2027-03-02T00:00:00",
       "order": 1,
-      "title": "Disfrutar. Brindar. Vivir. Descubrir. Desconectar. Y repetir.",
-      "description": "Adéntrate en un mundo lleno de alegría, que te deleitará con cócteles en el Vibe Beach Club, solo para adultos, y momentos de relajación total en la Thermal Suite del Mandara Spa. Las opciones de restauración de Joy complacen hasta los paladares más exigentes. Cuenta con tres restaurantes principales incluidos con menús que cambian a diario, así como almuerzos junto al mar o cenas bajo las estrellas en The Waterfront. Termina tu día con un espectáculo por la noche.",
+      "title": "Eat. Drink. Play. Explore. Relax. Repeat.",
+      "description": "Get ready for a world of joy – from cocktails at the adults-only Vibe Beach Club to rejuvenation in Mandara Spa’s Thermal Suite. Joy’s culinary delights will please every palate – including three complimentary Main Dining Rooms with daily-changing menus and seaside lunches or dinner under the stars at The Waterfront. End your day with the awe-inspiring acrobatics of Elements.",
       "images": [
        {
         "path": "/content/dam/ncl/us/en/lifestyle/homepage/ncl_Joy_Aerial_Sea_0070.jpg",
@@ -205,7 +215,7 @@
       "date": "2027-03-03T07:00:00",
       "order": 1,
       "title": "Great Stirrup Cay, Bahamas",
-      "description": "Great Stirrup Cay es un paraíso tropical, exclusivo de NCL\nhuéspedes. Ubicado en las hermosas Bahamas, aquí encontrará playas de arena blanca,\ndeliciosos bocados, villas privadas, Mandara Spa y esnórquel de talla mundial. ",
+      "description": "Great Stirrup Cay is a tropical Paradis, exclusive to NCL\nguests. Located in the beautiful Bahamas, here you’ll find white-sand beaches,\ndelicious bites, private villas, Mandara Spa and world-class snorkeling. ",
       "images": [
        {
         "path": "/content/dam/ncl/us/en/destinations-ports/caribbean-central-america/bahamas/great-stirrup-cay/NCL-Bahamas-GSC-Cruise2.png",
