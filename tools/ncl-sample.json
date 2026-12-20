@@ -78,50 +78,60 @@
   },
   "sailing": {
    "sailing": {
-    "packageId": "25382902",
-    "sailingId": "61767",
-    "vacationStartDate": "2026-12-21T00:00:00",
-    "vacationEndDate": "2026-12-28T00:00:00",
-    "sailStartDate": "2026-12-21T00:00:00",
-    "sailEndDate": "2026-12-28T00:00:00"
+    "packageId": "25382904",
+    "sailingId": "61770",
+    "vacationStartDate": "2027-03-20T00:00:00",
+    "vacationEndDate": "2027-03-27T00:00:00",
+    "sailStartDate": "2027-03-20T00:00:00",
+    "sailEndDate": "2027-03-27T00:00:00"
    },
    "stateroomTypesPricing": [
     {
-     "status": "SOLD_OUT",
+     "status": "AVAILABLE",
      "code": "HAVEN",
      "title": "The Haven",
-     "statusText": "Sold Out"
+     "statusText": "Available",
+     "combinedPrice": 3785,
+     "basePrice": 7379
     },
     {
-     "status": "SOLD_OUT",
+     "status": "AVAILABLE",
      "code": "SUITE",
      "title": "Suite",
-     "statusText": "Sold Out"
+     "statusText": "Available",
+     "combinedPrice": 2020,
+     "basePrice": 3849
     },
     {
-     "status": "SOLD_OUT",
+     "status": "AVAILABLE",
      "code": "MINISUITE",
      "title": "Club Balcony Suite",
-     "statusText": "Sold Out"
+     "statusText": "Available",
+     "combinedPrice": 1110,
+     "basePrice": 2009
     },
     {
-     "status": "SOLD_OUT",
+     "status": "AVAILABLE",
      "code": "BALCONY",
      "title": "Camarote con balcón",
-     "statusText": "Sold Out"
+     "statusText": "Available",
+     "combinedPrice": 1055,
+     "basePrice": 1899
     },
     {
-     "status": "SOLD_OUT",
+     "status": "AVAILABLE",
      "code": "OCEANVIEW",
      "title": "Camarote exterior",
-     "statusText": "Sold Out"
+     "statusText": "Available",
+     "combinedPrice": 795,
+     "basePrice": 1379
     },
     {
      "status": "AVAILABLE",
      "code": "INSIDE",
      "title": "Camarote interior",
      "statusText": "Available",
-     "combinedPrice": 715,
+     "combinedPrice": 730,
      "basePrice": 1249
     }
    ]
@@ -132,7 +142,7 @@
     "events": [
      {
       "eventType": "PORT",
-      "date": "2026-12-21T16:00:00",
+      "date": "2027-03-20T16:00:00",
       "order": 1,
       "title": "Tampa, Florida, EE.",
       "description": "Tampa, apodada \"La Gran Guava\", es mucho más que el hogar de Busch Gardens (uno de los parques temáticos más populares de Florida). El distrito de Ybor City está lleno de historia, tiendas y restaurantes elegantes. El Museo de Arte de Tampa y el Museo de Ciencias e Industria también son visitas obligadas.<br> \n\n ¿Busca un crucero desde Tampa?  Consulte nuestra selección de cruceros por el Caribe.",
@@ -159,7 +169,7 @@
     "events": [
      {
       "eventType": "AT_SEA",
-      "date": "2026-12-22T00:00:00",
+      "date": "2027-03-21T00:00:00",
       "order": 1,
       "title": "Disfrutar. Brindar. Vivir. Descubrir. Desconectar. Y repetir.",
       "description": "La reluciente joya náutica del Gem es la elección perfecta para pasar unas vacaciones con estilo en cualquier momento del año. Relájate en el galardonado Mandara Spa y en la Thermal Suite, donde la prioridad es tu bienestar. Los platos harán las delicias de ti gracias a una amplia gama de sabrosas opciones de restauración, incluidos el asador Cagney’s Steakhouse y el restaurante italiano La Cucina. Gracias al entretenimiento en directo y a los magníficos bares, como el Maltings Beer & Whiskey, la emoción no termina cuando se pone el sol.",
@@ -178,7 +188,7 @@
     "events": [
      {
       "eventType": "PORT",
-      "date": "2026-12-23T11:00:00",
+      "date": "2027-03-22T11:00:00",
       "order": 1,
       "title": "Harvest Caye, Belice",
       "description": "Harvest Caye en el sur de Belice es el principal destino  isleño del Caribe. Sumérjase en la belleza natural y la cultura en un oasis de 30 hectáreas/75 acres que cuenta con una amplia piscina con bar en la piscina, laguna de agua salada para practicar deportes acuáticos, una exclusiva playa de 2 hectáreas/7 acres y emocionantes excursiones en la costa, desde tirolesa por la isla hasta esnórquel en la segunda barrera de coral más grande del mundo.",
@@ -190,7 +200,7 @@
        }
       ],
       "portInfo": {
-       "isTender": true,
+       "isTender": false,
        "isEmbarkation": false,
        "isDisembarkation": false,
        "isOverNight": false,
