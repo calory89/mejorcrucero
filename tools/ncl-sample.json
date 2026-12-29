@@ -69,6 +69,12 @@
      "featured": false
     },
     {
+     "code": "past-guest-double-points-offer",
+     "title": "Ofertas de Año Nuevo",
+     "weight": 27,
+     "featured": true
+    },
+    {
      "code": "free-at-sea-upgrade-package-offer",
      "title": "Reciba los 4 paquetes",
      "weight": 6,
