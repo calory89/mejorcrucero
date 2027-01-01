@@ -1,144 +1,144 @@
 {
  "sample": {
   "itinerary": {
-   "objectId": "25382905_CRUISE_INSIDE_2",
+   "objectId": "24223954_CRUISE_INSIDE_2",
    "bundleType": "cruise",
-   "code": "GEM7TPABPIRTBCZMTPA",
-   "packageId": "25382905",
-   "title": "7 días Caribe desde/hasta Tampa: Harvest Caye, Cozumel y Roatán",
-   "startingLocation": "Tampa, Florida, EE.",
+   "code": "GETAWAY2MIANPIMIA",
+   "packageId": "24223954",
+   "title": "2-Day Bahamas Round-trip Miami: Great Stirrup Cay",
+   "startingLocation": "Miami, Florida",
    "image": {
-    "src": "/content/dam/ncl/us/en/itineraries/caribbean-itineraries/1440-Cozumel-JADE7TPACMABPIRTBCZMTPA.jpg",
+    "src": "/content/dam/ncl/us/en/itineraries/caribbean-itineraries/1440_GSC_GETAWAY4MIANPINASMIA.jpg",
     "alt": "cq5dam.thumbnail.319.319.png"
    },
    "captionTitles": [],
    "destinations": [
     {
-     "code": "CARIBBEAN",
-     "title": "Caribe"
+     "code": "BAHAMAS",
+     "title": "Bahamas"
+    },
+    {
+     "code": "WEEKEND",
+     "title": "Weekend"
     }
    ],
    "embarkationPort": {
-    "code": "TPA",
-    "title": "Tampa, Florida, EE."
+    "code": "MIA",
+    "title": "Miami, Florida"
    },
    "disembarkationPort": {
-    "code": "TPA",
-    "title": "Tampa, Florida, EE."
+    "code": "MIA",
+    "title": "Miami, Florida"
    },
    "portsOfCall": [
     {
-     "code": "BPI",
-     "title": "Harvest Caye, Belice"
-    },
-    {
-     "code": "RTB",
-     "title": "Roatán (Islas Bay), Honduras"
-    },
-    {
-     "code": "CZM",
-     "title": "Cozumel, México"
+     "code": "NPI",
+     "title": "Great Stirrup Cay, Bahamas"
     }
    ],
    "ship": {
-    "code": "GEM",
-    "title": "Norwegian Gem"
+    "code": "GETAWAY",
+    "title": "Norwegian Getaway"
    },
    "duration": {
-    "days": 7,
-    "text": "7-day Cruise"
+    "days": 2,
+    "text": "2-day Cruise"
    },
-   "currencyCode": "EUR",
+   "currencyCode": "CAD",
    "taxesAndFees": {
     "text": ""
    },
-   "combinedPrice": 705,
-   "basePrice": 1199,
-   "weight": 1000,
+   "combinedPrice": 298,
+   "weight": 999,
    "deals": [
     {
+     "code": "excursion-credits-offer",
+     "title": "Excursion Credits",
+     "weight": 4,
+     "featured": false
+    },
+    {
+     "code": "free-wifi-offer",
+     "title": "Wi-Fi Package",
+     "weight": 3,
+     "featured": false
+    },
+    {
      "code": "50-off-all-cruises-offer",
-     "title": "50% de descuento en todos los cruceros",
+     "title": "50% Off All Cruises",
      "weight": 8,
      "featured": false
     },
     {
-     "code": "just-cruise-offer",
-     "title": "Solo crucero",
-     "weight": 9,
+     "code": "unlimited-open-bar-offer",
+     "title": "Unlimited Open Bar",
+     "weight": 1,
      "featured": false
     },
     {
-     "code": "past-guest-double-points-offer",
-     "title": "Ofertas de Año Nuevo",
-     "weight": 27,
+     "code": "specialty-dining-offer",
+     "title": "Specialty Dining",
+     "weight": 2,
+     "featured": false
+    },
+    {
+     "code": "Kids-Sail-Free-Offer",
+     "title": "Kids Sail Free",
+     "weight": 18,
      "featured": true
-    },
-    {
-     "code": "free-at-sea-upgrade-package-offer",
-     "title": "Reciba los 4 paquetes",
-     "weight": 6,
-     "featured": false
     }
    ]
   },
   "sailing": {
    "sailing": {
-    "packageId": "25382904",
-    "sailingId": "61770",
-    "vacationStartDate": "2027-03-20T00:00:00",
-    "vacationEndDate": "2027-03-27T00:00:00",
-    "sailStartDate": "2027-03-20T00:00:00",
-    "sailEndDate": "2027-03-27T00:00:00"
+    "packageId": "24223954",
+    "sailingId": "60515",
+    "vacationStartDate": "2027-04-10T00:00:00",
+    "vacationEndDate": "2027-04-12T00:00:00",
+    "sailStartDate": "2027-04-10T00:00:00",
+    "sailEndDate": "2027-04-12T00:00:00"
    },
    "stateroomTypesPricing": [
     {
      "status": "AVAILABLE",
      "code": "HAVEN",
-     "title": "The Haven",
+     "title": "The Haven",
      "statusText": "Available",
-     "combinedPrice": 3785,
-     "basePrice": 7379
-    },
-    {
-     "status": "AVAILABLE",
-     "code": "SUITE",
-     "title": "Suite",
-     "statusText": "Available",
-     "combinedPrice": 2020,
-     "basePrice": 3849
+     "combinedPrice": 1055
     },
     {
      "status": "AVAILABLE",
      "code": "MINISUITE",
-     "title": "Club Balcony Suite",
+     "title": "Club Balcony Suite",
      "statusText": "Available",
-     "combinedPrice": 1110,
-     "basePrice": 2009
+     "combinedPrice": 413
     },
     {
      "status": "AVAILABLE",
      "code": "BALCONY",
-     "title": "Camarote con balcón",
+     "title": "Balcony",
      "statusText": "Available",
-     "combinedPrice": 1055,
-     "basePrice": 1899
+     "combinedPrice": 356
     },
     {
      "status": "AVAILABLE",
      "code": "OCEANVIEW",
-     "title": "Camarote exterior",
+     "title": "Oceanview",
      "statusText": "Available",
-     "combinedPrice": 795,
-     "basePrice": 1379
+     "combinedPrice": 341
     },
     {
      "status": "AVAILABLE",
      "code": "INSIDE",
-     "title": "Camarote interior",
+     "title": "Inside",
      "statusText": "Available",
-     "combinedPrice": 730,
-     "basePrice": 1249
+     "combinedPrice": 298
+    },
+    {
+     "status": "SOLO_GUEST_ONLY",
+     "code": "STUDIO",
+     "title": "Studio",
+     "statusText": "Solo Guests Only"
     }
    ]
   },
@@ -148,14 +148,24 @@
     "events": [
      {
       "eventType": "PORT",
-      "date": "2027-03-20T16:00:00",
+      "date": "2027-04-10T16:00:00",
       "order": 1,
-      "title": "Tampa, Florida, EE.",
-      "description": "Tampa, apodada \"La Gran Guava\", es mucho más que el hogar de Busch Gardens (uno de los parques temáticos más populares de Florida). El distrito de Ybor City está lleno de historia, tiendas y restaurantes elegantes. El Museo de Arte de Tampa y el Museo de Ciencias e Industria también son visitas obligadas.<br> \n\n ¿Busca un crucero desde Tampa?  Consulte nuestra selección de cruceros por el Caribe.",
+      "title": "Miami, Florida",
+      "description": "Miami's amazing medley of cultures and flashy urban settings makes it a scene to be seen. Visit the trendy Art Deco district of South Beach, Calle Ocho in Little Havana, the super-upscale neighbourhoods of Coconut Grove and Coral Gables and the unique ecosystem of the Everglades.\n\nLooking for a cruise from Miami?  Check out our selection of Caribbean cruises.",
       "images": [
        {
-        "path": "/content/dam/ncl/us/en/destinations-ports/caribbean-central-america/agnostic/NCL-Caribbean-Cruise-Downtown-Tampa.jpg",
-        "title": "NCL-Caribbean-Cruise-Downtown-Tampa.jpg",
+        "path": "/content/dam/ncl/us/en/itineraries/bahamas-itineraries/881x400-Miami-Beach.jpg",
+        "title": "881x400-Miami-Beach.jpg",
+        "alt": "ac2939eacf16e21c774b222b1b8d354389601c37.png"
+       },
+       {
+        "path": "/content/dam/ncl/us/en/destinations-ports/north-america/united-states/agnostic/NCL-Florida-Cruise-Sky-Aerial-Sunset-Miami.jpeg",
+        "title": "NCL-Florida-Cruise-Sky-Aerial-Sunset-Miami.jpeg",
+        "alt": "cq5dam.thumbnail.319.319.png"
+       },
+       {
+        "path": "/content/dam/ncl/us/en/destinations-ports/caribbean-central-america/agnostic/NCL-Caribbean-Cruise-Miami.jpg",
+        "title": "NCL-Caribbean-Cruise-Miami.jpg",
         "alt": "cq5dam.thumbnail.319.319.png"
        }
       ],
@@ -165,7 +175,7 @@
        "isDisembarkation": false,
        "isOverNight": false,
        "dailySchedule": "4:00 PM",
-       "code": "TPA"
+       "code": "MIA"
       }
      }
     ]
@@ -174,34 +184,15 @@
     "day": 2,
     "events": [
      {
-      "eventType": "AT_SEA",
-      "date": "2027-03-21T00:00:00",
-      "order": 1,
-      "title": "Disfrutar. Brindar. Vivir. Descubrir. Desconectar. Y repetir.",
-      "description": "La reluciente joya náutica del Gem es la elección perfecta para pasar unas vacaciones con estilo en cualquier momento del año. Relájate en el galardonado Mandara Spa y en la Thermal Suite, donde la prioridad es tu bienestar. Los platos harán las delicias de ti gracias a una amplia gama de sabrosas opciones de restauración, incluidos el asador Cagney’s Steakhouse y el restaurante italiano La Cucina. Gracias al entretenimiento en directo y a los magníficos bares, como el Maltings Beer & Whiskey, la emoción no termina cuando se pone el sol.",
-      "images": [
-       {
-        "path": "/content/dam/ncl/us/en/lifestyle/homepage/ncl_Gem_Aerials_San Juan 005.jpg",
-        "title": "ncl_Gem_Aerials_San Juan 005.jpg",
-        "alt": "cq5dam.thumbnail.319.319.png"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "day": 3,
-    "events": [
-     {
       "eventType": "PORT",
-      "date": "2027-03-22T11:00:00",
+      "date": "2027-04-11T07:00:00",
       "order": 1,
-      "title": "Harvest Caye, Belice",
-      "description": "Harvest Caye en el sur de Belice es el principal destino  isleño del Caribe. Sumérjase en la belleza natural y la cultura en un oasis de 30 hectáreas/75 acres que cuenta con una amplia piscina con bar en la piscina, laguna de agua salada para practicar deportes acuáticos, una exclusiva playa de 2 hectáreas/7 acres y emocionantes excursiones en la costa, desde tirolesa por la isla hasta esnórquel en la segunda barrera de coral más grande del mundo.",
+      "title": "Great Stirrup Cay, Bahamas",
+      "description": "Great Stirrup Cay is a tropical paradise, exclusive to NCL\nGuests Located in the beautiful Bahamas, here you’ll find white-sand beaches,\ndelicious bites, private villas, Mandara Spa and world-class snorkelling. ",
       "images": [
        {
-        "path": "/content/dam/ncl/us/en/destinations-ports/caribbean-central-america/belize/harvest-caye/ncl_Harvest-Caye_Cabana_Lifestyle-Mom-Daughter.jpeg",
-        "title": "ncl_Harvest-Caye_Cabana_Lifestyle-Mom-Daughter.jpeg",
+        "path": "/content/dam/ncl/us/en/destinations-ports/caribbean-central-america/bahamas/great-stirrup-cay/NCL-Bahamas-GSC-Cruise2.png",
+        "title": "NCL-Bahamas-GSC-Cruise2.png",
         "alt": "cq5dam.thumbnail.319.319.png"
        }
       ],
@@ -210,8 +201,45 @@
        "isEmbarkation": false,
        "isDisembarkation": false,
        "isOverNight": false,
-       "dailySchedule": "11:00 AM - 6:00 PM",
-       "code": "BPI"
+       "dailySchedule": "7:00 AM - 5:00 PM",
+       "code": "NPI"
+      }
+     }
+    ]
+   },
+   {
+    "day": 3,
+    "events": [
+     {
+      "eventType": "PORT",
+      "date": "2027-04-12T07:00:00",
+      "order": 1,
+      "title": "Miami, Florida",
+      "description": "Miami's amazing medley of cultures and flashy urban settings makes it a scene to be seen. Visit the trendy Art Deco district of South Beach, Calle Ocho in Little Havana, the super-upscale neighbourhoods of Coconut Grove and Coral Gables and the unique ecosystem of the Everglades.\n\nLooking for a cruise from Miami?  Check out our selection of Caribbean cruises.",
+      "images": [
+       {
+        "path": "/content/dam/ncl/us/en/itineraries/bahamas-itineraries/881x400-Miami-Beach.jpg",
+        "title": "881x400-Miami-Beach.jpg",
+        "alt": "ac2939eacf16e21c774b222b1b8d354389601c37.png"
+       },
+       {
+        "path": "/content/dam/ncl/us/en/destinations-ports/north-america/united-states/agnostic/NCL-Florida-Cruise-Sky-Aerial-Sunset-Miami.jpeg",
+        "title": "NCL-Florida-Cruise-Sky-Aerial-Sunset-Miami.jpeg",
+        "alt": "cq5dam.thumbnail.319.319.png"
+       },
+       {
+        "path": "/content/dam/ncl/us/en/destinations-ports/caribbean-central-america/agnostic/NCL-Caribbean-Cruise-Miami.jpg",
+        "title": "NCL-Caribbean-Cruise-Miami.jpg",
+        "alt": "cq5dam.thumbnail.319.319.png"
+       }
+      ],
+      "portInfo": {
+       "isTender": false,
+       "isEmbarkation": false,
+       "isDisembarkation": true,
+       "isOverNight": false,
+       "dailySchedule": "7:00 AM",
+       "code": "MIA"
       }
      }
     ]
